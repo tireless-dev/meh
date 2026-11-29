@@ -88,4 +88,4 @@ Artifacts are published to Maven Local by default. Published variants:
 - JVM target is 17 for both Android and Desktop
 - All source files must have SPDX license header (enforced by Spotless)
 - ktlint config is in `.editorconfig` (Compose function naming rule disabled for `@Composable`)
-- Dependabot checks for Gradle and GitHub Actions updates weekly
+- Dependabot checks for grouped Gradle and GitHub Actions updates monthly against `dev`
