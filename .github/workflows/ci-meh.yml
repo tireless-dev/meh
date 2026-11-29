@@ -1,29 +1,11 @@
 name: CI (meh)
 
 on:
-  push:
-    branches: [main, dev]
-    paths:
-      - "meh/**"
-      - "buildSrc/**"
-      - "build.gradle.kts"
-      - "settings.gradle.kts"
-      - "gradle/**"
-      - ".editorconfig"
-      - ".github/workflows/ci-meh.yml"
-  pull_request:
-    branches: [main, dev]
-    paths:
-      - "meh/**"
-      - "buildSrc/**"
-      - "build.gradle.kts"
-      - "settings.gradle.kts"
-      - "gradle/**"
-      - ".editorconfig"
-      - ".github/workflows/ci-meh.yml"
+  workflow_call:
+  workflow_dispatch:
 
 jobs:
-  verify:
+  verify-meh:
     runs-on: macos-latest
 
     steps:

@@ -1,0 +1,76 @@
+name: CI Gate
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      meh: ${{ steps.filter.outputs.meh }}
+      carbon_icons: ${{ steps.filter.outputs.carbon_icons }}
+    steps:
+      - uses: actions/checkout@v7
+        if: github.event_name == 'push'
+        with:
+          fetch-depth: 0
+
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            meh:
+              - "meh/**"
+              - "buildSrc/**"
+              - "build.gradle.kts"
+              - "settings.gradle.kts"
+              - "gradle/**"
+              - ".editorconfig"
+              - ".github/workflows/ci-meh.yml"
+              - ".github/workflows/ci-gate.yml"
+            carbon_icons:
+              - "carbon-icons/**"
+              - "build.gradle.kts"
+              - "settings.gradle.kts"
+              - "gradle/**"
+              - ".editorconfig"
+              - ".github/workflows/ci-carbon-icons.yml"
+              - ".github/workflows/ci-gate.yml"
+
+  meh:
+    needs: changes
+    if: needs.changes.outputs.meh == 'true'
+    uses: ./.github/workflows/ci-meh.yml
+
+  carbon-icons:
+    needs: changes
+    if: needs.changes.outputs.carbon_icons == 'true'
+    uses: ./.github/workflows/ci-carbon-icons.yml
+
+  verify:
+    runs-on: ubuntu-latest
+    if: always()
+    needs: [changes, meh, carbon-icons]
+    steps:
+      - name: Check module CI results
+        run: |
+          if [[ "${{ needs.changes.result }}" != "success" ]]; then
+            echo "Path detection failed (${{ needs.changes.result }})"
+            exit 1
+          fi
+          if [[ "${{ needs.meh.result }}" != "success" && "${{ needs.meh.result }}" != "skipped" ]]; then
+            echo "meh CI failed (${{ needs.meh.result }})"
+            exit 1
+          fi
+          if [[ "${{ needs.carbon-icons.result }}" != "success" && "${{ needs.carbon-icons.result }}" != "skipped" ]]; then
+            echo "carbon-icons CI failed (${{ needs.carbon-icons.result }})"
+            exit 1
+          fi
+          echo "All applicable checks passed (meh=${{ needs.meh.result }}, carbon-icons=${{ needs.carbon-icons.result }})"
