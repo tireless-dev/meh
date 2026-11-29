@@ -18,3 +18,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "meh"
+
+include(":meh")
+include(":carbon-icons")

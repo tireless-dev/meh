@@ -6,8 +6,8 @@ This file provides guidance for AI agents working on this codebase.
 
 **meh** is a Compose Multiplatform UI library.
 
-- **Package:** `dev.tireless.meh`
-- **Maven coordinates:** `dev.tireless:meh:<version>`
+- **Package:** `dev.tireless.meh` (core UI library), `dev.tireless.icons.carbon` (`:carbon-icons` standalone Carbon icon pack)
+- **Maven coordinates:** `dev.tireless:meh:<version>` and `dev.tireless:carbon-icons:<version>`
 - **Targets:** Android, iOS (arm64, simulator), Desktop (JVM)
 
 ## Tech Stack
@@ -23,13 +23,17 @@ This file provides guidance for AI agents working on this codebase.
 
 ```
 meh/
-├── build.gradle.kts          # Main build config with KMP + Compose + Maven publish
-├── settings.gradle.kts       # Single-module project settings
+├── build.gradle.kts          # Thin root Gradle build config (plugin declarations & root Spotless)
+├── settings.gradle.kts       # Multi-module project settings (:meh + :carbon-icons)
 ├── gradle/libs.versions.toml # Version catalog for dependencies
 ├── .editorconfig             # Code style and ktlint config
 ├── .github/dependabot.yml    # Automated dependency updates
-└── src/commonMain/kotlin/    # Shared Compose code for all platforms
-    └── dev/tireless/meh/
+├── meh/                      # Core Compose Multiplatform UI library (:meh)
+│   ├── build.gradle.kts
+│   └── src/commonMain/kotlin/dev/tireless/meh/
+└── carbon-icons/             # Standalone Carbon Design System vector icon pack (:carbon-icons)
+    ├── build.gradle.kts
+    └── src/commonMain/kotlin/dev/tireless/icons/carbon/
 ```
 
 ## Build Commands

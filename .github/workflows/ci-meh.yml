@@ -1,0 +1,54 @@
+name: CI (meh)
+
+on:
+  push:
+    branches: [main, dev]
+    paths:
+      - "meh/**"
+      - "buildSrc/**"
+      - "build.gradle.kts"
+      - "settings.gradle.kts"
+      - "gradle/**"
+      - ".editorconfig"
+      - ".github/workflows/ci-meh.yml"
+  pull_request:
+    branches: [main, dev]
+    paths:
+      - "meh/**"
+      - "buildSrc/**"
+      - "build.gradle.kts"
+      - "settings.gradle.kts"
+      - "gradle/**"
+      - ".editorconfig"
+      - ".github/workflows/ci-meh.yml"
+
+jobs:
+  verify:
+    runs-on: macos-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: actions/cache@v6
+        with:
+          path: meh/src/commonMain/composeResources/font/*.ttf
+          key: ibm-plex-preview-fonts-sc1.1.0-tc1.1.1
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Format, tests, coverage, and multiplatform builds
+        run: >
+          ./gradlew
+          :spotlessCheck
+          :meh:spotlessCheck
+          :meh:testAndroidHostTest
+          :meh:koverVerify
+          :meh:bundleAndroidMainAar
+          :meh:compileKotlinDesktop
+          :meh:compileKotlinIosArm64
+          :meh:compileKotlinIosSimulatorArm64
