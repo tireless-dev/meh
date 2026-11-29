@@ -6,9 +6,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 
 @Suppress("ktlint:standard:property-naming")
 interface IconPack {
-  val FourK: ImageVector
-  val FourKFilled: ImageVector
-  val AI: ImageVector
+  val API1: ImageVector
   val AcceptActionUsage: ImageVector
   val Accessibility: ImageVector
   val AccessibilityAlt: ImageVector
@@ -22,6 +20,8 @@ interface IconPack {
   val ActionDefinition: ImageVector
   val ActionUsage: ImageVector
   val Activity: ImageVector
+  val ActivityTask: ImageVector
+  val AdapterNotification: ImageVector
   val Add: ImageVector
   val AddAlt: ImageVector
   val AddChildNode: ImageVector
@@ -29,18 +29,21 @@ interface IconPack {
   val AddFilled: ImageVector
   val AddLarge: ImageVector
   val AddParentNode: ImageVector
+  val AddServer: ImageVector
   val AggregatorCountRows: ImageVector
   val AggregatorRecalculation: ImageVector
   val AgricultureAnalytics: ImageVector
+  val AiAgent: ImageVector
+  val AiAgentDetached: ImageVector
   val AiBusinessImpactAssessment: ImageVector
-  val AiFinancialSustainabilityCheck: ImageVector
   val AiGenerate: ImageVector
-  val AiLabel: ImageVector
-  val AiLaunch: ImageVector
-  val AiRecommend: ImageVector
   val AiGovernanceLifecycle: ImageVector
   val AiGovernanceTracked: ImageVector
   val AiGovernanceUntracked: ImageVector
+  val AiLabel: ImageVector
+  val AiLaunch: ImageVector
+  val AiObservability: ImageVector
+  val AiRecommend: ImageVector
   val AirlineDigitalGate: ImageVector
   val AirlineManageGates: ImageVector
   val AirlinePassengerCare: ImageVector
@@ -53,12 +56,6 @@ interface IconPack {
   val Alarm: ImageVector
   val AlarmAdd: ImageVector
   val AlarmSubtract: ImageVector
-  val AlignHorizontalCenter: ImageVector
-  val AlignHorizontalLeft: ImageVector
-  val AlignHorizontalRight: ImageVector
-  val AlignVerticalBottom: ImageVector
-  val AlignVerticalCenter: ImageVector
-  val AlignVerticalTop: ImageVector
   val AlignBoxBottomCenter: ImageVector
   val AlignBoxBottomLeft: ImageVector
   val AlignBoxBottomRight: ImageVector
@@ -68,13 +65,18 @@ interface IconPack {
   val AlignBoxTopCenter: ImageVector
   val AlignBoxTopLeft: ImageVector
   val AlignBoxTopRight: ImageVector
+  val AlignHorizontalCenter: ImageVector
+  val AlignHorizontalLeft: ImageVector
+  val AlignHorizontalRight: ImageVector
+  val AlignVerticalBottom: ImageVector
+  val AlignVerticalCenter: ImageVector
+  val AlignVerticalTop: ImageVector
   val Analytics: ImageVector
   val AnalyticsCustom: ImageVector
   val AnalyticsReference: ImageVector
   val Anchor: ImageVector
   val Aperture: ImageVector
   val Api: ImageVector
-  val API1: ImageVector
   val ApiKey: ImageVector
   val App: ImageVector
   val AppConnectivity: ImageVector
@@ -88,6 +90,8 @@ interface IconPack {
   val Archive: ImageVector
   val Area: ImageVector
   val AreaCustom: ImageVector
+  val AreaRangeDashed: ImageVector
+  val AreaRangeSolid: ImageVector
   val ArithmeticMean: ImageVector
   val ArithmeticMedian: ImageVector
   val Arrange: ImageVector
@@ -95,10 +99,15 @@ interface IconPack {
   val ArrangeVertical: ImageVector
   val Array: ImageVector
   val ArrayBooleans: ImageVector
+  val ArrayDateTime: ImageVector
   val ArrayDates: ImageVector
+  val ArrayDecimal: ImageVector
+  val ArrayFiles: ImageVector
   val ArrayNumbers: ImageVector
   val ArrayObjects: ImageVector
   val ArrayStrings: ImageVector
+  val ArrayTime: ImageVector
+  val ArrayUsers: ImageVector
   val Arrival: ImageVector
   val ArrowDown: ImageVector
   val ArrowDownLeft: ImageVector
@@ -113,12 +122,14 @@ interface IconPack {
   val ArrowsVertical: ImageVector
   val Asleep: ImageVector
   val AsleepFilled: ImageVector
+  val Asm: ImageVector
   val Assembly: ImageVector
   val AssemblyCluster: ImageVector
   val AssemblyReference: ImageVector
   val Asset: ImageVector
   val AssetConfirm: ImageVector
   val AssetDigitalTwin: ImageVector
+  val AssetEdit: ImageVector
   val AssetMovement: ImageVector
   val AssetView: ImageVector
   val AssignmentActionUsage: ImageVector
@@ -136,6 +147,7 @@ interface IconPack {
   val Awake: ImageVector
   val Badge: ImageVector
   val BaggageClaim: ImageVector
+  val BankVault: ImageVector
   val Bar: ImageVector
   val Barcode: ImageVector
   val BareMetalServer: ImageVector
@@ -155,17 +167,17 @@ interface IconPack {
   val BatteryLow: ImageVector
   val BatteryQuarter: ImageVector
   val BatteryWarning: ImageVector
-  val Bee: ImageVector
-  val BeeBat: ImageVector
+  val Beacon: ImageVector
   val Beta: ImageVector
   val Bicycle: ImageVector
   val Binding01: ImageVector
   val Binding02: ImageVector
+  val BindingConnector: ImageVector
   val Binoculars: ImageVector
   val BlandAltmanPlot: ImageVector
   val BlockStorage: ImageVector
-  val Blockchain: ImageVector
   val BlockStorageAlt: ImageVector
+  val Blockchain: ImageVector
   val Blog: ImageVector
   val Bluetooth: ImageVector
   val BluetoothOff: ImageVector
@@ -199,16 +211,28 @@ interface IconPack {
   val BoxMedium: ImageVector
   val BoxPlot: ImageVector
   val BoxSmall: ImageVector
+  val BpmnCompensationFill: ImageVector
+  val BpmnCompensationOutline: ImageVector
+  val BpmnConditionalFill: ImageVector
+  val BpmnConditionalOutline: ImageVector
+  val BpmnErrorFill: ImageVector
+  val BpmnErrorOutline: ImageVector
+  val BpmnEscalationFill: ImageVector
+  val BpmnEscalationOutline: ImageVector
+  val BpmnLinkFill: ImageVector
+  val BpmnLinkOutline: ImageVector
+  val Brainstorm: ImageVector
+  val BrainstormFilled: ImageVector
   val Branch: ImageVector
   val BreakingChange: ImageVector
   val BrightnessContrast: ImageVector
   val BringForward: ImageVector
   val BringToFront: ImageVector
-  val BsamQsamZedc: ImageVector
   val BuildImage: ImageVector
   val BuildRun: ImageVector
   val BuildTool: ImageVector
   val Building: ImageVector
+  val BuildingElectrical: ImageVector
   val BuildingInsights1: ImageVector
   val BuildingInsights2: ImageVector
   val BuildingInsights3: ImageVector
@@ -219,13 +243,16 @@ interface IconPack {
   val BusinessProcesses: ImageVector
   val ButtonCentered: ImageVector
   val ButtonFlushLeft: ImageVector
+  val C: ImageVector
   val CAD: ImageVector
   val CDA: ImageVector
+  val CPlusPlus: ImageVector
   val CSV: ImageVector
   val CabinCare: ImageVector
   val CabinCareAlert: ImageVector
   val CabinCareAlt: ImageVector
   val Cafe: ImageVector
+  val CafeAlt: ImageVector
   val Calculation: ImageVector
   val CalculationAlt: ImageVector
   val Calculator: ImageVector
@@ -247,12 +274,6 @@ interface IconPack {
   val CarFront: ImageVector
   val Carbon: ImageVector
   val CarbonAccounting: ImageVector
-  val CarbonForAEM: ImageVector
-  val CarbonForIbmDotcom: ImageVector
-  val CarbonForIbmProduct: ImageVector
-  val CarbonForMobile: ImageVector
-  val CarbonForSalesforce: ImageVector
-  val CarbonUiBuilder: ImageVector
   val CaretDown: ImageVector
   val CaretLeft: ImageVector
   val CaretRight: ImageVector
@@ -264,6 +285,7 @@ interface IconPack {
   val CarouselVertical: ImageVector
   val Catalog: ImageVector
   val CatalogPublish: ImageVector
+  val CategoricalPalette: ImageVector
   val Categories: ImageVector
   val Category: ImageVector
   val CategoryAdd: ImageVector
@@ -272,6 +294,7 @@ interface IconPack {
   val CategoryNewEach: ImageVector
   val Caution: ImageVector
   val CautionInverted: ImageVector
+  val Cbl: ImageVector
   val CellTower: ImageVector
   val CenterCircle: ImageVector
   val CenterSquare: ImageVector
@@ -279,6 +302,7 @@ interface IconPack {
   val Certificate: ImageVector
   val CertificateCheck: ImageVector
   val ChangeCatalog: ImageVector
+  val ChangeCircle: ImageVector
   val Channels: ImageVector
   val CharacterDecimal: ImageVector
   val CharacterFraction: ImageVector
@@ -312,6 +336,7 @@ interface IconPack {
   val ChartCombo: ImageVector
   val ChartComboStacked: ImageVector
   val ChartCustom: ImageVector
+  val ChartDonut: ImageVector
   val ChartDualYAxis: ImageVector
   val ChartErrorBar: ImageVector
   val ChartErrorBarAlt: ImageVector
@@ -322,6 +347,7 @@ interface IconPack {
   val ChartLineData: ImageVector
   val ChartLineSmooth: ImageVector
   val ChartLogisticRegression: ImageVector
+  val ChartLollipop: ImageVector
   val ChartMarimekko: ImageVector
   val ChartMaximum: ImageVector
   val ChartMedian: ImageVector
@@ -330,6 +356,7 @@ interface IconPack {
   val ChartMultitype: ImageVector
   val ChartNetwork: ImageVector
   val ChartParallel: ImageVector
+  val ChartPerformance: ImageVector
   val ChartPie: ImageVector
   val ChartPlanningWaterfall: ImageVector
   val ChartPoint: ImageVector
@@ -345,8 +372,8 @@ interface IconPack {
   val ChartStacked: ImageVector
   val ChartStepper: ImageVector
   val ChartSunburst: ImageVector
-  val ChartTreemap: ImageVector
   val ChartTSne: ImageVector
+  val ChartTreemap: ImageVector
   val ChartVennDiagram: ImageVector
   val ChartViolinPlot: ImageVector
   val ChartWaterfall: ImageVector
@@ -362,6 +389,7 @@ interface IconPack {
   val CheckboxIndeterminate: ImageVector
   val CheckboxIndeterminateFilled: ImageVector
   val Checkmark: ImageVector
+  val CheckmarkDouble: ImageVector
   val CheckmarkFilled: ImageVector
   val CheckmarkFilledError: ImageVector
   val CheckmarkFilledWarning: ImageVector
@@ -385,20 +413,6 @@ interface IconPack {
   val Choices: ImageVector
   val ChooseItem: ImageVector
   val ChoroplethMap: ImageVector
-  val CicsCmas: ImageVector
-  val CicsDb2Connection: ImageVector
-  val CicsExplorer: ImageVector
-  val CicsProgram: ImageVector
-  val CicsRegion: ImageVector
-  val CicsSit: ImageVector
-  val CicsSitOverrides: ImageVector
-  val CicsSystemGroup: ImageVector
-  val CicsTransactionServerZos: ImageVector
-  val CicsWuiRegion: ImageVector
-  val Cicsplex: ImageVector
-  val CicsRegionAlt: ImageVector
-  val CicsRegionRouting: ImageVector
-  val CicsRegionTarget: ImageVector
   val CircleDash: ImageVector
   val CircleFill: ImageVector
   val CircleFilled: ImageVector
@@ -408,6 +422,7 @@ interface IconPack {
   val CircleStroke: ImageVector
   val ClassicBatch: ImageVector
   val Classification: ImageVector
+  val ClassificationGroups: ImageVector
   val ClassifierLanguage: ImageVector
   val Clean: ImageVector
   val Close: ImageVector
@@ -419,24 +434,20 @@ interface IconPack {
   val ClosedCaptionFilled: ImageVector
   val Cloud: ImageVector
   val CloudAlerting: ImageVector
-  val CloudApp: ImageVector
   val CloudAuditing: ImageVector
   val CloudCeiling: ImageVector
   val CloudDataOps: ImageVector
   val CloudDownload: ImageVector
+  val CloudFoundry1: ImageVector
+  val CloudFoundry2: ImageVector
+  val CloudInfraMigration: ImageVector
   val CloudLogging: ImageVector
   val CloudMonitoring: ImageVector
   val CloudOffline: ImageVector
   val CloudRegistry: ImageVector
-  val CloudSatellite: ImageVector
   val CloudServiceManagement: ImageVector
   val CloudServices: ImageVector
   val CloudUpload: ImageVector
-  val CloudFoundry1: ImageVector
-  val CloudFoundry2: ImageVector
-  val CloudSatelliteConfig: ImageVector
-  val CloudSatelliteLink: ImageVector
-  val CloudSatelliteServices: ImageVector
   val Cloudy: ImageVector
   val Code: ImageVector
   val CodeBlock: ImageVector
@@ -447,7 +458,11 @@ interface IconPack {
   val Collaborate: ImageVector
   val CollapseAll: ImageVector
   val CollapseCategories: ImageVector
+  val CollapseStripe: ImageVector
+  val CollapseTitle: ImageVector
+  val CollapseTitle2: ImageVector
   val ColorPalette: ImageVector
+  val ColorPicker: ImageVector
   val ColorSwitch: ImageVector
   val Column: ImageVector
   val ColumnDelete: ImageVector
@@ -467,25 +482,27 @@ interface IconPack {
   val ConnectReference: ImageVector
   val ConnectSource: ImageVector
   val ConnectTarget: ImageVector
+  val Connection: ImageVector
+  val ConnectionFlowUsage: ImageVector
   val ConnectionReceive: ImageVector
   val ConnectionSend: ImageVector
   val ConnectionSignal: ImageVector
+  val ConnectionSignalAlt: ImageVector
+  val ConnectionSignalOff: ImageVector
   val ConnectionTwoWay: ImageVector
   val ConnectionUsage: ImageVector
-  val ConnectionFlowUsage: ImageVector
-  val ConnectionSignalOff: ImageVector
   val Constraint: ImageVector
   val Construction: ImageVector
   val ContainerEngine: ImageVector
   val ContainerImage: ImageVector
+  val ContainerImagePull: ImageVector
+  val ContainerImagePush: ImageVector
+  val ContainerImagePushPull: ImageVector
   val ContainerRegistry: ImageVector
   val ContainerRuntime: ImageVector
   val ContainerRuntimeMonitor: ImageVector
   val ContainerServices: ImageVector
   val ContainerSoftware: ImageVector
-  val ContainerImagePull: ImageVector
-  val ContainerImagePush: ImageVector
-  val ContainerImagePushPull: ImageVector
   val ContentDeliveryNetwork: ImageVector
   val ContentView: ImageVector
   val Continue: ImageVector
@@ -505,7 +522,6 @@ interface IconPack {
   val Cost: ImageVector
   val CostTotal: ImageVector
   val Cough: ImageVector
-  val CouplingFacilityEncryption: ImageVector
   val Course: ImageVector
   val Covariate: ImageVector
   val CreateLink: ImageVector
@@ -534,8 +550,11 @@ interface IconPack {
   val CurrencyYen: ImageVector
   val Cursor1: ImageVector
   val Cursor2: ImageVector
+  val CurvedLineDashed: ImageVector
+  val CurvedLineSolid: ImageVector
   val Customer: ImageVector
   val CustomerService: ImageVector
+  val CustomerServiceFilled: ImageVector
   val Cut: ImageVector
   val CutOut: ImageVector
   val Cyclist: ImageVector
@@ -546,6 +565,8 @@ interface IconPack {
   val Data1: ImageVector
   val Data2: ImageVector
   val DataAccessor: ImageVector
+  val DataAdd: ImageVector
+  val DataAlert: ImageVector
   val DataAnalytics: ImageVector
   val DataBackup: ImageVector
   val DataBase: ImageVector
@@ -559,55 +580,57 @@ interface IconPack {
   val DataCollection: ImageVector
   val DataConnected: ImageVector
   val DataDefinition: ImageVector
+  val DataDictionary: ImageVector
   val DataDiode: ImageVector
   val DataEnrichment: ImageVector
+  val DataEnrichmentAdd: ImageVector
   val DataError: ImageVector
   val DataFormat: ImageVector
+  val DataGlossary: ImageVector
   val DataPlayer: ImageVector
   val DataQualityDefinition: ImageVector
   val DataReference: ImageVector
   val DataRefinery: ImageVector
+  val DataRefineryReference: ImageVector
   val DataRegular: ImageVector
   val DataSet: ImageVector
   val DataSetEncryption: ImageVector
   val DataShare: ImageVector
   val DataStructured: ImageVector
   val DataTable: ImageVector
+  val DataTableReference: ImageVector
   val DataUnreal: ImageVector
   val DataUnstructured: ImageVector
   val DataView: ImageVector
   val DataViewAlt: ImageVector
+  val DataVis1: ImageVector
+  val DataVis2: ImageVector
+  val DataVis3: ImageVector
+  val DataVis4: ImageVector
   val DataVolume: ImageVector
+  val DataVolumeAlt: ImageVector
+  val DatabaseBackups: ImageVector
   val DatabaseDatastax: ImageVector
   val DatabaseElastic: ImageVector
   val DatabaseEnterprisedb: ImageVector
-  val DatabaseEnterpriseDb2: ImageVector
   val DatabaseEtcd: ImageVector
   val DatabaseMessaging: ImageVector
   val DatabaseMongodb: ImageVector
   val DatabasePostgreSQL: ImageVector
   val DatabaseRabbit: ImageVector
   val DatabaseRedis: ImageVector
-  val DataEnrichmentAdd: ImageVector
-  val DataRefineryReference: ImageVector
   val Datastore: ImageVector
-  val DataTableReference: ImageVector
-  val DataVis1: ImageVector
-  val DataVis2: ImageVector
-  val DataVis3: ImageVector
-  val DataVis4: ImageVector
-  val DataVolumeAlt: ImageVector
-  val Db2BufferPool: ImageVector
-  val Db2Database: ImageVector
-  val Db2DataSharingGroup: ImageVector
   val Debug: ImageVector
   val DecisionNode: ImageVector
   val DecisionTree: ImageVector
+  val Decline: ImageVector
+  val Delay: ImageVector
   val Delete: ImageVector
   val Delivery: ImageVector
   val DeliveryAdd: ImageVector
   val DeliveryParcel: ImageVector
   val DeliverySettings: ImageVector
+  val DeliveryTime: ImageVector
   val DeliveryTruck: ImageVector
   val Demo: ImageVector
   val Departure: ImageVector
@@ -631,14 +654,12 @@ interface IconPack {
   val DevicesApps: ImageVector
   val DewPoint: ImageVector
   val DewPointFilled: ImageVector
-  val DfsortIbmZSort: ImageVector
   val Diagram: ImageVector
   val DiagramReference: ImageVector
   val DiamondFill: ImageVector
   val DiamondOutline: ImageVector
   val DiamondSolid: ImageVector
   val DigitalIdentity: ImageVector
-  val DirectLink: ImageVector
   val DirectionBearRight01: ImageVector
   val DirectionBearRight01Filled: ImageVector
   val DirectionBearRight02: ImageVector
@@ -653,6 +674,10 @@ interface IconPack {
   val DirectionLoopRightFilled: ImageVector
   val DirectionMerge: ImageVector
   val DirectionMergeFilled: ImageVector
+  val DirectionMergeLeft: ImageVector
+  val DirectionMergeLeftFilled: ImageVector
+  val DirectionMergeRight: ImageVector
+  val DirectionMergeRightFilled: ImageVector
   val DirectionRight01: ImageVector
   val DirectionRight01Filled: ImageVector
   val DirectionRight02: ImageVector
@@ -672,6 +697,7 @@ interface IconPack {
   val DirectionUTurn: ImageVector
   val DirectionUTurnFilled: ImageVector
   val DirectoryDomain: ImageVector
+  val DisableStep: ImageVector
   val DistributeHorizontalCenter: ImageVector
   val DistributeHorizontalLeft: ImageVector
   val DistributeHorizontalRight: ImageVector
@@ -716,9 +742,11 @@ interface IconPack {
   val Documentation: ImageVector
   val DogWalker: ImageVector
   val DotMark: ImageVector
-  val DoubleInteger: ImageVector
   val DoubleAxisChartBar: ImageVector
   val DoubleAxisChartColumn: ImageVector
+  val DoubleChevronLeft: ImageVector
+  val DoubleChevronRight: ImageVector
+  val DoubleInteger: ImageVector
   val DownToBottom: ImageVector
   val Download: ImageVector
   val Downstream: ImageVector
@@ -751,18 +779,23 @@ interface IconPack {
   val EdgeCluster: ImageVector
   val EdgeDevice: ImageVector
   val EdgeNode: ImageVector
-  val EdgeService: ImageVector
   val EdgeNodeAlt: ImageVector
+  val EdgeService: ImageVector
   val Edit: ImageVector
   val EditOff: ImageVector
-  val EdtLoop: ImageVector
   val Education: ImageVector
   val ElementPicker: ImageVector
   val Email: ImageVector
   val EmailNew: ImageVector
+  val EmailUser: ImageVector
+  val Emissions: ImageVector
   val EmissionsManagement: ImageVector
+  val EnableStep: ImageVector
   val Encryption: ImageVector
+  val EndToEndMonitoring: ImageVector
   val EnergyRenewable: ImageVector
+  val EnergyReport: ImageVector
+  val EnergyWaste: ImageVector
   val Enterprise: ImageVector
   val EnumerationDefinition: ImageVector
   val EnumerationUsage: ImageVector
@@ -775,15 +808,19 @@ interface IconPack {
   val Event: ImageVector
   val EventChange: ImageVector
   val EventIncident: ImageVector
+  val EventNumber: ImageVector
   val EventSchedule: ImageVector
   val EventWarning: ImageVector
   val Events: ImageVector
   val EventsAlt: ImageVector
   val ExamMode: ImageVector
   val ExecutableProgram: ImageVector
+  val ExecutionHistory: ImageVector
   val Exit: ImageVector
   val ExpandAll: ImageVector
   val ExpandCategories: ImageVector
+  val ExpandScreen: ImageVector
+  val ExpandScreenFilled: ImageVector
   val Explore: ImageVector
   val Export: ImageVector
   val Extensions: ImageVector
@@ -806,20 +843,28 @@ interface IconPack {
   val FaceSatisfiedFilled: ImageVector
   val FaceWink: ImageVector
   val FaceWinkFilled: ImageVector
+  val FacilityGroup: ImageVector
+  val FacilityGroupAlternate: ImageVector
+  val FacilityGroups: ImageVector
   val Factor: ImageVector
   val Fade: ImageVector
   val Favorite: ImageVector
   val FavoriteFilled: ImageVector
   val FavoriteHalf: ImageVector
   val FeatureMembership: ImageVector
+  val FeatureMembershipFilled: ImageVector
   val FeaturePicker: ImageVector
   val FeatureTyping: ImageVector
-  val FeatureMembershipFilled: ImageVector
+  val FeedbackDocumentation: ImageVector
   val FetchUpload: ImageVector
   val FetchUploadCloud: ImageVector
+  val FileChange: ImageVector
+  val FileDiff: ImageVector
   val FileStorage: ImageVector
+  val FileX: ImageVector
   val Filter: ImageVector
   val FilterEdit: ImageVector
+  val FilterFilled: ImageVector
   val FilterRemove: ImageVector
   val FilterReset: ImageVector
   val Finance: ImageVector
@@ -849,11 +894,15 @@ interface IconPack {
   val FloodWarning: ImageVector
   val Floorplan: ImageVector
   val Flow: ImageVector
+  val FlowBranch: ImageVector
+  val FlowConditional: ImageVector
   val FlowConnection: ImageVector
   val FlowData: ImageVector
   val FlowLogsVpc: ImageVector
+  val FlowMerge: ImageVector
   val FlowModeler: ImageVector
   val FlowModelerReference: ImageVector
+  val FlowSequence: ImageVector
   val FlowStream: ImageVector
   val FlowStreamReference: ImageVector
   val Fog: ImageVector
@@ -880,10 +929,13 @@ interface IconPack {
   val Forward10: ImageVector
   val Forward30: ImageVector
   val Forward5: ImageVector
+  val FourK: ImageVector
+  val FourKFilled: ImageVector
   val Fragile: ImageVector
   val Fragments: ImageVector
   val Friendship: ImageVector
   val FruitBowl: ImageVector
+  val FuelCan: ImageVector
   val Function: ImageVector
   val Function2: ImageVector
   val FunctionMath: ImageVector
@@ -894,10 +946,17 @@ interface IconPack {
   val GameWireless: ImageVector
   val Gamification: ImageVector
   val GasStation: ImageVector
+  val GasStationDiesel: ImageVector
+  val GasStationEco: ImageVector
   val GasStationFilled: ImageVector
   val Gateway: ImageVector
   val GatewayApi: ImageVector
+  val GatewayExclusive: ImageVector
+  val GatewayInclusive: ImageVector
+  val GatewayInclusiveAlt: ImageVector
   val GatewayMail: ImageVector
+  val GatewayParallel: ImageVector
+  val GatewayParallelAlt: ImageVector
   val GatewayPublic: ImageVector
   val GatewaySecurity: ImageVector
   val GatewayUserAccess: ImageVector
@@ -909,9 +968,11 @@ interface IconPack {
   val GenderMale: ImageVector
   val GeneratePdf: ImageVector
   val Gift: ImageVector
+  val GitRepo: ImageVector
   val GlobalFilters: ImageVector
   val GlobalLoanAndTrial: ImageVector
   val Globe: ImageVector
+  val GlobePrivate: ImageVector
   val Gradient: ImageVector
   val GraphAggregator: ImageVector
   val GraphicalDataFlow: ImageVector
@@ -920,17 +981,19 @@ interface IconPack {
   val GroupAccess: ImageVector
   val GroupAccount: ImageVector
   val GroupObjects: ImageVector
+  val GroupObjectsNew: ImageVector
+  val GroupObjectsSave: ImageVector
   val GroupPresentation: ImageVector
   val GroupResource: ImageVector
   val GroupSecurity: ImageVector
-  val GroupObjectsNew: ImageVector
-  val GroupObjectsSave: ImageVector
   val Growth: ImageVector
   val Gui: ImageVector
   val GuiManagement: ImageVector
   val HD: ImageVector
+  val HDFilled: ImageVector
   val HDR: ImageVector
   val HTML: ImageVector
+  val HTMLReference: ImageVector
   val HTTP: ImageVector
   val Hail: ImageVector
   val Harbor: ImageVector
@@ -938,7 +1001,6 @@ interface IconPack {
   val Hashtag: ImageVector
   val Haze: ImageVector
   val HazeNight: ImageVector
-  val HDFilled: ImageVector
   val Heading: ImageVector
   val Headphones: ImageVector
   val Headset: ImageVector
@@ -949,6 +1011,7 @@ interface IconPack {
   val HeatMap03: ImageVector
   val HeatMapStocks: ImageVector
   val Helicopter: ImageVector
+  val Helmet: ImageVector
   val Help: ImageVector
   val HelpDesk: ImageVector
   val HelpFilled: ImageVector
@@ -956,13 +1019,15 @@ interface IconPack {
   val HexagonSolid: ImageVector
   val HexagonVerticalOutline: ImageVector
   val HexagonVerticalSolid: ImageVector
+  val History: ImageVector
   val Home: ImageVector
+  val HorizontalLineDashed: ImageVector
+  val HorizontalLineSolid: ImageVector
   val HorizontalView: ImageVector
   val Hospital: ImageVector
   val HospitalBed: ImageVector
   val Hotel: ImageVector
   val Hourglass: ImageVector
-  val HTMLReference: ImageVector
   val Humidity: ImageVector
   val HumidityAlt: ImageVector
   val Hurricane: ImageVector
@@ -970,12 +1035,15 @@ interface IconPack {
   val HybridNetworkingAlt: ImageVector
   val IP: ImageVector
   val ISO: ImageVector
+  val ISOFilled: ImageVector
+  val ISOOutline: ImageVector
   val IceAccretion: ImageVector
   val IceVision: ImageVector
   val IdManagement: ImageVector
   val Idea: ImageVector
   val Identification: ImageVector
   val IfAction: ImageVector
+  val IfElse: ImageVector
   val Image: ImageVector
   val ImageCopy: ImageVector
   val ImageMedical: ImageVector
@@ -988,6 +1056,8 @@ interface IconPack {
   val Important: ImageVector
   val ImproveRelevance: ImageVector
   val InProgress: ImageVector
+  val InProgressError: ImageVector
+  val InProgressWarning: ImageVector
   val IncidentReporter: ImageVector
   val Incomplete: ImageVector
   val IncompleteCancel: ImageVector
@@ -1002,8 +1072,6 @@ interface IconPack {
   val InformationSquare: ImageVector
   val InformationSquareFilled: ImageVector
   val InfrastructureClassic: ImageVector
-  val InProgressError: ImageVector
-  val InProgressWarning: ImageVector
   val Insert: ImageVector
   val InsertPage: ImageVector
   val InsertSyntax: ImageVector
@@ -1033,12 +1101,13 @@ interface IconPack {
   val InventoryManagement: ImageVector
   val IotConnect: ImageVector
   val IotPlatform: ImageVector
-  val ISOFilled: ImageVector
-  val ISOOutline: ImageVector
   val ItemDefinition: ImageVector
   val ItemUsage: ImageVector
   val JPG: ImageVector
   val JSON: ImageVector
+  val JSONReference: ImageVector
+  val Java: ImageVector
+  val Jcl: ImageVector
   val JobDaemon: ImageVector
   val JobRun: ImageVector
   val JoinFull: ImageVector
@@ -1051,15 +1120,15 @@ interface IconPack {
   val JoinRight: ImageVector
   val JoinRightOuter: ImageVector
   val JsError: ImageVector
-  val JSONReference: ImageVector
   val JumpLink: ImageVector
   val KEY: ImageVector
   val KeepDry: ImageVector
+  val KeyValues: ImageVector
   val Keyboard: ImageVector
   val KeyboardOff: ImageVector
+  val Keychain: ImageVector
   val KioskDevice: ImageVector
   val Kubelet: ImageVector
-  val Kubernetes: ImageVector
   val KubernetesControlPlaneNode: ImageVector
   val KubernetesIpAddress: ImageVector
   val KubernetesOperator: ImageVector
@@ -1111,6 +1180,8 @@ interface IconPack {
   val Light: ImageVector
   val LightFilled: ImageVector
   val Lightning: ImageVector
+  val LineThick: ImageVector
+  val LineThin: ImageVector
   val Link: ImageVector
   val Linux: ImageVector
   val LinuxAlt: ImageVector
@@ -1137,6 +1208,7 @@ interface IconPack {
   val LocationCompanyFilled: ImageVector
   val LocationCurrent: ImageVector
   val LocationFilled: ImageVector
+  val LocationGroup: ImageVector
   val LocationHazard: ImageVector
   val LocationHazardFilled: ImageVector
   val LocationHeart: ImageVector
@@ -1148,12 +1220,16 @@ interface IconPack {
   val LocationSave: ImageVector
   val LocationStar: ImageVector
   val LocationStarFilled: ImageVector
+  val LocationSupplier: ImageVector
+  val LocationSwitch: ImageVector
   val Locked: ImageVector
   val LockedAndBlocked: ImageVector
+  val LockedFilled: ImageVector
   val LogicalPartition: ImageVector
   val Login: ImageVector
   val LogoAngular: ImageVector
   val LogoAnsibleCommunity: ImageVector
+  val LogoAstradb: ImageVector
   val LogoBluesky: ImageVector
   val LogoDigg: ImageVector
   val LogoDiscord: ImageVector
@@ -1173,22 +1249,23 @@ interface IconPack {
   val LogoLivestream: ImageVector
   val LogoMastodon: ImageVector
   val LogoMedium: ImageVector
+  val LogoMilvus: ImageVector
+  val LogoModelContextProtocol: ImageVector
   val LogoNpm: ImageVector
+  val LogoOpensearch: ImageVector
   val LogoOpenshift: ImageVector
   val LogoPinterest: ImageVector
   val LogoPython: ImageVector
   val LogoQuora: ImageVector
-  val LogoReact: ImageVector
-  val LogoRedHatAiInstructlabOnIbmCloud: ImageVector
-  val LogoRedHatAnsible: ImageVector
   val LogoRScript: ImageVector
+  val LogoReact: ImageVector
+  val LogoRedHatAnsible: ImageVector
   val LogoSketch: ImageVector
   val LogoSkype: ImageVector
   val LogoSlack: ImageVector
   val LogoSnapchat: ImageVector
   val LogoSvelte: ImageVector
   val LogoTumblr: ImageVector
-  val LogoTwitter: ImageVector
   val LogoVmware: ImageVector
   val LogoVmwareAlt: ImageVector
   val LogoVue: ImageVector
@@ -1210,7 +1287,6 @@ interface IconPack {
   val MacCommand: ImageVector
   val MacOption: ImageVector
   val MacShift: ImageVector
-  val MachineLearning: ImageVector
   val MachineLearningModel: ImageVector
   val MagicWand: ImageVector
   val MagicWandFilled: ImageVector
@@ -1220,11 +1296,16 @@ interface IconPack {
   val ManagedSolutions: ImageVector
   val Map: ImageVector
   val MapBoundary: ImageVector
+  val MapBoundaryVegetation: ImageVector
   val MapCenter: ImageVector
   val MapIdentify: ImageVector
-  val MapBoundaryVegetation: ImageVector
+  val MappingClear: ImageVector
+  val MappingHide: ImageVector
+  val MappingShow: ImageVector
   val Marginal: ImageVector
   val MarineWarning: ImageVector
+  val Markdown: ImageVector
+  val MaterialRequest: ImageVector
   val MathCurve: ImageVector
   val Maximize: ImageVector
   val MediaCast: ImageVector
@@ -1237,6 +1318,9 @@ interface IconPack {
   val Merge: ImageVector
   val MergeNode: ImageVector
   val MessageQueue: ImageVector
+  val MetadataDefinition: ImageVector
+  val MetadataDefinitionSemantic: ImageVector
+  val MetadataUsage: ImageVector
   val Meter: ImageVector
   val MeterAlt: ImageVector
   val Microphone: ImageVector
@@ -1250,7 +1334,11 @@ interface IconPack {
   val MigrateAlt: ImageVector
   val Milestone: ImageVector
   val MilitaryCamp: ImageVector
+  val MinimapOff: ImageVector
+  val MinimapOn: ImageVector
   val Minimize: ImageVector
+  val MinusPlus: ImageVector
+  val MissingDataWarning: ImageVector
   val Misuse: ImageVector
   val MisuseOutline: ImageVector
   val MixedRainHail: ImageVector
@@ -1271,10 +1359,11 @@ interface IconPack {
   val Model: ImageVector
   val ModelAlt: ImageVector
   val ModelBuilder: ImageVector
+  val ModelBuilderReference: ImageVector
+  val ModelContentDoc: ImageVector
   val ModelFoundation: ImageVector
   val ModelReference: ImageVector
   val ModelTuned: ImageVector
-  val ModelBuilderReference: ImageVector
   val ModifiedNewest: ImageVector
   val ModifiedOldest: ImageVector
   val Money: ImageVector
@@ -1294,6 +1383,7 @@ interface IconPack {
   val MusicRemove: ImageVector
   val Mysql: ImageVector
   val NameSpace: ImageVector
+  val NamingConventions: ImageVector
   val NavaidCivil: ImageVector
   val NavaidDme: ImageVector
   val NavaidHelipad: ImageVector
@@ -1331,6 +1421,7 @@ interface IconPack {
   val NoodleBowl: ImageVector
   val NotAvailable: ImageVector
   val NotSent: ImageVector
+  val NotSentFilled: ImageVector
   val Notebook: ImageVector
   val NotebookReference: ImageVector
   val Notification: ImageVector
@@ -1340,7 +1431,6 @@ interface IconPack {
   val NotificationOff: ImageVector
   val NotificationOffFilled: ImageVector
   val NotificationsPaused: ImageVector
-  val NotSentFilled: ImageVector
   val NullSign: ImageVector
   val Number0: ImageVector
   val Number1: ImageVector
@@ -1367,6 +1457,7 @@ interface IconPack {
   val ObjectStorageAlt: ImageVector
   val ObservedHail: ImageVector
   val ObservedLightning: ImageVector
+  val OffsetEnvironmental: ImageVector
   val Omega: ImageVector
   val Opacity: ImageVector
   val OpenPanelBottom: ImageVector
@@ -1377,10 +1468,14 @@ interface IconPack {
   val OpenPanelLeft: ImageVector
   val OpenPanelRight: ImageVector
   val OpenPanelTop: ImageVector
+  val OpenStripe: ImageVector
   val OperationsField: ImageVector
   val OperationsRecord: ImageVector
   val Orchestrate: ImageVector
   val OrderDetails: ImageVector
+  val OrderServer: ImageVector
+  val OrderStorm: ImageVector
+  val OrderStratus: ImageVector
   val Ordinal: ImageVector
   val Outage: ImageVector
   val OutlookSevere: ImageVector
@@ -1388,9 +1483,11 @@ interface IconPack {
   val OverflowMenuVertical: ImageVector
   val Overlay: ImageVector
   val PDF: ImageVector
+  val PDFReference: ImageVector
   val PNG: ImageVector
   val PPT: ImageVector
   val Package: ImageVector
+  val PackageLibrary: ImageVector
   val PackageNode: ImageVector
   val PackageTextAnalysis: ImageVector
   val PageBreak: ImageVector
@@ -1404,7 +1501,10 @@ interface IconPack {
   val PanVertical: ImageVector
   val PanelExpansion: ImageVector
   val Paragraph: ImageVector
+  val ParallelogramOutline: ImageVector
+  val ParallelogramSolid: ImageVector
   val Parameter: ImageVector
+  val ParameterAction: ImageVector
   val ParentChild: ImageVector
   val ParentNode: ImageVector
   val PartDefinition: ImageVector
@@ -1417,6 +1517,7 @@ interface IconPack {
   val PartlyCloudy: ImageVector
   val PartlyCloudyNight: ImageVector
   val Partnership: ImageVector
+  val PartyPopper: ImageVector
   val PassengerDrinks: ImageVector
   val PassengerPlus: ImageVector
   val Password: ImageVector
@@ -1427,11 +1528,11 @@ interface IconPack {
   val PauseOutline: ImageVector
   val PauseOutlineFilled: ImageVector
   val PausePast: ImageVector
+  val PaymentMethods: ImageVector
   val PcnENode: ImageVector
   val PcnMilitary: ImageVector
   val PcnPNode: ImageVector
   val PcnZNode: ImageVector
-  val PDFReference: ImageVector
   val Pedestrian: ImageVector
   val PedestrianChild: ImageVector
   val PedestrianFamily: ImageVector
@@ -1492,6 +1593,7 @@ interface IconPack {
   val PlayOutline: ImageVector
   val PlayOutlineFilled: ImageVector
   val Playlist: ImageVector
+  val Pli: ImageVector
   val Plug: ImageVector
   val PlugFilled: ImageVector
   val Point: ImageVector
@@ -1505,9 +1607,10 @@ interface IconPack {
   val PortOutput: ImageVector
   val PortUsage: ImageVector
   val Portfolio: ImageVector
+  val PortfolioGroups: ImageVector
+  val PortfolioManagement: ImageVector
   val Power: ImageVector
-  val PowerEnterprisePoolsMeteredCapacityIntegration: ImageVector
-  val PowerVirtualServerDisasterRecoveryAutomation: ImageVector
+  val PreProdEnvironment: ImageVector
   val PresentationFile: ImageVector
   val Pressure: ImageVector
   val PressureFilled: ImageVector
@@ -1519,9 +1622,17 @@ interface IconPack {
   val PricingTailored: ImageVector
   val PricingTraditional: ImageVector
   val Printer: ImageVector
+  val PriorityHigh: ImageVector
+  val PriorityLow: ImageVector
+  val PrivateNetwork: ImageVector
   val Process: ImageVector
   val ProcessAutomate: ImageVector
   val Product: ImageVector
+  val ProductCategories: ImageVector
+  val ProductionEnvironment: ImageVector
+  val ProductionService: ImageVector
+  val Program: ImageVector
+  val ProgramAction: ImageVector
   val ProgressBar: ImageVector
   val ProgressBarRound: ImageVector
   val Promote: ImageVector
@@ -1531,7 +1642,7 @@ interface IconPack {
   val PullRequest: ImageVector
   val PunctuationCheck: ImageVector
   val Purchase: ImageVector
-  val Qiskit: ImageVector
+  val PurchasingOrganizations: ImageVector
   val QqPlot: ImageVector
   val QrCode: ImageVector
   val QuadrantPlot: ImageVector
@@ -1559,6 +1670,7 @@ interface IconPack {
   val ReadMe: ImageVector
   val ReadingGlasses: ImageVector
   val Receipt: ImageVector
+  val ReceiptVerification: ImageVector
   val RecentlyViewed: ImageVector
   val Recommend: ImageVector
   val Recording: ImageVector
@@ -1571,10 +1683,12 @@ interface IconPack {
   val ReferenceArchitecture: ImageVector
   val ReflectHorizontal: ImageVector
   val ReflectVertical: ImageVector
+  val Refrigerant: ImageVector
   val Reminder: ImageVector
   val ReminderMedical: ImageVector
   val RemoteConnection: ImageVector
   val Renew: ImageVector
+  val RenewAlt: ImageVector
   val Repeat: ImageVector
   val RepeatOne: ImageVector
   val Replicate: ImageVector
@@ -1583,7 +1697,10 @@ interface IconPack {
   val RepoArtifact: ImageVector
   val RepoSourceCode: ImageVector
   val Report: ImageVector
+  val ReportChart: ImageVector
   val ReportData: ImageVector
+  val ReportGrowth: ImageVector
+  val RepresentationTextual: ImageVector
   val RequestQuote: ImageVector
   val RequirementDefinition: ImageVector
   val RequirementUsage: ImageVector
@@ -1602,6 +1719,7 @@ interface IconPack {
   val Rewind10: ImageVector
   val Rewind30: ImageVector
   val Rewind5: ImageVector
+  val Rexx: ImageVector
   val RightPanelClose: ImageVector
   val RightPanelCloseFilled: ImageVector
   val RightPanelOpen: ImageVector
@@ -1633,6 +1751,7 @@ interface IconPack {
   val RuleDataQuality: ImageVector
   val RuleDraft: ImageVector
   val RuleFilled: ImageVector
+  val RuleGroupingDataQuality: ImageVector
   val RuleLocked: ImageVector
   val RulePartial: ImageVector
   val RuleTest: ImageVector
@@ -1668,14 +1787,12 @@ interface IconPack {
   val ScanDisabled: ImageVector
   val ScatterMatrix: ImageVector
   val Schematics: ImageVector
-  val ScisControlTower: ImageVector
-  val ScisTransparentSupply: ImageVector
   val Scooter: ImageVector
   val ScooterFront: ImageVector
   val Screen: ImageVector
   val ScreenMap: ImageVector
-  val ScreenOff: ImageVector
   val ScreenMapSet: ImageVector
+  val ScreenOff: ImageVector
   val Script: ImageVector
   val ScriptReference: ImageVector
   val Search: ImageVector
@@ -1688,15 +1805,18 @@ interface IconPack {
   val Select02: ImageVector
   val SelectWindow: ImageVector
   val Send: ImageVector
+  val SendActionUsage: ImageVector
   val SendAlt: ImageVector
   val SendAltFilled: ImageVector
   val SendBackward: ImageVector
   val SendFilled: ImageVector
   val SendToBack: ImageVector
-  val SendActionUsage: ImageVector
+  val Sensor: ImageVector
+  val SequentialPalette: ImageVector
   val ServerDns: ImageVector
   val ServerProxy: ImageVector
   val ServerTime: ImageVector
+  val ServerTimeUsage: ImageVector
   val ServerlessFleet: ImageVector
   val ServiceDesk: ImageVector
   val ServiceId: ImageVector
@@ -1708,6 +1828,7 @@ interface IconPack {
   val SettingsEdit: ImageVector
   val SettingsServices: ImageVector
   val SettingsView: ImageVector
+  val Shadow: ImageVector
   val ShapeExcept: ImageVector
   val ShapeExclude: ImageVector
   val ShapeIntersect: ImageVector
@@ -1716,6 +1837,9 @@ interface IconPack {
   val Shapes: ImageVector
   val Share: ImageVector
   val ShareKnowledge: ImageVector
+  val ShieldAlert: ImageVector
+  val ShieldInfinity: ImageVector
+  val ShipmentDelivery: ImageVector
   val ShoppingBag: ImageVector
   val ShoppingCart: ImageVector
   val ShoppingCartArrowDown: ImageVector
@@ -1767,13 +1891,14 @@ interface IconPack {
   val SnowScatteredNight: ImageVector
   val Snowflake: ImageVector
   val Soccer: ImageVector
+  val Socket: ImageVector
   val SoftwareResource: ImageVector
   val SoftwareResourceCluster: ImageVector
-  val SoftwareResourceResource: ImageVector
+  val SoftwareResourceReference: ImageVector
   val SoilMoisture: ImageVector
-  val SoilTemperature: ImageVector
   val SoilMoistureField: ImageVector
   val SoilMoistureGlobal: ImageVector
+  val SoilTemperature: ImageVector
   val SoilTemperatureField: ImageVector
   val SoilTemperatureGlobal: ImageVector
   val SolarPanel: ImageVector
@@ -1793,6 +1918,7 @@ interface IconPack {
   val SpyreAccelerator: ImageVector
   val SquareFill: ImageVector
   val SquareOutline: ImageVector
+  val SquareSlash: ImageVector
   val SquareSolid: ImageVector
   val StackLimitation: ImageVector
   val Stamp: ImageVector
@@ -1800,6 +1926,8 @@ interface IconPack {
   val StarFilled: ImageVector
   val StarHalf: ImageVector
   val StarReview: ImageVector
+  val StateDefinition: ImageVector
+  val StateExhibit: ImageVector
   val StayInside: ImageVector
   val StemLeafPlot: ImageVector
   val Stethoscope: ImageVector
@@ -1814,9 +1942,12 @@ interface IconPack {
   val StoragePool: ImageVector
   val StorageRequest: ImageVector
   val Store: ImageVector
+  val Storm: ImageVector
   val StormTracker: ImageVector
   val StrategyPlay: ImageVector
+  val Stratus: ImageVector
   val Strawberry: ImageVector
+  val StreamingEmbedded: ImageVector
   val StringInteger: ImageVector
   val StringText: ImageVector
   val Subclassification: ImageVector
@@ -1826,6 +1957,7 @@ interface IconPack {
   val SubjectDefinition: ImageVector
   val SubjectUsage: ImageVector
   val SubnetAclRules: ImageVector
+  val Subprocess: ImageVector
   val Subsetting: ImageVector
   val Subtract: ImageVector
   val SubtractAlt: ImageVector
@@ -1844,16 +1976,20 @@ interface IconPack {
   val Sustainability: ImageVector
   val Swim: ImageVector
   val SwimlaneDVertical: ImageVector
+  val Switch: ImageVector
   val SwitchLayer2: ImageVector
   val SwitchLayer3: ImageVector
   val Switcher: ImageVector
+  val Swot: ImageVector
+  val SwotFilled: ImageVector
   val SyncSettings: ImageVector
   val SysProvision: ImageVector
-  val SysplexDistributor: ImageVector
   val TIF: ImageVector
   val TSV: ImageVector
   val TXT: ImageVector
+  val TXTReference: ImageVector
   val Table: ImageVector
+  val TableAdd: ImageVector
   val TableAlias: ImageVector
   val TableBuilt: ImageVector
   val TableOfContents: ImageVector
@@ -1868,16 +2004,22 @@ interface IconPack {
   val TagImport: ImageVector
   val TagNone: ImageVector
   val Tank: ImageVector
+  val Target: ImageVector
   val Task: ImageVector
   val TaskAdd: ImageVector
   val TaskApproved: ImageVector
   val TaskAssetView: ImageVector
+  val TaskBlank: ImageVector
   val TaskComplete: ImageVector
+  val TaskEdit: ImageVector
+  val TaskHold: ImageVector
   val TaskLocation: ImageVector
+  val TaskProgress: ImageVector
   val TaskRemove: ImageVector
   val TaskSettings: ImageVector
   val TaskStar: ImageVector
   val TaskTools: ImageVector
+  val TaskUser: ImageVector
   val TaskView: ImageVector
   val Taste: ImageVector
   val Taxi: ImageVector
@@ -1924,8 +2066,10 @@ interface IconPack {
   val TextLeading: ImageVector
   val TextLineSpacing: ImageVector
   val TextLink: ImageVector
+  val TextLinkAnalysis: ImageVector
   val TextLongParagraph: ImageVector
   val TextMining: ImageVector
+  val TextMiningApplier: ImageVector
   val TextNewLine: ImageVector
   val TextScale: ImageVector
   val TextSelection: ImageVector
@@ -1938,18 +2082,16 @@ interface IconPack {
   val TextUnderline: ImageVector
   val TextVerticalAlignment: ImageVector
   val TextWrap: ImageVector
-  val TextLinkAnalysis: ImageVector
-  val TextMiningApplier: ImageVector
   val Theater: ImageVector
   val ThisSideUp: ImageVector
   val Thumbnail1: ImageVector
   val Thumbnail2: ImageVector
   val ThumbsDown: ImageVector
+  val ThumbsDownFilled: ImageVector
   val ThumbsUp: ImageVector
   val ThumbsUpDouble: ImageVector
-  val ThumbsDownFilled: ImageVector
-  val ThumbsUpFilled: ImageVector
   val ThumbsUpDoubleFilled: ImageVector
+  val ThumbsUpFilled: ImageVector
   val Thunderstorm: ImageVector
   val ThunderstormScattered: ImageVector
   val ThunderstormScatteredNight: ImageVector
@@ -1957,11 +2099,18 @@ interface IconPack {
   val ThunderstormStrong: ImageVector
   val Ticket: ImageVector
   val Tides: ImageVector
+  val Tilde: ImageVector
+  val TildeLarge: ImageVector
   val Time: ImageVector
   val TimeFilled: ImageVector
   val TimePlot: ImageVector
+  val Timeline: ImageVector
   val Timer: ImageVector
   val TimingBelt: ImageVector
+  val ToggleOff: ImageVector
+  val ToggleOffFill: ImageVector
+  val ToggleOn: ImageVector
+  val ToggleOnFill: ImageVector
   val ToolBox: ImageVector
   val ToolKit: ImageVector
   val Tools: ImageVector
@@ -1971,13 +2120,14 @@ interface IconPack {
   val Tornado: ImageVector
   val TornadoWarning: ImageVector
   val Touch1: ImageVector
-  val Touch1Filled: ImageVector
   val Touch1Down: ImageVector
   val Touch1DownFilled: ImageVector
+  val Touch1Filled: ImageVector
   val Touch2: ImageVector
   val Touch2Filled: ImageVector
   val TouchInteraction: ImageVector
   val Tour: ImageVector
+  val Trace: ImageVector
   val TrafficCone: ImageVector
   val TrafficEvent: ImageVector
   val TrafficFlow: ImageVector
@@ -1995,6 +2145,7 @@ interface IconPack {
   val TransformCode: ImageVector
   val TransformInstructions: ImageVector
   val TransformLanguage: ImageVector
+  val TransformPipeline: ImageVector
   val Transgender: ImageVector
   val Translate: ImageVector
   val TransmissionLte: ImageVector
@@ -2016,28 +2167,32 @@ interface IconPack {
   val Trophy: ImageVector
   val TrophyFilled: ImageVector
   val TropicalStorm: ImageVector
-  val TropicalWarning: ImageVector
   val TropicalStormModelTracks: ImageVector
   val TropicalStormTracks: ImageVector
+  val TropicalWarning: ImageVector
+  val TryCatch: ImageVector
   val Tsq: ImageVector
   val Tsunami: ImageVector
   val Tuning: ImageVector
   val TwoFactorAuthentication: ImageVector
   val TwoPersonLift: ImageVector
-  val TXTReference: ImageVector
   val TypePattern: ImageVector
   val Types: ImageVector
   val URL: ImageVector
   val USB: ImageVector
   val Umbrella: ImageVector
+  val UnassignedWorkOrder: ImageVector
   val Undefined: ImageVector
   val UndefinedFilled: ImageVector
   val Undo: ImageVector
+  val UnfoldOpen: ImageVector
   val UngroupObjects: ImageVector
   val Unknown: ImageVector
   val UnknownFilled: ImageVector
   val Unlink: ImageVector
   val Unlocked: ImageVector
+  val UnlockedFilled: ImageVector
+  val Unplug: ImageVector
   val Unsaved: ImageVector
   val UpToTop: ImageVector
   val UpdateComplete: ImageVector
@@ -2047,6 +2202,7 @@ interface IconPack {
   val Upstream: ImageVector
   val UsageIncludedUseCase: ImageVector
   val UseCaseDefinition: ImageVector
+  val UseCaseInclude: ImageVector
   val UseCaseUsage: ImageVector
   val User: ImageVector
   val UserAccess: ImageVector
@@ -2067,9 +2223,11 @@ interface IconPack {
   val UserFollow: ImageVector
   val UserIdentification: ImageVector
   val UserMilitary: ImageVector
+  val UserMinus: ImageVector
   val UserMultiple: ImageVector
   val UserOnline: ImageVector
   val UserProfile: ImageVector
+  val UserProfileAlt: ImageVector
   val UserRole: ImageVector
   val UserService: ImageVector
   val UserServiceDesk: ImageVector
@@ -2078,7 +2236,7 @@ interface IconPack {
   val UserSpeaker: ImageVector
   val UserSponsor: ImageVector
   val UserXRay: ImageVector
-  val UserProfileAlt: ImageVector
+  val UtilityExpense: ImageVector
   val UvIndex: ImageVector
   val UvIndexAlt: ImageVector
   val UvIndexFilled: ImageVector
@@ -2107,23 +2265,27 @@ interface IconPack {
   val VideoOffFilled: ImageVector
   val VideoPlayer: ImageVector
   val View: ImageVector
+  val ViewDefinition: ImageVector
   val ViewFilled: ImageVector
+  val ViewMatrix: ImageVector
   val ViewMode1: ImageVector
   val ViewMode2: ImageVector
   val ViewNext: ImageVector
   val ViewOff: ImageVector
   val ViewOffFilled: ImageVector
+  val ViewTable: ImageVector
+  val VintageMac: ImageVector
   val VirtualColumn: ImageVector
+  val VirtualColumnKey: ImageVector
   val VirtualDesktop: ImageVector
   val VirtualMachine: ImageVector
   val VirtualPrivateCloud: ImageVector
-  val VirtualColumnKey: ImageVector
-  val VirtualPrivateCloudAlt: ImageVector
+  val VisualInspection: ImageVector
   val VisualRecognition: ImageVector
   val Vlan: ImageVector
-  val VlanIbm: ImageVector
   val VmdkDisk: ImageVector
   val VoiceActivate: ImageVector
+  val VoiceMode: ImageVector
   val Voicemail: ImageVector
   val VolumeBlockStorage: ImageVector
   val VolumeDown: ImageVector
@@ -2148,6 +2310,7 @@ interface IconPack {
   val WarningAltInverted: ImageVector
   val WarningAltInvertedFilled: ImageVector
   val WarningDiamond: ImageVector
+  val WarningDiamondFill: ImageVector
   val WarningFilled: ImageVector
   val WarningHex: ImageVector
   val WarningHexFilled: ImageVector
@@ -2156,38 +2319,32 @@ interface IconPack {
   val WarningSquare: ImageVector
   val WarningSquareFilled: ImageVector
   val Watch: ImageVector
-  val Watson: ImageVector
-  val WatsonMachineLearning: ImageVector
-  val Watsonx: ImageVector
-  val WatsonxAi: ImageVector
-  val WatsonxData: ImageVector
-  val WatsonxGovernance: ImageVector
   val WaveDirection: ImageVector
   val WaveHeight: ImageVector
   val WavePeriod: ImageVector
   val Waveform: ImageVector
-  val WeatherStation: ImageVector
   val WeatherFrontCold: ImageVector
   val WeatherFrontStationary: ImageVector
   val WeatherFrontWarm: ImageVector
-  val Webhook: ImageVector
+  val WeatherStation: ImageVector
   val WebServicesCluster: ImageVector
   val WebServicesContainer: ImageVector
   val WebServicesDefinition: ImageVector
   val WebServicesService: ImageVector
   val WebServicesTask: ImageVector
   val WebServicesTaskDefinitionVersion: ImageVector
+  val Webhook: ImageVector
   val Websheet: ImageVector
   val Wheat: ImageVector
   val WhileLoop: ImageVector
   val WhitePaper: ImageVector
   val Wifi: ImageVector
   val WifiBridge: ImageVector
+  val WifiBridgeAlt: ImageVector
   val WifiController: ImageVector
   val WifiNotSecure: ImageVector
   val WifiOff: ImageVector
   val WifiSecure: ImageVector
-  val WifiBridgeAlt: ImageVector
   val Wikis: ImageVector
   val WindGusts: ImageVector
   val WindPower: ImageVector
@@ -2212,10 +2369,7 @@ interface IconPack {
   val XML: ImageVector
   val YAxis: ImageVector
   val ZAxis: ImageVector
-  val ZHyperLink: ImageVector
   val ZIP: ImageVector
-  val ZLpar: ImageVector
-  val ZSystems: ImageVector
   val ZIPReference: ImageVector
   val ZoomArea: ImageVector
   val ZoomFit: ImageVector
@@ -2224,6677 +2378,4760 @@ interface IconPack {
   val ZoomOut: ImageVector
   val ZoomOutArea: ImageVector
   val ZoomReset: ImageVector
-  val Zos: ImageVector
-  val ZosSysplex: ImageVector
+
   val entries: Map<String, ImageVector>
 }
 
-internal object DefaultIconPack : IconPack {
-  override val FourK: ImageVector
-    get() = dev.tireless.icons.carbon.FourK
-
-  override val FourKFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FourKFilled
-
-  override val AI: ImageVector
-    get() = dev.tireless.icons.carbon.AI
-
-  override val AcceptActionUsage: ImageVector
-    get() = dev.tireless.icons.carbon.AcceptActionUsage
-
-  override val Accessibility: ImageVector
-    get() = dev.tireless.icons.carbon.Accessibility
-
-  override val AccessibilityAlt: ImageVector
-    get() = dev.tireless.icons.carbon.AccessibilityAlt
-
-  override val AccessibilityColor: ImageVector
-    get() = dev.tireless.icons.carbon.AccessibilityColor
-
-  override val AccessibilityColorFilled: ImageVector
-    get() = dev.tireless.icons.carbon.AccessibilityColorFilled
-
-  override val Account: ImageVector
-    get() = dev.tireless.icons.carbon.Account
-
-  override val AccumulationIce: ImageVector
-    get() = dev.tireless.icons.carbon.AccumulationIce
-
-  override val AccumulationPrecipitation: ImageVector
-    get() = dev.tireless.icons.carbon.AccumulationPrecipitation
-
-  override val AccumulationRain: ImageVector
-    get() = dev.tireless.icons.carbon.AccumulationRain
-
-  override val AccumulationSnow: ImageVector
-    get() = dev.tireless.icons.carbon.AccumulationSnow
-
-  override val ActionDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.ActionDefinition
-
-  override val ActionUsage: ImageVector
-    get() = dev.tireless.icons.carbon.ActionUsage
-
-  override val Activity: ImageVector
-    get() = dev.tireless.icons.carbon.Activity
-
-  override val Add: ImageVector
-    get() = dev.tireless.icons.carbon.Add
-
-  override val AddAlt: ImageVector
-    get() = dev.tireless.icons.carbon.AddAlt
-
-  override val AddChildNode: ImageVector
-    get() = dev.tireless.icons.carbon.AddChildNode
-
-  override val AddComment: ImageVector
-    get() = dev.tireless.icons.carbon.AddComment
-
-  override val AddFilled: ImageVector
-    get() = dev.tireless.icons.carbon.AddFilled
-
-  override val AddLarge: ImageVector
-    get() = dev.tireless.icons.carbon.AddLarge
-
-  override val AddParentNode: ImageVector
-    get() = dev.tireless.icons.carbon.AddParentNode
-
-  override val AggregatorCountRows: ImageVector
-    get() = dev.tireless.icons.carbon.AggregatorCountRows
-
-  override val AggregatorRecalculation: ImageVector
-    get() = dev.tireless.icons.carbon.AggregatorRecalculation
-
-  override val AgricultureAnalytics: ImageVector
-    get() = dev.tireless.icons.carbon.AgricultureAnalytics
-
-  override val AiBusinessImpactAssessment: ImageVector
-    get() = dev.tireless.icons.carbon.AiBusinessImpactAssessment
-
-  override val AiFinancialSustainabilityCheck: ImageVector
-    get() = dev.tireless.icons.carbon.AiFinancialSustainabilityCheck
-
-  override val AiGenerate: ImageVector
-    get() = dev.tireless.icons.carbon.AiGenerate
-
-  override val AiLabel: ImageVector
-    get() = dev.tireless.icons.carbon.AiLabel
-
-  override val AiLaunch: ImageVector
-    get() = dev.tireless.icons.carbon.AiLaunch
-
-  override val AiRecommend: ImageVector
-    get() = dev.tireless.icons.carbon.AiRecommend
-
-  override val AiGovernanceLifecycle: ImageVector
-    get() = dev.tireless.icons.carbon.AiGovernanceLifecycle
-
-  override val AiGovernanceTracked: ImageVector
-    get() = dev.tireless.icons.carbon.AiGovernanceTracked
-
-  override val AiGovernanceUntracked: ImageVector
-    get() = dev.tireless.icons.carbon.AiGovernanceUntracked
-
-  override val AirlineDigitalGate: ImageVector
-    get() = dev.tireless.icons.carbon.AirlineDigitalGate
-
-  override val AirlineManageGates: ImageVector
-    get() = dev.tireless.icons.carbon.AirlineManageGates
-
-  override val AirlinePassengerCare: ImageVector
-    get() = dev.tireless.icons.carbon.AirlinePassengerCare
-
-  override val AirlineRapidBoard: ImageVector
-    get() = dev.tireless.icons.carbon.AirlineRapidBoard
-
-  override val Airplay: ImageVector
-    get() = dev.tireless.icons.carbon.Airplay
-
-  override val AirplayFilled: ImageVector
-    get() = dev.tireless.icons.carbon.AirplayFilled
-
-  override val Airport01: ImageVector
-    get() = dev.tireless.icons.carbon.Airport01
-
-  override val Airport02: ImageVector
-    get() = dev.tireless.icons.carbon.Airport02
-
-  override val AirportLocation: ImageVector
-    get() = dev.tireless.icons.carbon.AirportLocation
-
-  override val Alarm: ImageVector
-    get() = dev.tireless.icons.carbon.Alarm
-
-  override val AlarmAdd: ImageVector
-    get() = dev.tireless.icons.carbon.AlarmAdd
-
-  override val AlarmSubtract: ImageVector
-    get() = dev.tireless.icons.carbon.AlarmSubtract
-
-  override val AlignHorizontalCenter: ImageVector
-    get() = dev.tireless.icons.carbon.AlignHorizontalCenter
-
-  override val AlignHorizontalLeft: ImageVector
-    get() = dev.tireless.icons.carbon.AlignHorizontalLeft
-
-  override val AlignHorizontalRight: ImageVector
-    get() = dev.tireless.icons.carbon.AlignHorizontalRight
-
-  override val AlignVerticalBottom: ImageVector
-    get() = dev.tireless.icons.carbon.AlignVerticalBottom
-
-  override val AlignVerticalCenter: ImageVector
-    get() = dev.tireless.icons.carbon.AlignVerticalCenter
-
-  override val AlignVerticalTop: ImageVector
-    get() = dev.tireless.icons.carbon.AlignVerticalTop
-
-  override val AlignBoxBottomCenter: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxBottomCenter
-
-  override val AlignBoxBottomLeft: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxBottomLeft
-
-  override val AlignBoxBottomRight: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxBottomRight
-
-  override val AlignBoxMiddleCenter: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxMiddleCenter
-
-  override val AlignBoxMiddleLeft: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxMiddleLeft
-
-  override val AlignBoxMiddleRight: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxMiddleRight
-
-  override val AlignBoxTopCenter: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxTopCenter
-
-  override val AlignBoxTopLeft: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxTopLeft
-
-  override val AlignBoxTopRight: ImageVector
-    get() = dev.tireless.icons.carbon.AlignBoxTopRight
-
-  override val Analytics: ImageVector
-    get() = dev.tireless.icons.carbon.Analytics
-
-  override val AnalyticsCustom: ImageVector
-    get() = dev.tireless.icons.carbon.AnalyticsCustom
-
-  override val AnalyticsReference: ImageVector
-    get() = dev.tireless.icons.carbon.AnalyticsReference
-
-  override val Anchor: ImageVector
-    get() = dev.tireless.icons.carbon.Anchor
-
-  override val Aperture: ImageVector
-    get() = dev.tireless.icons.carbon.Aperture
-
-  override val Api: ImageVector
-    get() = dev.tireless.icons.carbon.Api
-
+@Suppress("ktlint:standard:property-naming")
+object DefaultIconPack : IconPack {
   override val API1: ImageVector
-    get() = dev.tireless.icons.carbon.API1
-
+    get() = dev.tireless.icons.carbon.organization.file.API1
+  override val AcceptActionUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.AcceptActionUsage
+  override val Accessibility: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.Accessibility
+  override val AccessibilityAlt: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.AccessibilityAlt
+  override val AccessibilityColor: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.AccessibilityColor
+  override val AccessibilityColorFilled: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.AccessibilityColorFilled
+  override val Account: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Account
+  override val AccumulationIce: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.AccumulationIce
+  override val AccumulationPrecipitation: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.AccumulationPrecipitation
+  override val AccumulationRain: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.AccumulationRain
+  override val AccumulationSnow: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.AccumulationSnow
+  override val ActionDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ActionDefinition
+  override val ActionUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ActionUsage
+  override val Activity: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Activity
+  override val ActivityTask: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.ActivityTask
+  override val AdapterNotification: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.AdapterNotification
+  override val Add: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.Add
+  override val AddAlt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.AddAlt
+  override val AddChildNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AddChildNode
+  override val AddComment: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.AddComment
+  override val AddFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.AddFilled
+  override val AddLarge: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.AddLarge
+  override val AddParentNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AddParentNode
+  override val AddServer: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.AddServer
+  override val AggregatorCountRows: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AggregatorCountRows
+  override val AggregatorRecalculation: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AggregatorRecalculation
+  override val AgricultureAnalytics: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.AgricultureAnalytics
+  override val AiAgent: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiAgent
+  override val AiAgentDetached: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiAgentDetached
+  override val AiBusinessImpactAssessment: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiBusinessImpactAssessment
+  override val AiGenerate: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiGenerate
+  override val AiGovernanceLifecycle: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiGovernanceLifecycle
+  override val AiGovernanceTracked: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiGovernanceTracked
+  override val AiGovernanceUntracked: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiGovernanceUntracked
+  override val AiLabel: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiLabel
+  override val AiLaunch: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiLaunch
+  override val AiObservability: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiObservability
+  override val AiRecommend: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.AiRecommend
+  override val AirlineDigitalGate: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.AirlineDigitalGate
+  override val AirlineManageGates: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.AirlineManageGates
+  override val AirlinePassengerCare: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.AirlinePassengerCare
+  override val AirlineRapidBoard: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.AirlineRapidBoard
+  override val Airplay: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Airplay
+  override val AirplayFilled: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.AirplayFilled
+  override val Airport01: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Airport01
+  override val Airport02: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Airport02
+  override val AirportLocation: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.AirportLocation
+  override val Alarm: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.Alarm
+  override val AlarmAdd: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.AlarmAdd
+  override val AlarmSubtract: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.AlarmSubtract
+  override val AlignBoxBottomCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxBottomCenter
+  override val AlignBoxBottomLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxBottomLeft
+  override val AlignBoxBottomRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxBottomRight
+  override val AlignBoxMiddleCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxMiddleCenter
+  override val AlignBoxMiddleLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxMiddleLeft
+  override val AlignBoxMiddleRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxMiddleRight
+  override val AlignBoxTopCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxTopCenter
+  override val AlignBoxTopLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxTopLeft
+  override val AlignBoxTopRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxTopRight
+  override val AlignHorizontalCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalCenter
+  override val AlignHorizontalLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalLeft
+  override val AlignHorizontalRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalRight
+  override val AlignVerticalBottom: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalBottom
+  override val AlignVerticalCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalCenter
+  override val AlignVerticalTop: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalTop
+  override val Analytics: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Analytics
+  override val AnalyticsCustom: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AnalyticsCustom
+  override val AnalyticsReference: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AnalyticsReference
+  override val Anchor: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.Anchor
+  override val Aperture: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Aperture
+  override val Api: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Api
   override val ApiKey: ImageVector
-    get() = dev.tireless.icons.carbon.ApiKey
-
+    get() = dev.tireless.icons.carbon.organization.file.ApiKey
   override val App: ImageVector
-    get() = dev.tireless.icons.carbon.App
-
+    get() = dev.tireless.icons.carbon.organization.file.App
   override val AppConnectivity: ImageVector
-    get() = dev.tireless.icons.carbon.AppConnectivity
-
+    get() = dev.tireless.icons.carbon.organization.data.AppConnectivity
   override val Apple: ImageVector
-    get() = dev.tireless.icons.carbon.Apple
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Apple
   override val AppleDash: ImageVector
-    get() = dev.tireless.icons.carbon.AppleDash
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.AppleDash
   override val Application: ImageVector
-    get() = dev.tireless.icons.carbon.Application
-
+    get() = dev.tireless.icons.carbon.organization.file.Application
   override val ApplicationMobile: ImageVector
-    get() = dev.tireless.icons.carbon.ApplicationMobile
-
+    get() = dev.tireless.icons.carbon.organization.systems.ApplicationMobile
   override val ApplicationVirtual: ImageVector
-    get() = dev.tireless.icons.carbon.ApplicationVirtual
-
+    get() = dev.tireless.icons.carbon.organization.systems.ApplicationVirtual
   override val ApplicationWeb: ImageVector
-    get() = dev.tireless.icons.carbon.ApplicationWeb
-
+    get() = dev.tireless.icons.carbon.organization.systems.ApplicationWeb
   override val Apps: ImageVector
-    get() = dev.tireless.icons.carbon.Apps
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Apps
   override val Archive: ImageVector
-    get() = dev.tireless.icons.carbon.Archive
-
+    get() = dev.tireless.icons.carbon.organization.data.Archive
   override val Area: ImageVector
-    get() = dev.tireless.icons.carbon.Area
-
+    get() = dev.tireless.icons.carbon.actions.operations.Area
   override val AreaCustom: ImageVector
-    get() = dev.tireless.icons.carbon.AreaCustom
-
+    get() = dev.tireless.icons.carbon.actions.operations.AreaCustom
+  override val AreaRangeDashed: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AreaRangeDashed
+  override val AreaRangeSolid: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.AreaRangeSolid
   override val ArithmeticMean: ImageVector
-    get() = dev.tireless.icons.carbon.ArithmeticMean
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArithmeticMean
   override val ArithmeticMedian: ImageVector
-    get() = dev.tireless.icons.carbon.ArithmeticMedian
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArithmeticMedian
   override val Arrange: ImageVector
-    get() = dev.tireless.icons.carbon.Arrange
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Arrange
   override val ArrangeHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.ArrangeHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArrangeHorizontal
   override val ArrangeVertical: ImageVector
-    get() = dev.tireless.icons.carbon.ArrangeVertical
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArrangeVertical
   override val Array: ImageVector
-    get() = dev.tireless.icons.carbon.Array
-
+    get() = dev.tireless.icons.carbon.tools.technology.Array
   override val ArrayBooleans: ImageVector
-    get() = dev.tireless.icons.carbon.ArrayBooleans
-
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayBooleans
+  override val ArrayDateTime: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.ArrayDateTime
   override val ArrayDates: ImageVector
-    get() = dev.tireless.icons.carbon.ArrayDates
-
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayDates
+  override val ArrayDecimal: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayDecimal
+  override val ArrayFiles: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayFiles
   override val ArrayNumbers: ImageVector
-    get() = dev.tireless.icons.carbon.ArrayNumbers
-
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayNumbers
   override val ArrayObjects: ImageVector
-    get() = dev.tireless.icons.carbon.ArrayObjects
-
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayObjects
   override val ArrayStrings: ImageVector
-    get() = dev.tireless.icons.carbon.ArrayStrings
-
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayStrings
+  override val ArrayTime: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.ArrayTime
+  override val ArrayUsers: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ArrayUsers
   override val Arrival: ImageVector
-    get() = dev.tireless.icons.carbon.Arrival
-
+    get() = dev.tireless.icons.carbon.planning.travel.Arrival
   override val ArrowDown: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowDown
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowDown
   override val ArrowDownLeft: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowDownLeft
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowDownLeft
   override val ArrowDownRight: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowDownRight
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowDownRight
   override val ArrowLeft: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowLeft
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowLeft
   override val ArrowRight: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowRight
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowRight
   override val ArrowShiftDown: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowShiftDown
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArrowShiftDown
   override val ArrowUp: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowUp
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowUp
   override val ArrowUpLeft: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowUpLeft
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowUpLeft
   override val ArrowUpRight: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowUpRight
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ArrowUpRight
   override val ArrowsHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowsHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArrowsHorizontal
   override val ArrowsVertical: ImageVector
-    get() = dev.tireless.icons.carbon.ArrowsVertical
-
+    get() = dev.tireless.icons.carbon.actions.operations.ArrowsVertical
   override val Asleep: ImageVector
-    get() = dev.tireless.icons.carbon.Asleep
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Asleep
   override val AsleepFilled: ImageVector
-    get() = dev.tireless.icons.carbon.AsleepFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.AsleepFilled
+  override val Asm: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Asm
   override val Assembly: ImageVector
-    get() = dev.tireless.icons.carbon.Assembly
-
+    get() = dev.tireless.icons.carbon.organization.systems.Assembly
   override val AssemblyCluster: ImageVector
-    get() = dev.tireless.icons.carbon.AssemblyCluster
-
+    get() = dev.tireless.icons.carbon.organization.systems.AssemblyCluster
   override val AssemblyReference: ImageVector
-    get() = dev.tireless.icons.carbon.AssemblyReference
-
+    get() = dev.tireless.icons.carbon.organization.systems.AssemblyReference
   override val Asset: ImageVector
-    get() = dev.tireless.icons.carbon.Asset
-
+    get() = dev.tireless.icons.carbon.tools.technology.Asset
   override val AssetConfirm: ImageVector
-    get() = dev.tireless.icons.carbon.AssetConfirm
-
+    get() = dev.tireless.icons.carbon.tools.technology.AssetConfirm
   override val AssetDigitalTwin: ImageVector
-    get() = dev.tireless.icons.carbon.AssetDigitalTwin
-
+    get() = dev.tireless.icons.carbon.tools.technology.AssetDigitalTwin
+  override val AssetEdit: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.AssetEdit
   override val AssetMovement: ImageVector
-    get() = dev.tireless.icons.carbon.AssetMovement
-
+    get() = dev.tireless.icons.carbon.tools.technology.AssetMovement
   override val AssetView: ImageVector
-    get() = dev.tireless.icons.carbon.AssetView
-
+    get() = dev.tireless.icons.carbon.tools.technology.AssetView
   override val AssignmentActionUsage: ImageVector
-    get() = dev.tireless.icons.carbon.AssignmentActionUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.AssignmentActionUsage
   override val Asterisk: ImageVector
-    get() = dev.tireless.icons.carbon.Asterisk
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Asterisk
   override val Async: ImageVector
-    get() = dev.tireless.icons.carbon.Async
-
+    get() = dev.tireless.icons.carbon.organization.status.Async
   override val At: ImageVector
-    get() = dev.tireless.icons.carbon.At
-
+    get() = dev.tireless.icons.carbon.tools.technology.At
   override val Attachment: ImageVector
-    get() = dev.tireless.icons.carbon.Attachment
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Attachment
   override val AttributeDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.AttributeDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.AttributeDefinition
   override val AttributeUsage: ImageVector
-    get() = dev.tireless.icons.carbon.AttributeUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.AttributeUsage
   override val AudioConsole: ImageVector
-    get() = dev.tireless.icons.carbon.AudioConsole
-
+    get() = dev.tireless.icons.carbon.tools.technology.AudioConsole
   override val AugmentedReality: ImageVector
-    get() = dev.tireless.icons.carbon.AugmentedReality
-
+    get() = dev.tireless.icons.carbon.tools.technology.AugmentedReality
   override val Automatic: ImageVector
-    get() = dev.tireless.icons.carbon.Automatic
-
+    get() = dev.tireless.icons.carbon.actions.operations.Automatic
   override val Autoscaling: ImageVector
-    get() = dev.tireless.icons.carbon.Autoscaling
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.Autoscaling
   override val Avro: ImageVector
-    get() = dev.tireless.icons.carbon.Avro
-
+    get() = dev.tireless.icons.carbon.organization.file.Avro
   override val Awake: ImageVector
-    get() = dev.tireless.icons.carbon.Awake
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Awake
   override val Badge: ImageVector
-    get() = dev.tireless.icons.carbon.Badge
-
+    get() = dev.tireless.icons.carbon.organization.file.Badge
   override val BaggageClaim: ImageVector
-    get() = dev.tireless.icons.carbon.BaggageClaim
-
+    get() = dev.tireless.icons.carbon.planning.travel.BaggageClaim
+  override val BankVault: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.BankVault
   override val Bar: ImageVector
-    get() = dev.tireless.icons.carbon.Bar
-
+    get() = dev.tireless.icons.carbon.planning.travel.Bar
   override val Barcode: ImageVector
-    get() = dev.tireless.icons.carbon.Barcode
-
+    get() = dev.tireless.icons.carbon.tools.technology.Barcode
   override val BareMetalServer: ImageVector
-    get() = dev.tireless.icons.carbon.BareMetalServer
-
+    get() = dev.tireless.icons.carbon.organization.systems.BareMetalServer
   override val BareMetalServer01: ImageVector
-    get() = dev.tireless.icons.carbon.BareMetalServer01
-
+    get() = dev.tireless.icons.carbon.organization.systems.BareMetalServer01
   override val BareMetalServer02: ImageVector
-    get() = dev.tireless.icons.carbon.BareMetalServer02
-
+    get() = dev.tireless.icons.carbon.organization.systems.BareMetalServer02
   override val BaseDocumentSet: ImageVector
-    get() = dev.tireless.icons.carbon.BaseDocumentSet
-
+    get() = dev.tireless.icons.carbon.organization.file.BaseDocumentSet
   override val Basketball: ImageVector
-    get() = dev.tireless.icons.carbon.Basketball
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Basketball
   override val BastionHost: ImageVector
-    get() = dev.tireless.icons.carbon.BastionHost
-
+    get() = dev.tireless.icons.carbon.organization.systems.BastionHost
   override val Bat: ImageVector
-    get() = dev.tireless.icons.carbon.Bat
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Bat
   override val BatchJob: ImageVector
-    get() = dev.tireless.icons.carbon.BatchJob
-
+    get() = dev.tireless.icons.carbon.organization.systems.BatchJob
   override val BatchJobStep: ImageVector
-    get() = dev.tireless.icons.carbon.BatchJobStep
-
+    get() = dev.tireless.icons.carbon.organization.systems.BatchJobStep
   override val BatteryCharging: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryCharging
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryCharging
   override val BatteryEmpty: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryEmpty
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryEmpty
   override val BatteryError: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryError
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryError
   override val BatteryFull: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryFull
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryFull
   override val BatteryHalf: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryHalf
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryHalf
   override val BatteryLow: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryLow
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryLow
   override val BatteryQuarter: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryQuarter
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryQuarter
   override val BatteryWarning: ImageVector
-    get() = dev.tireless.icons.carbon.BatteryWarning
-
-  override val Bee: ImageVector
-    get() = dev.tireless.icons.carbon.Bee
-
-  override val BeeBat: ImageVector
-    get() = dev.tireless.icons.carbon.BeeBat
-
+    get() = dev.tireless.icons.carbon.tools.technology.BatteryWarning
+  override val Beacon: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.Beacon
   override val Beta: ImageVector
-    get() = dev.tireless.icons.carbon.Beta
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Beta
   override val Bicycle: ImageVector
-    get() = dev.tireless.icons.carbon.Bicycle
-
+    get() = dev.tireless.icons.carbon.planning.travel.Bicycle
   override val Binding01: ImageVector
-    get() = dev.tireless.icons.carbon.Binding01
-
+    get() = dev.tireless.icons.carbon.organization.systems.Binding01
   override val Binding02: ImageVector
-    get() = dev.tireless.icons.carbon.Binding02
-
+    get() = dev.tireless.icons.carbon.organization.systems.Binding02
+  override val BindingConnector: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.BindingConnector
   override val Binoculars: ImageVector
-    get() = dev.tireless.icons.carbon.Binoculars
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Binoculars
   override val BlandAltmanPlot: ImageVector
-    get() = dev.tireless.icons.carbon.BlandAltmanPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.BlandAltmanPlot
   override val BlockStorage: ImageVector
-    get() = dev.tireless.icons.carbon.BlockStorage
-
-  override val Blockchain: ImageVector
-    get() = dev.tireless.icons.carbon.Blockchain
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.BlockStorage
   override val BlockStorageAlt: ImageVector
-    get() = dev.tireless.icons.carbon.BlockStorageAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.BlockStorageAlt
+  override val Blockchain: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Blockchain
   override val Blog: ImageVector
-    get() = dev.tireless.icons.carbon.Blog
-
+    get() = dev.tireless.icons.carbon.tools.technology.Blog
   override val Bluetooth: ImageVector
-    get() = dev.tireless.icons.carbon.Bluetooth
-
+    get() = dev.tireless.icons.carbon.tools.technology.Bluetooth
   override val BluetoothOff: ImageVector
-    get() = dev.tireless.icons.carbon.BluetoothOff
-
+    get() = dev.tireless.icons.carbon.tools.technology.BluetoothOff
   override val Book: ImageVector
-    get() = dev.tireless.icons.carbon.Book
-
+    get() = dev.tireless.icons.carbon.organization.file.Book
   override val Bookmark: ImageVector
-    get() = dev.tireless.icons.carbon.Bookmark
-
+    get() = dev.tireless.icons.carbon.actions.operations.Bookmark
   override val BookmarkAdd: ImageVector
-    get() = dev.tireless.icons.carbon.BookmarkAdd
-
+    get() = dev.tireless.icons.carbon.actions.operations.BookmarkAdd
   override val BookmarkFilled: ImageVector
-    get() = dev.tireless.icons.carbon.BookmarkFilled
-
+    get() = dev.tireless.icons.carbon.actions.operations.BookmarkFilled
   override val Boolean: ImageVector
-    get() = dev.tireless.icons.carbon.Boolean
-
+    get() = dev.tireless.icons.carbon.organization.data.Boolean
   override val Boot: ImageVector
-    get() = dev.tireless.icons.carbon.Boot
-
+    get() = dev.tireless.icons.carbon.planning.travel.Boot
   override val BootVolume: ImageVector
-    get() = dev.tireless.icons.carbon.BootVolume
-
+    get() = dev.tireless.icons.carbon.organization.data.BootVolume
   override val BootVolumeAlt: ImageVector
-    get() = dev.tireless.icons.carbon.BootVolumeAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.BootVolumeAlt
   override val BorderBottom: ImageVector
-    get() = dev.tireless.icons.carbon.BorderBottom
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderBottom
   override val BorderFull: ImageVector
-    get() = dev.tireless.icons.carbon.BorderFull
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderFull
   override val BorderLeft: ImageVector
-    get() = dev.tireless.icons.carbon.BorderLeft
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderLeft
   override val BorderNone: ImageVector
-    get() = dev.tireless.icons.carbon.BorderNone
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderNone
   override val BorderRight: ImageVector
-    get() = dev.tireless.icons.carbon.BorderRight
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderRight
   override val BorderTop: ImageVector
-    get() = dev.tireless.icons.carbon.BorderTop
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BorderTop
   override val Bot: ImageVector
-    get() = dev.tireless.icons.carbon.Bot
-
+    get() = dev.tireless.icons.carbon.tools.technology.Bot
   override val Bottles01: ImageVector
-    get() = dev.tireless.icons.carbon.Bottles01
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Bottles01
   override val Bottles01Dash: ImageVector
-    get() = dev.tireless.icons.carbon.Bottles01Dash
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Bottles01Dash
   override val Bottles02: ImageVector
-    get() = dev.tireless.icons.carbon.Bottles02
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Bottles02
   override val Bottles02Dash: ImageVector
-    get() = dev.tireless.icons.carbon.Bottles02Dash
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Bottles02Dash
   override val BottlesContainer: ImageVector
-    get() = dev.tireless.icons.carbon.BottlesContainer
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.BottlesContainer
   override val BottomPanelClose: ImageVector
-    get() = dev.tireless.icons.carbon.BottomPanelClose
-
+    get() = dev.tireless.icons.carbon.actions.controls.BottomPanelClose
   override val BottomPanelCloseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.BottomPanelCloseFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.BottomPanelCloseFilled
   override val BottomPanelOpen: ImageVector
-    get() = dev.tireless.icons.carbon.BottomPanelOpen
-
+    get() = dev.tireless.icons.carbon.actions.controls.BottomPanelOpen
   override val BottomPanelOpenFilled: ImageVector
-    get() = dev.tireless.icons.carbon.BottomPanelOpenFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.BottomPanelOpenFilled
   override val Box: ImageVector
-    get() = dev.tireless.icons.carbon.Box
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Box
   override val BoxExtraLarge: ImageVector
-    get() = dev.tireless.icons.carbon.BoxExtraLarge
-
+    get() = dev.tireless.icons.carbon.organization.systems.BoxExtraLarge
   override val BoxLarge: ImageVector
-    get() = dev.tireless.icons.carbon.BoxLarge
-
+    get() = dev.tireless.icons.carbon.organization.systems.BoxLarge
   override val BoxMedium: ImageVector
-    get() = dev.tireless.icons.carbon.BoxMedium
-
+    get() = dev.tireless.icons.carbon.organization.systems.BoxMedium
   override val BoxPlot: ImageVector
-    get() = dev.tireless.icons.carbon.BoxPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.BoxPlot
   override val BoxSmall: ImageVector
-    get() = dev.tireless.icons.carbon.BoxSmall
-
+    get() = dev.tireless.icons.carbon.organization.systems.BoxSmall
+  override val BpmnCompensationFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.BpmnCompensationFill
+  override val BpmnCompensationOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.BpmnCompensationOutline
+  override val BpmnConditionalFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.BpmnConditionalFill
+  override val BpmnConditionalOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.BpmnConditionalOutline
+  override val BpmnErrorFill: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.BpmnErrorFill
+  override val BpmnErrorOutline: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.BpmnErrorOutline
+  override val BpmnEscalationFill: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.BpmnEscalationFill
+  override val BpmnEscalationOutline: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.BpmnEscalationOutline
+  override val BpmnLinkFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.BpmnLinkFill
+  override val BpmnLinkOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.BpmnLinkOutline
+  override val Brainstorm: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Brainstorm
+  override val BrainstormFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.BrainstormFilled
   override val Branch: ImageVector
-    get() = dev.tireless.icons.carbon.Branch
-
+    get() = dev.tireless.icons.carbon.actions.operations.Branch
   override val BreakingChange: ImageVector
-    get() = dev.tireless.icons.carbon.BreakingChange
-
+    get() = dev.tireless.icons.carbon.tools.technology.BreakingChange
   override val BrightnessContrast: ImageVector
-    get() = dev.tireless.icons.carbon.BrightnessContrast
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BrightnessContrast
   override val BringForward: ImageVector
-    get() = dev.tireless.icons.carbon.BringForward
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BringForward
   override val BringToFront: ImageVector
-    get() = dev.tireless.icons.carbon.BringToFront
-
-  override val BsamQsamZedc: ImageVector
-    get() = dev.tireless.icons.carbon.BsamQsamZedc
-
+    get() = dev.tireless.icons.carbon.actions.formatting.BringToFront
   override val BuildImage: ImageVector
-    get() = dev.tireless.icons.carbon.BuildImage
-
+    get() = dev.tireless.icons.carbon.tools.technology.BuildImage
   override val BuildRun: ImageVector
-    get() = dev.tireless.icons.carbon.BuildRun
-
+    get() = dev.tireless.icons.carbon.tools.technology.BuildRun
   override val BuildTool: ImageVector
-    get() = dev.tireless.icons.carbon.BuildTool
-
+    get() = dev.tireless.icons.carbon.actions.operations.BuildTool
   override val Building: ImageVector
-    get() = dev.tireless.icons.carbon.Building
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Building
+  override val BuildingElectrical: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.BuildingElectrical
   override val BuildingInsights1: ImageVector
-    get() = dev.tireless.icons.carbon.BuildingInsights1
-
+    get() = dev.tireless.icons.carbon.tools.technology.BuildingInsights1
   override val BuildingInsights2: ImageVector
-    get() = dev.tireless.icons.carbon.BuildingInsights2
-
+    get() = dev.tireless.icons.carbon.tools.technology.BuildingInsights2
   override val BuildingInsights3: ImageVector
-    get() = dev.tireless.icons.carbon.BuildingInsights3
-
+    get() = dev.tireless.icons.carbon.tools.technology.BuildingInsights3
   override val Bullhorn: ImageVector
-    get() = dev.tireless.icons.carbon.Bullhorn
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Bullhorn
   override val Buoy: ImageVector
-    get() = dev.tireless.icons.carbon.Buoy
-
+    get() = dev.tireless.icons.carbon.planning.weather.Buoy
   override val Bus: ImageVector
-    get() = dev.tireless.icons.carbon.Bus
-
+    get() = dev.tireless.icons.carbon.planning.travel.Bus
   override val BusinessMetrics: ImageVector
-    get() = dev.tireless.icons.carbon.BusinessMetrics
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.BusinessMetrics
   override val BusinessProcesses: ImageVector
-    get() = dev.tireless.icons.carbon.BusinessProcesses
-
+    get() = dev.tireless.icons.carbon.tools.technology.BusinessProcesses
   override val ButtonCentered: ImageVector
-    get() = dev.tireless.icons.carbon.ButtonCentered
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ButtonCentered
   override val ButtonFlushLeft: ImageVector
-    get() = dev.tireless.icons.carbon.ButtonFlushLeft
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ButtonFlushLeft
+  override val C: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.C
   override val CAD: ImageVector
-    get() = dev.tireless.icons.carbon.CAD
-
+    get() = dev.tireless.icons.carbon.organization.file.CAD
   override val CDA: ImageVector
-    get() = dev.tireless.icons.carbon.CDA
-
+    get() = dev.tireless.icons.carbon.organization.file.CDA
+  override val CPlusPlus: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.CPlusPlus
   override val CSV: ImageVector
-    get() = dev.tireless.icons.carbon.CSV
-
+    get() = dev.tireless.icons.carbon.organization.file.CSV
   override val CabinCare: ImageVector
-    get() = dev.tireless.icons.carbon.CabinCare
-
+    get() = dev.tireless.icons.carbon.planning.travel.CabinCare
   override val CabinCareAlert: ImageVector
-    get() = dev.tireless.icons.carbon.CabinCareAlert
-
+    get() = dev.tireless.icons.carbon.planning.travel.CabinCareAlert
   override val CabinCareAlt: ImageVector
-    get() = dev.tireless.icons.carbon.CabinCareAlt
-
+    get() = dev.tireless.icons.carbon.planning.travel.CabinCareAlt
   override val Cafe: ImageVector
-    get() = dev.tireless.icons.carbon.Cafe
-
+    get() = dev.tireless.icons.carbon.planning.travel.Cafe
+  override val CafeAlt: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.CafeAlt
   override val Calculation: ImageVector
-    get() = dev.tireless.icons.carbon.Calculation
-
+    get() = dev.tireless.icons.carbon.organization.data.Calculation
   override val CalculationAlt: ImageVector
-    get() = dev.tireless.icons.carbon.CalculationAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.CalculationAlt
   override val Calculator: ImageVector
-    get() = dev.tireless.icons.carbon.Calculator
-
+    get() = dev.tireless.icons.carbon.tools.technology.Calculator
   override val CalculatorCheck: ImageVector
-    get() = dev.tireless.icons.carbon.CalculatorCheck
-
+    get() = dev.tireless.icons.carbon.tools.technology.CalculatorCheck
   override val Calendar: ImageVector
-    get() = dev.tireless.icons.carbon.Calendar
-
+    get() = dev.tireless.icons.carbon.planning.time.Calendar
   override val CalendarAdd: ImageVector
-    get() = dev.tireless.icons.carbon.CalendarAdd
-
+    get() = dev.tireless.icons.carbon.planning.time.CalendarAdd
   override val CalendarAddAlt: ImageVector
-    get() = dev.tireless.icons.carbon.CalendarAddAlt
-
+    get() = dev.tireless.icons.carbon.planning.time.CalendarAddAlt
   override val CalendarHeatMap: ImageVector
-    get() = dev.tireless.icons.carbon.CalendarHeatMap
-
+    get() = dev.tireless.icons.carbon.organization.data.CalendarHeatMap
   override val CalendarSettings: ImageVector
-    get() = dev.tireless.icons.carbon.CalendarSettings
-
+    get() = dev.tireless.icons.carbon.planning.time.CalendarSettings
   override val CalendarTools: ImageVector
-    get() = dev.tireless.icons.carbon.CalendarTools
-
+    get() = dev.tireless.icons.carbon.planning.time.CalendarTools
   override val Calibrate: ImageVector
-    get() = dev.tireless.icons.carbon.Calibrate
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Calibrate
   override val Calls: ImageVector
-    get() = dev.tireless.icons.carbon.Calls
-
+    get() = dev.tireless.icons.carbon.actions.operations.Calls
   override val CallsAll: ImageVector
-    get() = dev.tireless.icons.carbon.CallsAll
-
+    get() = dev.tireless.icons.carbon.actions.operations.CallsAll
   override val CallsIncoming: ImageVector
-    get() = dev.tireless.icons.carbon.CallsIncoming
-
+    get() = dev.tireless.icons.carbon.actions.operations.CallsIncoming
   override val Camera: ImageVector
-    get() = dev.tireless.icons.carbon.Camera
-
+    get() = dev.tireless.icons.carbon.tools.technology.Camera
   override val CameraAction: ImageVector
-    get() = dev.tireless.icons.carbon.CameraAction
-
+    get() = dev.tireless.icons.carbon.tools.technology.CameraAction
   override val Campsite: ImageVector
-    get() = dev.tireless.icons.carbon.Campsite
-
+    get() = dev.tireless.icons.carbon.planning.travel.Campsite
   override val Car: ImageVector
-    get() = dev.tireless.icons.carbon.Car
-
+    get() = dev.tireless.icons.carbon.planning.travel.Car
   override val CarFront: ImageVector
-    get() = dev.tireless.icons.carbon.CarFront
-
+    get() = dev.tireless.icons.carbon.planning.travel.CarFront
   override val Carbon: ImageVector
-    get() = dev.tireless.icons.carbon.Carbon
-
+    get() = dev.tireless.icons.carbon.brand.ibm.Carbon
   override val CarbonAccounting: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonAccounting
-
-  override val CarbonForAEM: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonForAEM
-
-  override val CarbonForIbmDotcom: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonForIbmDotcom
-
-  override val CarbonForIbmProduct: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonForIbmProduct
-
-  override val CarbonForMobile: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonForMobile
-
-  override val CarbonForSalesforce: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonForSalesforce
-
-  override val CarbonUiBuilder: ImageVector
-    get() = dev.tireless.icons.carbon.CarbonUiBuilder
-
+    get() = dev.tireless.icons.carbon.planning.weather.CarbonAccounting
   override val CaretDown: ImageVector
-    get() = dev.tireless.icons.carbon.CaretDown
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CaretDown
   override val CaretLeft: ImageVector
-    get() = dev.tireless.icons.carbon.CaretLeft
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CaretLeft
   override val CaretRight: ImageVector
-    get() = dev.tireless.icons.carbon.CaretRight
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CaretRight
   override val CaretSort: ImageVector
-    get() = dev.tireless.icons.carbon.CaretSort
-
+    get() = dev.tireless.icons.carbon.actions.operations.CaretSort
   override val CaretSortDown: ImageVector
-    get() = dev.tireless.icons.carbon.CaretSortDown
-
+    get() = dev.tireless.icons.carbon.actions.operations.CaretSortDown
   override val CaretSortUp: ImageVector
-    get() = dev.tireless.icons.carbon.CaretSortUp
-
+    get() = dev.tireless.icons.carbon.actions.operations.CaretSortUp
   override val CaretUp: ImageVector
-    get() = dev.tireless.icons.carbon.CaretUp
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CaretUp
   override val CarouselHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.CarouselHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CarouselHorizontal
   override val CarouselVertical: ImageVector
-    get() = dev.tireless.icons.carbon.CarouselVertical
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CarouselVertical
   override val Catalog: ImageVector
-    get() = dev.tireless.icons.carbon.Catalog
-
+    get() = dev.tireless.icons.carbon.organization.file.Catalog
   override val CatalogPublish: ImageVector
-    get() = dev.tireless.icons.carbon.CatalogPublish
-
+    get() = dev.tireless.icons.carbon.actions.operations.CatalogPublish
+  override val CategoricalPalette: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.CategoricalPalette
   override val Categories: ImageVector
-    get() = dev.tireless.icons.carbon.Categories
-
+    get() = dev.tireless.icons.carbon.organization.file.Categories
   override val Category: ImageVector
-    get() = dev.tireless.icons.carbon.Category
-
+    get() = dev.tireless.icons.carbon.organization.file.Category
   override val CategoryAdd: ImageVector
-    get() = dev.tireless.icons.carbon.CategoryAdd
-
+    get() = dev.tireless.icons.carbon.organization.file.CategoryAdd
   override val CategoryAnd: ImageVector
-    get() = dev.tireless.icons.carbon.CategoryAnd
-
+    get() = dev.tireless.icons.carbon.organization.file.CategoryAnd
   override val CategoryNew: ImageVector
-    get() = dev.tireless.icons.carbon.CategoryNew
-
+    get() = dev.tireless.icons.carbon.organization.file.CategoryNew
   override val CategoryNewEach: ImageVector
-    get() = dev.tireless.icons.carbon.CategoryNewEach
-
+    get() = dev.tireless.icons.carbon.organization.file.CategoryNewEach
   override val Caution: ImageVector
-    get() = dev.tireless.icons.carbon.Caution
-
+    get() = dev.tireless.icons.carbon.organization.status.Caution
   override val CautionInverted: ImageVector
-    get() = dev.tireless.icons.carbon.CautionInverted
-
+    get() = dev.tireless.icons.carbon.organization.status.CautionInverted
+  override val Cbl: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Cbl
   override val CellTower: ImageVector
-    get() = dev.tireless.icons.carbon.CellTower
-
+    get() = dev.tireless.icons.carbon.tools.technology.CellTower
   override val CenterCircle: ImageVector
-    get() = dev.tireless.icons.carbon.CenterCircle
-
+    get() = dev.tireless.icons.carbon.actions.operations.CenterCircle
   override val CenterSquare: ImageVector
-    get() = dev.tireless.icons.carbon.CenterSquare
-
+    get() = dev.tireless.icons.carbon.actions.operations.CenterSquare
   override val CenterToFit: ImageVector
-    get() = dev.tireless.icons.carbon.CenterToFit
-
+    get() = dev.tireless.icons.carbon.actions.controls.CenterToFit
   override val Certificate: ImageVector
-    get() = dev.tireless.icons.carbon.Certificate
-
+    get() = dev.tireless.icons.carbon.organization.file.Certificate
   override val CertificateCheck: ImageVector
-    get() = dev.tireless.icons.carbon.CertificateCheck
-
+    get() = dev.tireless.icons.carbon.organization.file.CertificateCheck
   override val ChangeCatalog: ImageVector
-    get() = dev.tireless.icons.carbon.ChangeCatalog
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChangeCatalog
+  override val ChangeCircle: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.ChangeCircle
   override val Channels: ImageVector
-    get() = dev.tireless.icons.carbon.Channels
-
+    get() = dev.tireless.icons.carbon.tools.technology.Channels
   override val CharacterDecimal: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterDecimal
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterDecimal
   override val CharacterFraction: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterFraction
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterFraction
   override val CharacterInteger: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterInteger
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterInteger
   override val CharacterLowerCase: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterLowerCase
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterLowerCase
   override val CharacterNegativeNumber: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterNegativeNumber
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterNegativeNumber
   override val CharacterPatterns: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterPatterns
-
+    get() = dev.tireless.icons.carbon.organization.data.CharacterPatterns
   override val CharacterSentenceCase: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterSentenceCase
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterSentenceCase
   override val CharacterUpperCase: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterUpperCase
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterUpperCase
   override val CharacterWholeNumber: ImageVector
-    get() = dev.tireless.icons.carbon.CharacterWholeNumber
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.CharacterWholeNumber
   override val ChargingStation: ImageVector
-    get() = dev.tireless.icons.carbon.ChargingStation
-
+    get() = dev.tireless.icons.carbon.planning.travel.ChargingStation
   override val ChargingStationFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ChargingStationFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.ChargingStationFilled
   override val Chart3D: ImageVector
-    get() = dev.tireless.icons.carbon.Chart3D
-
+    get() = dev.tireless.icons.carbon.organization.data.Chart3D
   override val ChartArea: ImageVector
-    get() = dev.tireless.icons.carbon.ChartArea
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartArea
   override val ChartAreaSmooth: ImageVector
-    get() = dev.tireless.icons.carbon.ChartAreaSmooth
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartAreaSmooth
   override val ChartAreaStepper: ImageVector
-    get() = dev.tireless.icons.carbon.ChartAreaStepper
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartAreaStepper
   override val ChartAverage: ImageVector
-    get() = dev.tireless.icons.carbon.ChartAverage
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartAverage
   override val ChartBar: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBar
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBar
   override val ChartBarFloating: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBarFloating
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBarFloating
   override val ChartBarOverlay: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBarOverlay
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBarOverlay
   override val ChartBarStacked: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBarStacked
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBarStacked
   override val ChartBarTarget: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBarTarget
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBarTarget
   override val ChartBubble: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBubble
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBubble
   override val ChartBubblePacked: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBubblePacked
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBubblePacked
   override val ChartBullet: ImageVector
-    get() = dev.tireless.icons.carbon.ChartBullet
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartBullet
   override val ChartCandlestick: ImageVector
-    get() = dev.tireless.icons.carbon.ChartCandlestick
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartCandlestick
   override val ChartClusterBar: ImageVector
-    get() = dev.tireless.icons.carbon.ChartClusterBar
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartClusterBar
   override val ChartColumn: ImageVector
-    get() = dev.tireless.icons.carbon.ChartColumn
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartColumn
   override val ChartColumnFloating: ImageVector
-    get() = dev.tireless.icons.carbon.ChartColumnFloating
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartColumnFloating
   override val ChartColumnTarget: ImageVector
-    get() = dev.tireless.icons.carbon.ChartColumnTarget
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartColumnTarget
   override val ChartCombo: ImageVector
-    get() = dev.tireless.icons.carbon.ChartCombo
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartCombo
   override val ChartComboStacked: ImageVector
-    get() = dev.tireless.icons.carbon.ChartComboStacked
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartComboStacked
   override val ChartCustom: ImageVector
-    get() = dev.tireless.icons.carbon.ChartCustom
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartCustom
+  override val ChartDonut: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ChartDonut
   override val ChartDualYAxis: ImageVector
-    get() = dev.tireless.icons.carbon.ChartDualYAxis
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartDualYAxis
   override val ChartErrorBar: ImageVector
-    get() = dev.tireless.icons.carbon.ChartErrorBar
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartErrorBar
   override val ChartErrorBarAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ChartErrorBarAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartErrorBarAlt
   override val ChartEvaluation: ImageVector
-    get() = dev.tireless.icons.carbon.ChartEvaluation
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartEvaluation
   override val ChartHighLow: ImageVector
-    get() = dev.tireless.icons.carbon.ChartHighLow
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartHighLow
   override val ChartHistogram: ImageVector
-    get() = dev.tireless.icons.carbon.ChartHistogram
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartHistogram
   override val ChartLine: ImageVector
-    get() = dev.tireless.icons.carbon.ChartLine
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartLine
   override val ChartLineData: ImageVector
-    get() = dev.tireless.icons.carbon.ChartLineData
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartLineData
   override val ChartLineSmooth: ImageVector
-    get() = dev.tireless.icons.carbon.ChartLineSmooth
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartLineSmooth
   override val ChartLogisticRegression: ImageVector
-    get() = dev.tireless.icons.carbon.ChartLogisticRegression
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartLogisticRegression
+  override val ChartLollipop: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ChartLollipop
   override val ChartMarimekko: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMarimekko
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMarimekko
   override val ChartMaximum: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMaximum
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMaximum
   override val ChartMedian: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMedian
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMedian
   override val ChartMinimum: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMinimum
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMinimum
   override val ChartMultiLine: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMultiLine
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMultiLine
   override val ChartMultitype: ImageVector
-    get() = dev.tireless.icons.carbon.ChartMultitype
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartMultitype
   override val ChartNetwork: ImageVector
-    get() = dev.tireless.icons.carbon.ChartNetwork
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartNetwork
   override val ChartParallel: ImageVector
-    get() = dev.tireless.icons.carbon.ChartParallel
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartParallel
+  override val ChartPerformance: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ChartPerformance
   override val ChartPie: ImageVector
-    get() = dev.tireless.icons.carbon.ChartPie
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartPie
   override val ChartPlanningWaterfall: ImageVector
-    get() = dev.tireless.icons.carbon.ChartPlanningWaterfall
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartPlanningWaterfall
   override val ChartPoint: ImageVector
-    get() = dev.tireless.icons.carbon.ChartPoint
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartPoint
   override val ChartPopulation: ImageVector
-    get() = dev.tireless.icons.carbon.ChartPopulation
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartPopulation
   override val ChartRadar: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRadar
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRadar
   override val ChartRadial: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRadial
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRadial
   override val ChartRelationship: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRelationship
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRelationship
   override val ChartRing: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRing
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRing
   override val ChartRiver: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRiver
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRiver
   override val ChartRose: ImageVector
-    get() = dev.tireless.icons.carbon.ChartRose
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartRose
   override val ChartScatter: ImageVector
-    get() = dev.tireless.icons.carbon.ChartScatter
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartScatter
   override val ChartSpiral: ImageVector
-    get() = dev.tireless.icons.carbon.ChartSpiral
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartSpiral
   override val ChartStacked: ImageVector
-    get() = dev.tireless.icons.carbon.ChartStacked
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartStacked
   override val ChartStepper: ImageVector
-    get() = dev.tireless.icons.carbon.ChartStepper
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartStepper
   override val ChartSunburst: ImageVector
-    get() = dev.tireless.icons.carbon.ChartSunburst
-
-  override val ChartTreemap: ImageVector
-    get() = dev.tireless.icons.carbon.ChartTreemap
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartSunburst
   override val ChartTSne: ImageVector
-    get() = dev.tireless.icons.carbon.ChartTSne
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartTSne
+  override val ChartTreemap: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ChartTreemap
   override val ChartVennDiagram: ImageVector
-    get() = dev.tireless.icons.carbon.ChartVennDiagram
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartVennDiagram
   override val ChartViolinPlot: ImageVector
-    get() = dev.tireless.icons.carbon.ChartViolinPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartViolinPlot
   override val ChartWaterfall: ImageVector
-    get() = dev.tireless.icons.carbon.ChartWaterfall
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartWaterfall
   override val ChartWinLoss: ImageVector
-    get() = dev.tireless.icons.carbon.ChartWinLoss
-
+    get() = dev.tireless.icons.carbon.organization.data.ChartWinLoss
   override val Chat: ImageVector
-    get() = dev.tireless.icons.carbon.Chat
-
+    get() = dev.tireless.icons.carbon.actions.operations.Chat
   override val ChatBot: ImageVector
-    get() = dev.tireless.icons.carbon.ChatBot
-
+    get() = dev.tireless.icons.carbon.tools.technology.ChatBot
   override val ChatLaunch: ImageVector
-    get() = dev.tireless.icons.carbon.ChatLaunch
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChatLaunch
   override val ChatOff: ImageVector
-    get() = dev.tireless.icons.carbon.ChatOff
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChatOff
   override val ChatOperational: ImageVector
-    get() = dev.tireless.icons.carbon.ChatOperational
-
+    get() = dev.tireless.icons.carbon.organization.systems.ChatOperational
   override val Checkbox: ImageVector
-    get() = dev.tireless.icons.carbon.Checkbox
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Checkbox
   override val CheckboxChecked: ImageVector
-    get() = dev.tireless.icons.carbon.CheckboxChecked
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CheckboxChecked
   override val CheckboxCheckedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CheckboxCheckedFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CheckboxCheckedFilled
   override val CheckboxIndeterminate: ImageVector
-    get() = dev.tireless.icons.carbon.CheckboxIndeterminate
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CheckboxIndeterminate
   override val CheckboxIndeterminateFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CheckboxIndeterminateFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.CheckboxIndeterminateFilled
   override val Checkmark: ImageVector
-    get() = dev.tireless.icons.carbon.Checkmark
-
+    get() = dev.tireless.icons.carbon.organization.status.Checkmark
+  override val CheckmarkDouble: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkDouble
   override val CheckmarkFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkFilled
   override val CheckmarkFilledError: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkFilledError
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkFilledError
   override val CheckmarkFilledWarning: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkFilledWarning
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkFilledWarning
   override val CheckmarkOutline: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkOutline
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkOutline
   override val CheckmarkOutlineError: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkOutlineError
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkOutlineError
   override val CheckmarkOutlineWarning: ImageVector
-    get() = dev.tireless.icons.carbon.CheckmarkOutlineWarning
-
+    get() = dev.tireless.icons.carbon.organization.status.CheckmarkOutlineWarning
   override val Chemistry: ImageVector
-    get() = dev.tireless.icons.carbon.Chemistry
-
+    get() = dev.tireless.icons.carbon.enterprise.health.Chemistry
   override val ChemistryReference: ImageVector
-    get() = dev.tireless.icons.carbon.ChemistryReference
-
+    get() = dev.tireless.icons.carbon.enterprise.health.ChemistryReference
   override val ChevronDown: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronDown
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronDown
   override val ChevronDownOutline: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronDownOutline
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronDownOutline
   override val ChevronLeft: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronLeft
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronLeft
   override val ChevronMini: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronMini
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChevronMini
   override val ChevronRight: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronRight
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronRight
   override val ChevronSort: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronSort
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChevronSort
   override val ChevronSortDown: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronSortDown
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChevronSortDown
   override val ChevronSortUp: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronSortUp
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChevronSortUp
   override val ChevronUp: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronUp
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronUp
   override val ChevronUpOutline: ImageVector
-    get() = dev.tireless.icons.carbon.ChevronUpOutline
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ChevronUpOutline
   override val ChildNode: ImageVector
-    get() = dev.tireless.icons.carbon.ChildNode
-
+    get() = dev.tireless.icons.carbon.organization.data.ChildNode
   override val Chip: ImageVector
-    get() = dev.tireless.icons.carbon.Chip
-
+    get() = dev.tireless.icons.carbon.tools.technology.Chip
   override val Choices: ImageVector
-    get() = dev.tireless.icons.carbon.Choices
-
+    get() = dev.tireless.icons.carbon.actions.operations.Choices
   override val ChooseItem: ImageVector
-    get() = dev.tireless.icons.carbon.ChooseItem
-
+    get() = dev.tireless.icons.carbon.actions.operations.ChooseItem
   override val ChoroplethMap: ImageVector
-    get() = dev.tireless.icons.carbon.ChoroplethMap
-
-  override val CicsCmas: ImageVector
-    get() = dev.tireless.icons.carbon.CicsCmas
-
-  override val CicsDb2Connection: ImageVector
-    get() = dev.tireless.icons.carbon.CicsDb2Connection
-
-  override val CicsExplorer: ImageVector
-    get() = dev.tireless.icons.carbon.CicsExplorer
-
-  override val CicsProgram: ImageVector
-    get() = dev.tireless.icons.carbon.CicsProgram
-
-  override val CicsRegion: ImageVector
-    get() = dev.tireless.icons.carbon.CicsRegion
-
-  override val CicsSit: ImageVector
-    get() = dev.tireless.icons.carbon.CicsSit
-
-  override val CicsSitOverrides: ImageVector
-    get() = dev.tireless.icons.carbon.CicsSitOverrides
-
-  override val CicsSystemGroup: ImageVector
-    get() = dev.tireless.icons.carbon.CicsSystemGroup
-
-  override val CicsTransactionServerZos: ImageVector
-    get() = dev.tireless.icons.carbon.CicsTransactionServerZos
-
-  override val CicsWuiRegion: ImageVector
-    get() = dev.tireless.icons.carbon.CicsWuiRegion
-
-  override val Cicsplex: ImageVector
-    get() = dev.tireless.icons.carbon.Cicsplex
-
-  override val CicsRegionAlt: ImageVector
-    get() = dev.tireless.icons.carbon.CicsRegionAlt
-
-  override val CicsRegionRouting: ImageVector
-    get() = dev.tireless.icons.carbon.CicsRegionRouting
-
-  override val CicsRegionTarget: ImageVector
-    get() = dev.tireless.icons.carbon.CicsRegionTarget
-
+    get() = dev.tireless.icons.carbon.organization.data.ChoroplethMap
   override val CircleDash: ImageVector
-    get() = dev.tireless.icons.carbon.CircleDash
-
+    get() = dev.tireless.icons.carbon.actions.operations.CircleDash
   override val CircleFill: ImageVector
-    get() = dev.tireless.icons.carbon.CircleFill
-
+    get() = dev.tireless.icons.carbon.organization.status.CircleFill
   override val CircleFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CircleFilled
-
+    get() = dev.tireless.icons.carbon.organization.data.CircleFilled
   override val CircleOutline: ImageVector
-    get() = dev.tireless.icons.carbon.CircleOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.CircleOutline
   override val CirclePacking: ImageVector
-    get() = dev.tireless.icons.carbon.CirclePacking
-
+    get() = dev.tireless.icons.carbon.organization.data.CirclePacking
   override val CircleSolid: ImageVector
-    get() = dev.tireless.icons.carbon.CircleSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.CircleSolid
   override val CircleStroke: ImageVector
-    get() = dev.tireless.icons.carbon.CircleStroke
-
+    get() = dev.tireless.icons.carbon.organization.status.CircleStroke
   override val ClassicBatch: ImageVector
-    get() = dev.tireless.icons.carbon.ClassicBatch
-
+    get() = dev.tireless.icons.carbon.organization.systems.ClassicBatch
   override val Classification: ImageVector
-    get() = dev.tireless.icons.carbon.Classification
-
+    get() = dev.tireless.icons.carbon.organization.file.Classification
+  override val ClassificationGroups: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.ClassificationGroups
   override val ClassifierLanguage: ImageVector
-    get() = dev.tireless.icons.carbon.ClassifierLanguage
-
+    get() = dev.tireless.icons.carbon.organization.data.ClassifierLanguage
   override val Clean: ImageVector
-    get() = dev.tireless.icons.carbon.Clean
-
+    get() = dev.tireless.icons.carbon.actions.operations.Clean
   override val Close: ImageVector
-    get() = dev.tireless.icons.carbon.Close
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Close
   override val CloseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CloseFilled
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CloseFilled
   override val CloseLarge: ImageVector
-    get() = dev.tireless.icons.carbon.CloseLarge
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CloseLarge
   override val CloseOutline: ImageVector
-    get() = dev.tireless.icons.carbon.CloseOutline
-
+    get() = dev.tireless.icons.carbon.actions.navigation.CloseOutline
   override val ClosedCaption: ImageVector
-    get() = dev.tireless.icons.carbon.ClosedCaption
-
+    get() = dev.tireless.icons.carbon.organization.file.ClosedCaption
   override val ClosedCaptionAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ClosedCaptionAlt
-
+    get() = dev.tireless.icons.carbon.organization.file.ClosedCaptionAlt
   override val ClosedCaptionFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ClosedCaptionFilled
-
+    get() = dev.tireless.icons.carbon.organization.file.ClosedCaptionFilled
   override val Cloud: ImageVector
-    get() = dev.tireless.icons.carbon.Cloud
-
+    get() = dev.tireless.icons.carbon.planning.weather.Cloud
   override val CloudAlerting: ImageVector
-    get() = dev.tireless.icons.carbon.CloudAlerting
-
-  override val CloudApp: ImageVector
-    get() = dev.tireless.icons.carbon.CloudApp
-
+    get() = dev.tireless.icons.carbon.organization.systems.CloudAlerting
   override val CloudAuditing: ImageVector
-    get() = dev.tireless.icons.carbon.CloudAuditing
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudAuditing
   override val CloudCeiling: ImageVector
-    get() = dev.tireless.icons.carbon.CloudCeiling
-
+    get() = dev.tireless.icons.carbon.planning.weather.CloudCeiling
   override val CloudDataOps: ImageVector
-    get() = dev.tireless.icons.carbon.CloudDataOps
-
+    get() = dev.tireless.icons.carbon.organization.systems.CloudDataOps
   override val CloudDownload: ImageVector
-    get() = dev.tireless.icons.carbon.CloudDownload
-
-  override val CloudLogging: ImageVector
-    get() = dev.tireless.icons.carbon.CloudLogging
-
-  override val CloudMonitoring: ImageVector
-    get() = dev.tireless.icons.carbon.CloudMonitoring
-
-  override val CloudOffline: ImageVector
-    get() = dev.tireless.icons.carbon.CloudOffline
-
-  override val CloudRegistry: ImageVector
-    get() = dev.tireless.icons.carbon.CloudRegistry
-
-  override val CloudSatellite: ImageVector
-    get() = dev.tireless.icons.carbon.CloudSatellite
-
-  override val CloudServiceManagement: ImageVector
-    get() = dev.tireless.icons.carbon.CloudServiceManagement
-
-  override val CloudServices: ImageVector
-    get() = dev.tireless.icons.carbon.CloudServices
-
-  override val CloudUpload: ImageVector
-    get() = dev.tireless.icons.carbon.CloudUpload
-
+    get() = dev.tireless.icons.carbon.tools.technology.CloudDownload
   override val CloudFoundry1: ImageVector
-    get() = dev.tireless.icons.carbon.CloudFoundry1
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry1
   override val CloudFoundry2: ImageVector
-    get() = dev.tireless.icons.carbon.CloudFoundry2
-
-  override val CloudSatelliteConfig: ImageVector
-    get() = dev.tireless.icons.carbon.CloudSatelliteConfig
-
-  override val CloudSatelliteLink: ImageVector
-    get() = dev.tireless.icons.carbon.CloudSatelliteLink
-
-  override val CloudSatelliteServices: ImageVector
-    get() = dev.tireless.icons.carbon.CloudSatelliteServices
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry2
+  override val CloudInfraMigration: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.CloudInfraMigration
+  override val CloudLogging: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudLogging
+  override val CloudMonitoring: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudMonitoring
+  override val CloudOffline: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.CloudOffline
+  override val CloudRegistry: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudRegistry
+  override val CloudServiceManagement: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.CloudServiceManagement
+  override val CloudServices: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.CloudServices
+  override val CloudUpload: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.CloudUpload
   override val Cloudy: ImageVector
-    get() = dev.tireless.icons.carbon.Cloudy
-
+    get() = dev.tireless.icons.carbon.planning.weather.Cloudy
   override val Code: ImageVector
-    get() = dev.tireless.icons.carbon.Code
-
+    get() = dev.tireless.icons.carbon.tools.technology.Code
   override val CodeBlock: ImageVector
-    get() = dev.tireless.icons.carbon.CodeBlock
-
+    get() = dev.tireless.icons.carbon.actions.formatting.CodeBlock
   override val CodeHide: ImageVector
-    get() = dev.tireless.icons.carbon.CodeHide
-
+    get() = dev.tireless.icons.carbon.tools.technology.CodeHide
   override val CodeReference: ImageVector
-    get() = dev.tireless.icons.carbon.CodeReference
-
+    get() = dev.tireless.icons.carbon.tools.technology.CodeReference
   override val CodeSigningService: ImageVector
-    get() = dev.tireless.icons.carbon.CodeSigningService
-
+    get() = dev.tireless.icons.carbon.organization.systems.CodeSigningService
   override val Cognitive: ImageVector
-    get() = dev.tireless.icons.carbon.Cognitive
-
+    get() = dev.tireless.icons.carbon.person.senses.Cognitive
   override val Collaborate: ImageVector
-    get() = dev.tireless.icons.carbon.Collaborate
-
+    get() = dev.tireless.icons.carbon.person.user.Collaborate
   override val CollapseAll: ImageVector
-    get() = dev.tireless.icons.carbon.CollapseAll
-
+    get() = dev.tireless.icons.carbon.actions.operations.CollapseAll
   override val CollapseCategories: ImageVector
-    get() = dev.tireless.icons.carbon.CollapseCategories
-
+    get() = dev.tireless.icons.carbon.actions.operations.CollapseCategories
+  override val CollapseStripe: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.CollapseStripe
+  override val CollapseTitle: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.CollapseTitle
+  override val CollapseTitle2: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.CollapseTitle2
   override val ColorPalette: ImageVector
-    get() = dev.tireless.icons.carbon.ColorPalette
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ColorPalette
+  override val ColorPicker: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ColorPicker
   override val ColorSwitch: ImageVector
-    get() = dev.tireless.icons.carbon.ColorSwitch
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ColorSwitch
   override val Column: ImageVector
-    get() = dev.tireless.icons.carbon.Column
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Column
   override val ColumnDelete: ImageVector
-    get() = dev.tireless.icons.carbon.ColumnDelete
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ColumnDelete
   override val ColumnDependency: ImageVector
-    get() = dev.tireless.icons.carbon.ColumnDependency
-
+    get() = dev.tireless.icons.carbon.organization.data.ColumnDependency
   override val ColumnInsert: ImageVector
-    get() = dev.tireless.icons.carbon.ColumnInsert
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ColumnInsert
   override val Comments: ImageVector
-    get() = dev.tireless.icons.carbon.Comments
-
+    get() = dev.tireless.icons.carbon.organization.systems.Comments
   override val Commit: ImageVector
-    get() = dev.tireless.icons.carbon.Commit
-
+    get() = dev.tireless.icons.carbon.actions.operations.Commit
   override val CommitAlt: ImageVector
-    get() = dev.tireless.icons.carbon.CommitAlt
-
+    get() = dev.tireless.icons.carbon.actions.operations.CommitAlt
   override val CommunicationUnified: ImageVector
-    get() = dev.tireless.icons.carbon.CommunicationUnified
-
+    get() = dev.tireless.icons.carbon.organization.systems.CommunicationUnified
   override val Compare: ImageVector
-    get() = dev.tireless.icons.carbon.Compare
-
+    get() = dev.tireless.icons.carbon.actions.operations.Compare
   override val Compass: ImageVector
-    get() = dev.tireless.icons.carbon.Compass
-
+    get() = dev.tireless.icons.carbon.planning.travel.Compass
   override val Concept: ImageVector
-    get() = dev.tireless.icons.carbon.Concept
-
+    get() = dev.tireless.icons.carbon.organization.data.Concept
   override val ConditionPoint: ImageVector
-    get() = dev.tireless.icons.carbon.ConditionPoint
-
+    get() = dev.tireless.icons.carbon.organization.status.ConditionPoint
   override val ConditionWaitPoint: ImageVector
-    get() = dev.tireless.icons.carbon.ConditionWaitPoint
-
+    get() = dev.tireless.icons.carbon.organization.status.ConditionWaitPoint
   override val Connect: ImageVector
-    get() = dev.tireless.icons.carbon.Connect
-
+    get() = dev.tireless.icons.carbon.actions.operations.Connect
   override val ConnectRecursive: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectRecursive
-
+    get() = dev.tireless.icons.carbon.actions.operations.ConnectRecursive
   override val ConnectReference: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectReference
-
+    get() = dev.tireless.icons.carbon.actions.operations.ConnectReference
   override val ConnectSource: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectSource
-
+    get() = dev.tireless.icons.carbon.actions.operations.ConnectSource
   override val ConnectTarget: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectTarget
-
-  override val ConnectionReceive: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionReceive
-
-  override val ConnectionSend: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionSend
-
-  override val ConnectionSignal: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionSignal
-
-  override val ConnectionTwoWay: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionTwoWay
-
-  override val ConnectionUsage: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionUsage
-
+    get() = dev.tireless.icons.carbon.actions.operations.ConnectTarget
+  override val Connection: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Connection
   override val ConnectionFlowUsage: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionFlowUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.ConnectionFlowUsage
+  override val ConnectionReceive: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionReceive
+  override val ConnectionSend: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionSend
+  override val ConnectionSignal: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignal
+  override val ConnectionSignalAlt: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignalAlt
   override val ConnectionSignalOff: ImageVector
-    get() = dev.tireless.icons.carbon.ConnectionSignalOff
-
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignalOff
+  override val ConnectionTwoWay: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.ConnectionTwoWay
+  override val ConnectionUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ConnectionUsage
   override val Constraint: ImageVector
-    get() = dev.tireless.icons.carbon.Constraint
-
+    get() = dev.tireless.icons.carbon.organization.systems.Constraint
   override val Construction: ImageVector
-    get() = dev.tireless.icons.carbon.Construction
-
+    get() = dev.tireless.icons.carbon.planning.travel.Construction
   override val ContainerEngine: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerEngine
-
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerEngine
   override val ContainerImage: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerImage
-
-  override val ContainerRegistry: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerRegistry
-
-  override val ContainerRuntime: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerRuntime
-
-  override val ContainerRuntimeMonitor: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerRuntimeMonitor
-
-  override val ContainerServices: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerServices
-
-  override val ContainerSoftware: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerSoftware
-
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerImage
   override val ContainerImagePull: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerImagePull
-
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePull
   override val ContainerImagePush: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerImagePush
-
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePush
   override val ContainerImagePushPull: ImageVector
-    get() = dev.tireless.icons.carbon.ContainerImagePushPull
-
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePushPull
+  override val ContainerRegistry: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerRegistry
+  override val ContainerRuntime: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerRuntime
+  override val ContainerRuntimeMonitor: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerRuntimeMonitor
+  override val ContainerServices: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ContainerServices
+  override val ContainerSoftware: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ContainerSoftware
   override val ContentDeliveryNetwork: ImageVector
-    get() = dev.tireless.icons.carbon.ContentDeliveryNetwork
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ContentDeliveryNetwork
   override val ContentView: ImageVector
-    get() = dev.tireless.icons.carbon.ContentView
-
+    get() = dev.tireless.icons.carbon.organization.file.ContentView
   override val Continue: ImageVector
-    get() = dev.tireless.icons.carbon.Continue
-
+    get() = dev.tireless.icons.carbon.actions.controls.Continue
   override val ContinueFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ContinueFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.ContinueFilled
   override val ContinuousDeployment: ImageVector
-    get() = dev.tireless.icons.carbon.ContinuousDeployment
-
+    get() = dev.tireless.icons.carbon.actions.operations.ContinuousDeployment
   override val ContinuousIntegration: ImageVector
-    get() = dev.tireless.icons.carbon.ContinuousIntegration
-
+    get() = dev.tireless.icons.carbon.actions.operations.ContinuousIntegration
   override val Contrast: ImageVector
-    get() = dev.tireless.icons.carbon.Contrast
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Contrast
   override val ConvertToCloud: ImageVector
-    get() = dev.tireless.icons.carbon.ConvertToCloud
-
+    get() = dev.tireless.icons.carbon.actions.operations.ConvertToCloud
   override val Cookie: ImageVector
-    get() = dev.tireless.icons.carbon.Cookie
-
+    get() = dev.tireless.icons.carbon.tools.technology.Cookie
   override val Copy: ImageVector
-    get() = dev.tireless.icons.carbon.Copy
-
+    get() = dev.tireless.icons.carbon.organization.file.Copy
   override val CopyFile: ImageVector
-    get() = dev.tireless.icons.carbon.CopyFile
-
+    get() = dev.tireless.icons.carbon.organization.file.CopyFile
   override val CopyLink: ImageVector
-    get() = dev.tireless.icons.carbon.CopyLink
-
+    get() = dev.tireless.icons.carbon.organization.file.CopyLink
   override val CopyToClipboard: ImageVector
-    get() = dev.tireless.icons.carbon.CopyToClipboard
-
+    get() = dev.tireless.icons.carbon.actions.operations.CopyToClipboard
   override val Corn: ImageVector
-    get() = dev.tireless.icons.carbon.Corn
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Corn
   override val Corner: ImageVector
-    get() = dev.tireless.icons.carbon.Corner
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Corner
   override val Coronavirus: ImageVector
-    get() = dev.tireless.icons.carbon.Coronavirus
-
+    get() = dev.tireless.icons.carbon.enterprise.health.Coronavirus
   override val Cost: ImageVector
-    get() = dev.tireless.icons.carbon.Cost
-
+    get() = dev.tireless.icons.carbon.organization.data.Cost
   override val CostTotal: ImageVector
-    get() = dev.tireless.icons.carbon.CostTotal
-
+    get() = dev.tireless.icons.carbon.organization.data.CostTotal
   override val Cough: ImageVector
-    get() = dev.tireless.icons.carbon.Cough
-
-  override val CouplingFacilityEncryption: ImageVector
-    get() = dev.tireless.icons.carbon.CouplingFacilityEncryption
-
+    get() = dev.tireless.icons.carbon.person.user.Cough
   override val Course: ImageVector
-    get() = dev.tireless.icons.carbon.Course
-
+    get() = dev.tireless.icons.carbon.organization.file.Course
   override val Covariate: ImageVector
-    get() = dev.tireless.icons.carbon.Covariate
-
+    get() = dev.tireless.icons.carbon.organization.data.Covariate
   override val CreateLink: ImageVector
-    get() = dev.tireless.icons.carbon.CreateLink
-
+    get() = dev.tireless.icons.carbon.tools.technology.CreateLink
   override val Credentials: ImageVector
-    get() = dev.tireless.icons.carbon.Credentials
-
+    get() = dev.tireless.icons.carbon.person.user.Credentials
   override val Critical: ImageVector
-    get() = dev.tireless.icons.carbon.Critical
-
+    get() = dev.tireless.icons.carbon.organization.status.Critical
   override val CriticalSeverity: ImageVector
-    get() = dev.tireless.icons.carbon.CriticalSeverity
-
+    get() = dev.tireless.icons.carbon.organization.status.CriticalSeverity
   override val Crop: ImageVector
-    get() = dev.tireless.icons.carbon.Crop
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Crop
   override val CropGrowth: ImageVector
-    get() = dev.tireless.icons.carbon.CropGrowth
-
+    get() = dev.tireless.icons.carbon.planning.weather.CropGrowth
   override val CropHealth: ImageVector
-    get() = dev.tireless.icons.carbon.CropHealth
-
+    get() = dev.tireless.icons.carbon.planning.weather.CropHealth
   override val CrossTab: ImageVector
-    get() = dev.tireless.icons.carbon.CrossTab
-
+    get() = dev.tireless.icons.carbon.organization.data.CrossTab
   override val Crossroads: ImageVector
-    get() = dev.tireless.icons.carbon.Crossroads
-
+    get() = dev.tireless.icons.carbon.planning.travel.Crossroads
   override val CrowdReport: ImageVector
-    get() = dev.tireless.icons.carbon.CrowdReport
-
+    get() = dev.tireless.icons.carbon.planning.travel.CrowdReport
   override val CrowdReportFilled: ImageVector
-    get() = dev.tireless.icons.carbon.CrowdReportFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.CrowdReportFilled
   override val Cube: ImageVector
-    get() = dev.tireless.icons.carbon.Cube
-
+    get() = dev.tireless.icons.carbon.organization.file.Cube
   override val CubeView: ImageVector
-    get() = dev.tireless.icons.carbon.CubeView
-
+    get() = dev.tireless.icons.carbon.organization.file.CubeView
   override val Currency: ImageVector
-    get() = dev.tireless.icons.carbon.Currency
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Currency
   override val CurrencyBaht: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyBaht
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyBaht
   override val CurrencyDollar: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyDollar
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyDollar
   override val CurrencyEuro: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyEuro
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyEuro
   override val CurrencyLira: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyLira
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyLira
   override val CurrencyPound: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyPound
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyPound
   override val CurrencyRuble: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyRuble
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyRuble
   override val CurrencyRupee: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyRupee
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyRupee
   override val CurrencyShekel: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyShekel
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyShekel
   override val CurrencyWon: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyWon
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyWon
   override val CurrencyYen: ImageVector
-    get() = dev.tireless.icons.carbon.CurrencyYen
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.CurrencyYen
   override val Cursor1: ImageVector
-    get() = dev.tireless.icons.carbon.Cursor1
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Cursor1
   override val Cursor2: ImageVector
-    get() = dev.tireless.icons.carbon.Cursor2
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Cursor2
+  override val CurvedLineDashed: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.CurvedLineDashed
+  override val CurvedLineSolid: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.CurvedLineSolid
   override val Customer: ImageVector
-    get() = dev.tireless.icons.carbon.Customer
-
+    get() = dev.tireless.icons.carbon.person.user.Customer
   override val CustomerService: ImageVector
-    get() = dev.tireless.icons.carbon.CustomerService
-
+    get() = dev.tireless.icons.carbon.person.user.CustomerService
+  override val CustomerServiceFilled: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.CustomerServiceFilled
   override val Cut: ImageVector
-    get() = dev.tireless.icons.carbon.Cut
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Cut
   override val CutOut: ImageVector
-    get() = dev.tireless.icons.carbon.CutOut
-
+    get() = dev.tireless.icons.carbon.actions.formatting.CutOut
   override val Cyclist: ImageVector
-    get() = dev.tireless.icons.carbon.Cyclist
-
+    get() = dev.tireless.icons.carbon.planning.travel.Cyclist
   override val DOC: ImageVector
-    get() = dev.tireless.icons.carbon.DOC
-
+    get() = dev.tireless.icons.carbon.organization.file.DOC
   override val DVR: ImageVector
-    get() = dev.tireless.icons.carbon.DVR
-
+    get() = dev.tireless.icons.carbon.organization.file.DVR
   override val Dashboard: ImageVector
-    get() = dev.tireless.icons.carbon.Dashboard
-
+    get() = dev.tireless.icons.carbon.actions.controls.Dashboard
   override val DashboardReference: ImageVector
-    get() = dev.tireless.icons.carbon.DashboardReference
-
+    get() = dev.tireless.icons.carbon.actions.controls.DashboardReference
   override val Data1: ImageVector
-    get() = dev.tireless.icons.carbon.Data1
-
+    get() = dev.tireless.icons.carbon.organization.data.Data1
   override val Data2: ImageVector
-    get() = dev.tireless.icons.carbon.Data2
-
+    get() = dev.tireless.icons.carbon.organization.data.Data2
   override val DataAccessor: ImageVector
-    get() = dev.tireless.icons.carbon.DataAccessor
-
+    get() = dev.tireless.icons.carbon.organization.systems.DataAccessor
+  override val DataAdd: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataAdd
+  override val DataAlert: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataAlert
   override val DataAnalytics: ImageVector
-    get() = dev.tireless.icons.carbon.DataAnalytics
-
+    get() = dev.tireless.icons.carbon.organization.data.DataAnalytics
   override val DataBackup: ImageVector
-    get() = dev.tireless.icons.carbon.DataBackup
-
+    get() = dev.tireless.icons.carbon.organization.systems.DataBackup
   override val DataBase: ImageVector
-    get() = dev.tireless.icons.carbon.DataBase
-
+    get() = dev.tireless.icons.carbon.organization.data.DataBase
   override val DataBaseAlt: ImageVector
-    get() = dev.tireless.icons.carbon.DataBaseAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.DataBaseAlt
   override val DataBin: ImageVector
-    get() = dev.tireless.icons.carbon.DataBin
-
+    get() = dev.tireless.icons.carbon.organization.data.DataBin
   override val DataBlob: ImageVector
-    get() = dev.tireless.icons.carbon.DataBlob
-
+    get() = dev.tireless.icons.carbon.organization.systems.DataBlob
   override val DataCategorical: ImageVector
-    get() = dev.tireless.icons.carbon.DataCategorical
-
+    get() = dev.tireless.icons.carbon.organization.data.DataCategorical
   override val DataCenter: ImageVector
-    get() = dev.tireless.icons.carbon.DataCenter
-
+    get() = dev.tireless.icons.carbon.organization.systems.DataCenter
   override val DataCheck: ImageVector
-    get() = dev.tireless.icons.carbon.DataCheck
-
+    get() = dev.tireless.icons.carbon.organization.data.DataCheck
   override val DataClass: ImageVector
-    get() = dev.tireless.icons.carbon.DataClass
-
+    get() = dev.tireless.icons.carbon.organization.data.DataClass
   override val DataCollection: ImageVector
-    get() = dev.tireless.icons.carbon.DataCollection
-
+    get() = dev.tireless.icons.carbon.organization.data.DataCollection
   override val DataConnected: ImageVector
-    get() = dev.tireless.icons.carbon.DataConnected
-
+    get() = dev.tireless.icons.carbon.organization.data.DataConnected
   override val DataDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.DataDefinition
-
+    get() = dev.tireless.icons.carbon.organization.data.DataDefinition
+  override val DataDictionary: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataDictionary
   override val DataDiode: ImageVector
-    get() = dev.tireless.icons.carbon.DataDiode
-
+    get() = dev.tireless.icons.carbon.organization.systems.DataDiode
   override val DataEnrichment: ImageVector
-    get() = dev.tireless.icons.carbon.DataEnrichment
-
-  override val DataError: ImageVector
-    get() = dev.tireless.icons.carbon.DataError
-
-  override val DataFormat: ImageVector
-    get() = dev.tireless.icons.carbon.DataFormat
-
-  override val DataPlayer: ImageVector
-    get() = dev.tireless.icons.carbon.DataPlayer
-
-  override val DataQualityDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.DataQualityDefinition
-
-  override val DataReference: ImageVector
-    get() = dev.tireless.icons.carbon.DataReference
-
-  override val DataRefinery: ImageVector
-    get() = dev.tireless.icons.carbon.DataRefinery
-
-  override val DataRegular: ImageVector
-    get() = dev.tireless.icons.carbon.DataRegular
-
-  override val DataSet: ImageVector
-    get() = dev.tireless.icons.carbon.DataSet
-
-  override val DataSetEncryption: ImageVector
-    get() = dev.tireless.icons.carbon.DataSetEncryption
-
-  override val DataShare: ImageVector
-    get() = dev.tireless.icons.carbon.DataShare
-
-  override val DataStructured: ImageVector
-    get() = dev.tireless.icons.carbon.DataStructured
-
-  override val DataTable: ImageVector
-    get() = dev.tireless.icons.carbon.DataTable
-
-  override val DataUnreal: ImageVector
-    get() = dev.tireless.icons.carbon.DataUnreal
-
-  override val DataUnstructured: ImageVector
-    get() = dev.tireless.icons.carbon.DataUnstructured
-
-  override val DataView: ImageVector
-    get() = dev.tireless.icons.carbon.DataView
-
-  override val DataViewAlt: ImageVector
-    get() = dev.tireless.icons.carbon.DataViewAlt
-
-  override val DataVolume: ImageVector
-    get() = dev.tireless.icons.carbon.DataVolume
-
-  override val DatabaseDatastax: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseDatastax
-
-  override val DatabaseElastic: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseElastic
-
-  override val DatabaseEnterprisedb: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseEnterprisedb
-
-  override val DatabaseEnterpriseDb2: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseEnterpriseDb2
-
-  override val DatabaseEtcd: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseEtcd
-
-  override val DatabaseMessaging: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseMessaging
-
-  override val DatabaseMongodb: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseMongodb
-
-  override val DatabasePostgreSQL: ImageVector
-    get() = dev.tireless.icons.carbon.DatabasePostgreSQL
-
-  override val DatabaseRabbit: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseRabbit
-
-  override val DatabaseRedis: ImageVector
-    get() = dev.tireless.icons.carbon.DatabaseRedis
-
+    get() = dev.tireless.icons.carbon.organization.data.DataEnrichment
   override val DataEnrichmentAdd: ImageVector
-    get() = dev.tireless.icons.carbon.DataEnrichmentAdd
-
+    get() = dev.tireless.icons.carbon.organization.data.DataEnrichmentAdd
+  override val DataError: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataError
+  override val DataFormat: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataFormat
+  override val DataGlossary: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataGlossary
+  override val DataPlayer: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataPlayer
+  override val DataQualityDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataQualityDefinition
+  override val DataReference: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataReference
+  override val DataRefinery: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataRefinery
   override val DataRefineryReference: ImageVector
-    get() = dev.tireless.icons.carbon.DataRefineryReference
-
-  override val Datastore: ImageVector
-    get() = dev.tireless.icons.carbon.Datastore
-
+    get() = dev.tireless.icons.carbon.organization.data.DataRefineryReference
+  override val DataRegular: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataRegular
+  override val DataSet: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataSet
+  override val DataSetEncryption: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.DataSetEncryption
+  override val DataShare: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataShare
+  override val DataStructured: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataStructured
+  override val DataTable: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataTable
   override val DataTableReference: ImageVector
-    get() = dev.tireless.icons.carbon.DataTableReference
-
+    get() = dev.tireless.icons.carbon.organization.data.DataTableReference
+  override val DataUnreal: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataUnreal
+  override val DataUnstructured: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataUnstructured
+  override val DataView: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataView
+  override val DataViewAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataViewAlt
   override val DataVis1: ImageVector
-    get() = dev.tireless.icons.carbon.DataVis1
-
+    get() = dev.tireless.icons.carbon.organization.data.DataVis1
   override val DataVis2: ImageVector
-    get() = dev.tireless.icons.carbon.DataVis2
-
+    get() = dev.tireless.icons.carbon.organization.data.DataVis2
   override val DataVis3: ImageVector
-    get() = dev.tireless.icons.carbon.DataVis3
-
+    get() = dev.tireless.icons.carbon.organization.data.DataVis3
   override val DataVis4: ImageVector
-    get() = dev.tireless.icons.carbon.DataVis4
-
+    get() = dev.tireless.icons.carbon.organization.data.DataVis4
+  override val DataVolume: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DataVolume
   override val DataVolumeAlt: ImageVector
-    get() = dev.tireless.icons.carbon.DataVolumeAlt
-
-  override val Db2BufferPool: ImageVector
-    get() = dev.tireless.icons.carbon.Db2BufferPool
-
-  override val Db2Database: ImageVector
-    get() = dev.tireless.icons.carbon.Db2Database
-
-  override val Db2DataSharingGroup: ImageVector
-    get() = dev.tireless.icons.carbon.Db2DataSharingGroup
-
+    get() = dev.tireless.icons.carbon.organization.data.DataVolumeAlt
+  override val DatabaseBackups: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseBackups
+  override val DatabaseDatastax: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseDatastax
+  override val DatabaseElastic: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseElastic
+  override val DatabaseEnterprisedb: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseEnterprisedb
+  override val DatabaseEtcd: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseEtcd
+  override val DatabaseMessaging: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DatabaseMessaging
+  override val DatabaseMongodb: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseMongodb
+  override val DatabasePostgreSQL: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabasePostgreSQL
+  override val DatabaseRabbit: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseRabbit
+  override val DatabaseRedis: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseRedis
+  override val Datastore: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Datastore
   override val Debug: ImageVector
-    get() = dev.tireless.icons.carbon.Debug
-
+    get() = dev.tireless.icons.carbon.tools.technology.Debug
   override val DecisionNode: ImageVector
-    get() = dev.tireless.icons.carbon.DecisionNode
-
+    get() = dev.tireless.icons.carbon.organization.systems.DecisionNode
   override val DecisionTree: ImageVector
-    get() = dev.tireless.icons.carbon.DecisionTree
-
+    get() = dev.tireless.icons.carbon.organization.data.DecisionTree
+  override val Decline: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.Decline
+  override val Delay: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.Delay
   override val Delete: ImageVector
-    get() = dev.tireless.icons.carbon.Delete
-
+    get() = dev.tireless.icons.carbon.actions.operations.Delete
   override val Delivery: ImageVector
-    get() = dev.tireless.icons.carbon.Delivery
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Delivery
   override val DeliveryAdd: ImageVector
-    get() = dev.tireless.icons.carbon.DeliveryAdd
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.DeliveryAdd
   override val DeliveryParcel: ImageVector
-    get() = dev.tireless.icons.carbon.DeliveryParcel
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.DeliveryParcel
   override val DeliverySettings: ImageVector
-    get() = dev.tireless.icons.carbon.DeliverySettings
-
+    get() = dev.tireless.icons.carbon.tools.technology.DeliverySettings
+  override val DeliveryTime: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.DeliveryTime
   override val DeliveryTruck: ImageVector
-    get() = dev.tireless.icons.carbon.DeliveryTruck
-
+    get() = dev.tireless.icons.carbon.planning.travel.DeliveryTruck
   override val Demo: ImageVector
-    get() = dev.tireless.icons.carbon.Demo
-
+    get() = dev.tireless.icons.carbon.actions.operations.Demo
   override val Departure: ImageVector
-    get() = dev.tireless.icons.carbon.Departure
-
+    get() = dev.tireless.icons.carbon.planning.travel.Departure
   override val Dependency: ImageVector
-    get() = dev.tireless.icons.carbon.Dependency
-
+    get() = dev.tireless.icons.carbon.organization.systems.Dependency
   override val Deploy: ImageVector
-    get() = dev.tireless.icons.carbon.Deploy
-
+    get() = dev.tireless.icons.carbon.actions.operations.Deploy
   override val DeployRules: ImageVector
-    get() = dev.tireless.icons.carbon.DeployRules
-
+    get() = dev.tireless.icons.carbon.actions.operations.DeployRules
   override val DeploymentCanary: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentCanary
-
+    get() = dev.tireless.icons.carbon.tools.technology.DeploymentCanary
   override val DeploymentPattern: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentPattern
-
+    get() = dev.tireless.icons.carbon.tools.technology.DeploymentPattern
   override val DeploymentPolicy: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentPolicy
-
+    get() = dev.tireless.icons.carbon.tools.technology.DeploymentPolicy
   override val DeploymentUnitData: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitData
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitData
   override val DeploymentUnitExecution: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitExecution
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitExecution
   override val DeploymentUnitInstallation: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitInstallation
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitInstallation
   override val DeploymentUnitPresentation: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitPresentation
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitPresentation
   override val DeploymentUnitTechnicalData: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitTechnicalData
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitTechnicalData
   override val DeploymentUnitTechnicalExecution: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitTechnicalExecution
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitTechnicalExecution
   override val DeploymentUnitTechnicalInstallation: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitTechnicalInstallation
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitTechnicalInstallation
   override val DeploymentUnitTechnicalPresentation: ImageVector
-    get() = dev.tireless.icons.carbon.DeploymentUnitTechnicalPresentation
-
+    get() = dev.tireless.icons.carbon.organization.systems.DeploymentUnitTechnicalPresentation
   override val DeskAdjustable: ImageVector
-    get() = dev.tireless.icons.carbon.DeskAdjustable
-
+    get() = dev.tireless.icons.carbon.tools.technology.DeskAdjustable
   override val Development: ImageVector
-    get() = dev.tireless.icons.carbon.Development
-
+    get() = dev.tireless.icons.carbon.tools.technology.Development
   override val Devices: ImageVector
-    get() = dev.tireless.icons.carbon.Devices
-
+    get() = dev.tireless.icons.carbon.tools.technology.Devices
   override val DevicesApps: ImageVector
-    get() = dev.tireless.icons.carbon.DevicesApps
-
+    get() = dev.tireless.icons.carbon.tools.technology.DevicesApps
   override val DewPoint: ImageVector
-    get() = dev.tireless.icons.carbon.DewPoint
-
+    get() = dev.tireless.icons.carbon.planning.weather.DewPoint
   override val DewPointFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DewPointFilled
-
-  override val DfsortIbmZSort: ImageVector
-    get() = dev.tireless.icons.carbon.DfsortIbmZSort
-
+    get() = dev.tireless.icons.carbon.planning.weather.DewPointFilled
   override val Diagram: ImageVector
-    get() = dev.tireless.icons.carbon.Diagram
-
+    get() = dev.tireless.icons.carbon.organization.data.Diagram
   override val DiagramReference: ImageVector
-    get() = dev.tireless.icons.carbon.DiagramReference
-
+    get() = dev.tireless.icons.carbon.organization.data.DiagramReference
   override val DiamondFill: ImageVector
-    get() = dev.tireless.icons.carbon.DiamondFill
-
+    get() = dev.tireless.icons.carbon.organization.status.DiamondFill
   override val DiamondOutline: ImageVector
-    get() = dev.tireless.icons.carbon.DiamondOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DiamondOutline
   override val DiamondSolid: ImageVector
-    get() = dev.tireless.icons.carbon.DiamondSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DiamondSolid
   override val DigitalIdentity: ImageVector
-    get() = dev.tireless.icons.carbon.DigitalIdentity
-
-  override val DirectLink: ImageVector
-    get() = dev.tireless.icons.carbon.DirectLink
-
+    get() = dev.tireless.icons.carbon.organization.systems.DigitalIdentity
   override val DirectionBearRight01: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionBearRight01
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionBearRight01
   override val DirectionBearRight01Filled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionBearRight01Filled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionBearRight01Filled
   override val DirectionBearRight02: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionBearRight02
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionBearRight02
   override val DirectionBearRight02Filled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionBearRight02Filled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionBearRight02Filled
   override val DirectionCurve: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionCurve
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionCurve
   override val DirectionCurveFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionCurveFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionCurveFilled
   override val DirectionFork: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionFork
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionFork
   override val DirectionForkFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionForkFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionForkFilled
   override val DirectionLoopLeft: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionLoopLeft
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionLoopLeft
   override val DirectionLoopLeftFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionLoopLeftFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionLoopLeftFilled
   override val DirectionLoopRight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionLoopRight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionLoopRight
   override val DirectionLoopRightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionLoopRightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionLoopRightFilled
   override val DirectionMerge: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionMerge
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMerge
   override val DirectionMergeFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionMergeFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeFilled
+  override val DirectionMergeLeft: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeLeft
+  override val DirectionMergeLeftFilled: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeLeftFilled
+  override val DirectionMergeRight: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeRight
+  override val DirectionMergeRightFilled: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeRightFilled
   override val DirectionRight01: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRight01
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRight01
   override val DirectionRight01Filled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRight01Filled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRight01Filled
   override val DirectionRight02: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRight02
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRight02
   override val DirectionRight02Filled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRight02Filled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRight02Filled
   override val DirectionRotaryFirstRight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryFirstRight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryFirstRight
   override val DirectionRotaryFirstRightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryFirstRightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryFirstRightFilled
   override val DirectionRotaryRight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryRight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryRight
   override val DirectionRotaryRightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryRightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryRightFilled
   override val DirectionRotaryStraight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryStraight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryStraight
   override val DirectionRotaryStraightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionRotaryStraightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionRotaryStraightFilled
   override val DirectionSharpTurn: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionSharpTurn
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionSharpTurn
   override val DirectionSharpTurnFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionSharpTurnFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionSharpTurnFilled
   override val DirectionStraight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionStraight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionStraight
   override val DirectionStraightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionStraightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionStraightFilled
   override val DirectionStraightRight: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionStraightRight
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionStraightRight
   override val DirectionStraightRightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionStraightRightFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionStraightRightFilled
   override val DirectionUTurn: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionUTurn
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionUTurn
   override val DirectionUTurnFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DirectionUTurnFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.DirectionUTurnFilled
   override val DirectoryDomain: ImageVector
-    get() = dev.tireless.icons.carbon.DirectoryDomain
-
+    get() = dev.tireless.icons.carbon.organization.systems.DirectoryDomain
+  override val DisableStep: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DisableStep
   override val DistributeHorizontalCenter: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeHorizontalCenter
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeHorizontalCenter
   override val DistributeHorizontalLeft: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeHorizontalLeft
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeHorizontalLeft
   override val DistributeHorizontalRight: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeHorizontalRight
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeHorizontalRight
   override val DistributeVerticalBottom: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeVerticalBottom
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeVerticalBottom
   override val DistributeVerticalCenter: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeVerticalCenter
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeVerticalCenter
   override val DistributeVerticalTop: ImageVector
-    get() = dev.tireless.icons.carbon.DistributeVerticalTop
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DistributeVerticalTop
   override val DnsServices: ImageVector
-    get() = dev.tireless.icons.carbon.DnsServices
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DnsServices
   override val Document: ImageVector
-    get() = dev.tireless.icons.carbon.Document
-
+    get() = dev.tireless.icons.carbon.organization.file.Document
   override val DocumentAdd: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentAdd
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentAdd
   override val DocumentAttachment: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentAttachment
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentAttachment
   override val DocumentAudio: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentAudio
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentAudio
   override val DocumentBlank: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentBlank
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentBlank
   override val DocumentComment: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentComment
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentComment
   override val DocumentConfiguration: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentConfiguration
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentConfiguration
   override val DocumentDownload: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentDownload
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentDownload
   override val DocumentEpdf: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentEpdf
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentEpdf
   override val DocumentExport: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentExport
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentExport
   override val DocumentHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DocumentHorizontal
   override val DocumentImport: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentImport
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentImport
   override val DocumentMultiple01: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentMultiple01
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentMultiple01
   override val DocumentMultiple02: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentMultiple02
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentMultiple02
   override val DocumentPdf: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentPdf
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentPdf
   override val DocumentPreliminary: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentPreliminary
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentPreliminary
   override val DocumentProcessor: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentProcessor
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentProcessor
   override val DocumentProtected: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentProtected
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentProtected
   override val DocumentRequirements: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentRequirements
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentRequirements
   override val DocumentSecurity: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSecurity
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSecurity
   override val DocumentSentiment: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSentiment
-
+    get() = dev.tireless.icons.carbon.organization.data.DocumentSentiment
   override val DocumentSet: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSet
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSet
   override val DocumentSigned: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSigned
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSigned
   override val DocumentSketch: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSketch
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSketch
   override val DocumentSubject: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSubject
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSubject
   override val DocumentSubtract: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentSubtract
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentSubtract
   override val DocumentTasks: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentTasks
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentTasks
   override val DocumentUnknown: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentUnknown
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentUnknown
   override val DocumentUnprotected: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentUnprotected
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentUnprotected
   override val DocumentVertical: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentVertical
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DocumentVertical
   override val DocumentVideo: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentVideo
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentVideo
   override val DocumentView: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentView
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentView
   override val DocumentWordProcessor: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentWordProcessor
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentWordProcessor
   override val DocumentWordProcessorReference: ImageVector
-    get() = dev.tireless.icons.carbon.DocumentWordProcessorReference
-
+    get() = dev.tireless.icons.carbon.organization.file.DocumentWordProcessorReference
   override val Documentation: ImageVector
-    get() = dev.tireless.icons.carbon.Documentation
-
+    get() = dev.tireless.icons.carbon.organization.file.Documentation
   override val DogWalker: ImageVector
-    get() = dev.tireless.icons.carbon.DogWalker
-
+    get() = dev.tireless.icons.carbon.person.user.DogWalker
   override val DotMark: ImageVector
-    get() = dev.tireless.icons.carbon.DotMark
-
-  override val DoubleInteger: ImageVector
-    get() = dev.tireless.icons.carbon.DoubleInteger
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DotMark
   override val DoubleAxisChartBar: ImageVector
-    get() = dev.tireless.icons.carbon.DoubleAxisChartBar
-
+    get() = dev.tireless.icons.carbon.organization.data.DoubleAxisChartBar
   override val DoubleAxisChartColumn: ImageVector
-    get() = dev.tireless.icons.carbon.DoubleAxisChartColumn
-
+    get() = dev.tireless.icons.carbon.organization.data.DoubleAxisChartColumn
+  override val DoubleChevronLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.DoubleChevronLeft
+  override val DoubleChevronRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.DoubleChevronRight
+  override val DoubleInteger: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.DoubleInteger
   override val DownToBottom: ImageVector
-    get() = dev.tireless.icons.carbon.DownToBottom
-
+    get() = dev.tireless.icons.carbon.actions.navigation.DownToBottom
   override val Download: ImageVector
-    get() = dev.tireless.icons.carbon.Download
-
+    get() = dev.tireless.icons.carbon.organization.file.Download
   override val Downstream: ImageVector
-    get() = dev.tireless.icons.carbon.Downstream
-
+    get() = dev.tireless.icons.carbon.organization.data.Downstream
   override val DragHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.DragHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.operations.DragHorizontal
   override val DragVertical: ImageVector
-    get() = dev.tireless.icons.carbon.DragVertical
-
+    get() = dev.tireless.icons.carbon.actions.operations.DragVertical
   override val Draggable: ImageVector
-    get() = dev.tireless.icons.carbon.Draggable
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Draggable
   override val Draw: ImageVector
-    get() = dev.tireless.icons.carbon.Draw
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Draw
   override val DrillBack: ImageVector
-    get() = dev.tireless.icons.carbon.DrillBack
-
+    get() = dev.tireless.icons.carbon.actions.operations.DrillBack
   override val DrillDown: ImageVector
-    get() = dev.tireless.icons.carbon.DrillDown
-
+    get() = dev.tireless.icons.carbon.actions.operations.DrillDown
   override val DrillThrough: ImageVector
-    get() = dev.tireless.icons.carbon.DrillThrough
-
+    get() = dev.tireless.icons.carbon.actions.operations.DrillThrough
   override val Drink01: ImageVector
-    get() = dev.tireless.icons.carbon.Drink01
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Drink01
   override val Drink02: ImageVector
-    get() = dev.tireless.icons.carbon.Drink02
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Drink02
   override val DriverAnalysis: ImageVector
-    get() = dev.tireless.icons.carbon.DriverAnalysis
-
+    get() = dev.tireless.icons.carbon.organization.data.DriverAnalysis
   override val Drone: ImageVector
-    get() = dev.tireless.icons.carbon.Drone
-
+    get() = dev.tireless.icons.carbon.tools.technology.Drone
   override val DroneDelivery: ImageVector
-    get() = dev.tireless.icons.carbon.DroneDelivery
-
+    get() = dev.tireless.icons.carbon.tools.technology.DroneDelivery
   override val DroneFront: ImageVector
-    get() = dev.tireless.icons.carbon.DroneFront
-
+    get() = dev.tireless.icons.carbon.tools.technology.DroneFront
   override val DroneVideo: ImageVector
-    get() = dev.tireless.icons.carbon.DroneVideo
-
+    get() = dev.tireless.icons.carbon.tools.technology.DroneVideo
   override val DropPhoto: ImageVector
-    get() = dev.tireless.icons.carbon.DropPhoto
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DropPhoto
   override val DropPhotoFilled: ImageVector
-    get() = dev.tireless.icons.carbon.DropPhotoFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.DropPhotoFilled
   override val Drought: ImageVector
-    get() = dev.tireless.icons.carbon.Drought
-
+    get() = dev.tireless.icons.carbon.planning.weather.Drought
   override val Earth: ImageVector
-    get() = dev.tireless.icons.carbon.Earth
-
+    get() = dev.tireless.icons.carbon.planning.travel.Earth
   override val EarthAmericas: ImageVector
-    get() = dev.tireless.icons.carbon.EarthAmericas
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthAmericas
   override val EarthAmericasFilled: ImageVector
-    get() = dev.tireless.icons.carbon.EarthAmericasFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthAmericasFilled
   override val EarthEuropeAfrica: ImageVector
-    get() = dev.tireless.icons.carbon.EarthEuropeAfrica
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthEuropeAfrica
   override val EarthEuropeAfricaFilled: ImageVector
-    get() = dev.tireless.icons.carbon.EarthEuropeAfricaFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthEuropeAfricaFilled
   override val EarthFilled: ImageVector
-    get() = dev.tireless.icons.carbon.EarthFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthFilled
   override val EarthSoutheastAsia: ImageVector
-    get() = dev.tireless.icons.carbon.EarthSoutheastAsia
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthSoutheastAsia
   override val EarthSoutheastAsiaFilled: ImageVector
-    get() = dev.tireless.icons.carbon.EarthSoutheastAsiaFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.EarthSoutheastAsiaFilled
   override val Earthquake: ImageVector
-    get() = dev.tireless.icons.carbon.Earthquake
-
+    get() = dev.tireless.icons.carbon.planning.weather.Earthquake
   override val EdgeCluster: ImageVector
-    get() = dev.tireless.icons.carbon.EdgeCluster
-
+    get() = dev.tireless.icons.carbon.tools.technology.EdgeCluster
   override val EdgeDevice: ImageVector
-    get() = dev.tireless.icons.carbon.EdgeDevice
-
+    get() = dev.tireless.icons.carbon.tools.technology.EdgeDevice
   override val EdgeNode: ImageVector
-    get() = dev.tireless.icons.carbon.EdgeNode
-
-  override val EdgeService: ImageVector
-    get() = dev.tireless.icons.carbon.EdgeService
-
+    get() = dev.tireless.icons.carbon.tools.technology.EdgeNode
   override val EdgeNodeAlt: ImageVector
-    get() = dev.tireless.icons.carbon.EdgeNodeAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.EdgeNodeAlt
+  override val EdgeService: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.EdgeService
   override val Edit: ImageVector
-    get() = dev.tireless.icons.carbon.Edit
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Edit
   override val EditOff: ImageVector
-    get() = dev.tireless.icons.carbon.EditOff
-
-  override val EdtLoop: ImageVector
-    get() = dev.tireless.icons.carbon.EdtLoop
-
+    get() = dev.tireless.icons.carbon.actions.formatting.EditOff
   override val Education: ImageVector
-    get() = dev.tireless.icons.carbon.Education
-
+    get() = dev.tireless.icons.carbon.person.user.Education
   override val ElementPicker: ImageVector
-    get() = dev.tireless.icons.carbon.ElementPicker
-
+    get() = dev.tireless.icons.carbon.organization.systems.ElementPicker
   override val Email: ImageVector
-    get() = dev.tireless.icons.carbon.Email
-
+    get() = dev.tireless.icons.carbon.tools.technology.Email
   override val EmailNew: ImageVector
-    get() = dev.tireless.icons.carbon.EmailNew
-
+    get() = dev.tireless.icons.carbon.tools.technology.EmailNew
+  override val EmailUser: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.EmailUser
+  override val Emissions: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Emissions
   override val EmissionsManagement: ImageVector
-    get() = dev.tireless.icons.carbon.EmissionsManagement
-
+    get() = dev.tireless.icons.carbon.organization.data.EmissionsManagement
+  override val EnableStep: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.EnableStep
   override val Encryption: ImageVector
-    get() = dev.tireless.icons.carbon.Encryption
-
+    get() = dev.tireless.icons.carbon.organization.systems.Encryption
+  override val EndToEndMonitoring: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.EndToEndMonitoring
   override val EnergyRenewable: ImageVector
-    get() = dev.tireless.icons.carbon.EnergyRenewable
-
+    get() = dev.tireless.icons.carbon.planning.weather.EnergyRenewable
+  override val EnergyReport: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.EnergyReport
+  override val EnergyWaste: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.EnergyWaste
   override val Enterprise: ImageVector
-    get() = dev.tireless.icons.carbon.Enterprise
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Enterprise
   override val EnumerationDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.EnumerationDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.EnumerationDefinition
   override val EnumerationUsage: ImageVector
-    get() = dev.tireless.icons.carbon.EnumerationUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.EnumerationUsage
   override val EqualApproximately: ImageVector
-    get() = dev.tireless.icons.carbon.EqualApproximately
-
+    get() = dev.tireless.icons.carbon.actions.operations.EqualApproximately
   override val Equalizer: ImageVector
-    get() = dev.tireless.icons.carbon.Equalizer
-
+    get() = dev.tireless.icons.carbon.tools.technology.Equalizer
   override val Erase: ImageVector
-    get() = dev.tireless.icons.carbon.Erase
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Erase
   override val Error: ImageVector
-    get() = dev.tireless.icons.carbon.Error
-
+    get() = dev.tireless.icons.carbon.organization.status.Error
   override val ErrorFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ErrorFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.ErrorFilled
   override val ErrorOutline: ImageVector
-    get() = dev.tireless.icons.carbon.ErrorOutline
-
+    get() = dev.tireless.icons.carbon.organization.status.ErrorOutline
   override val Event: ImageVector
-    get() = dev.tireless.icons.carbon.Event
-
+    get() = dev.tireless.icons.carbon.planning.time.Event
   override val EventChange: ImageVector
-    get() = dev.tireless.icons.carbon.EventChange
-
+    get() = dev.tireless.icons.carbon.organization.status.EventChange
   override val EventIncident: ImageVector
-    get() = dev.tireless.icons.carbon.EventIncident
-
+    get() = dev.tireless.icons.carbon.organization.status.EventIncident
+  override val EventNumber: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.EventNumber
   override val EventSchedule: ImageVector
-    get() = dev.tireless.icons.carbon.EventSchedule
-
+    get() = dev.tireless.icons.carbon.planning.time.EventSchedule
   override val EventWarning: ImageVector
-    get() = dev.tireless.icons.carbon.EventWarning
-
+    get() = dev.tireless.icons.carbon.organization.status.EventWarning
   override val Events: ImageVector
-    get() = dev.tireless.icons.carbon.Events
-
+    get() = dev.tireless.icons.carbon.person.user.Events
   override val EventsAlt: ImageVector
-    get() = dev.tireless.icons.carbon.EventsAlt
-
+    get() = dev.tireless.icons.carbon.person.user.EventsAlt
   override val ExamMode: ImageVector
-    get() = dev.tireless.icons.carbon.ExamMode
-
+    get() = dev.tireless.icons.carbon.enterprise.health.ExamMode
   override val ExecutableProgram: ImageVector
-    get() = dev.tireless.icons.carbon.ExecutableProgram
-
+    get() = dev.tireless.icons.carbon.organization.systems.ExecutableProgram
+  override val ExecutionHistory: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ExecutionHistory
   override val Exit: ImageVector
-    get() = dev.tireless.icons.carbon.Exit
-
+    get() = dev.tireless.icons.carbon.actions.operations.Exit
   override val ExpandAll: ImageVector
-    get() = dev.tireless.icons.carbon.ExpandAll
-
+    get() = dev.tireless.icons.carbon.actions.operations.ExpandAll
   override val ExpandCategories: ImageVector
-    get() = dev.tireless.icons.carbon.ExpandCategories
-
+    get() = dev.tireless.icons.carbon.actions.operations.ExpandCategories
+  override val ExpandScreen: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.ExpandScreen
+  override val ExpandScreenFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.ExpandScreenFilled
   override val Explore: ImageVector
-    get() = dev.tireless.icons.carbon.Explore
-
+    get() = dev.tireless.icons.carbon.actions.operations.Explore
   override val Export: ImageVector
-    get() = dev.tireless.icons.carbon.Export
-
+    get() = dev.tireless.icons.carbon.organization.file.Export
   override val Extensions: ImageVector
-    get() = dev.tireless.icons.carbon.Extensions
-
+    get() = dev.tireless.icons.carbon.organization.systems.Extensions
   override val Eyedropper: ImageVector
-    get() = dev.tireless.icons.carbon.Eyedropper
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Eyedropper
   override val FaceActivated: ImageVector
-    get() = dev.tireless.icons.carbon.FaceActivated
-
+    get() = dev.tireless.icons.carbon.person.user.FaceActivated
   override val FaceActivatedAdd: ImageVector
-    get() = dev.tireless.icons.carbon.FaceActivatedAdd
-
+    get() = dev.tireless.icons.carbon.person.user.FaceActivatedAdd
   override val FaceActivatedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceActivatedFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceActivatedFilled
   override val FaceAdd: ImageVector
-    get() = dev.tireless.icons.carbon.FaceAdd
-
+    get() = dev.tireless.icons.carbon.person.user.FaceAdd
   override val FaceCool: ImageVector
-    get() = dev.tireless.icons.carbon.FaceCool
-
+    get() = dev.tireless.icons.carbon.person.user.FaceCool
   override val FaceDissatisfied: ImageVector
-    get() = dev.tireless.icons.carbon.FaceDissatisfied
-
+    get() = dev.tireless.icons.carbon.person.user.FaceDissatisfied
   override val FaceDissatisfiedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceDissatisfiedFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceDissatisfiedFilled
   override val FaceDizzy: ImageVector
-    get() = dev.tireless.icons.carbon.FaceDizzy
-
+    get() = dev.tireless.icons.carbon.person.user.FaceDizzy
   override val FaceDizzyFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceDizzyFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceDizzyFilled
   override val FaceMask: ImageVector
-    get() = dev.tireless.icons.carbon.FaceMask
-
+    get() = dev.tireless.icons.carbon.person.user.FaceMask
   override val FaceNeutral: ImageVector
-    get() = dev.tireless.icons.carbon.FaceNeutral
-
+    get() = dev.tireless.icons.carbon.person.user.FaceNeutral
   override val FaceNeutralFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceNeutralFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceNeutralFilled
   override val FacePending: ImageVector
-    get() = dev.tireless.icons.carbon.FacePending
-
+    get() = dev.tireless.icons.carbon.person.user.FacePending
   override val FacePendingFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FacePendingFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FacePendingFilled
   override val FaceSatisfied: ImageVector
-    get() = dev.tireless.icons.carbon.FaceSatisfied
-
+    get() = dev.tireless.icons.carbon.person.user.FaceSatisfied
   override val FaceSatisfiedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceSatisfiedFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceSatisfiedFilled
   override val FaceWink: ImageVector
-    get() = dev.tireless.icons.carbon.FaceWink
-
+    get() = dev.tireless.icons.carbon.person.user.FaceWink
   override val FaceWinkFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FaceWinkFilled
-
+    get() = dev.tireless.icons.carbon.person.user.FaceWinkFilled
+  override val FacilityGroup: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.FacilityGroup
+  override val FacilityGroupAlternate: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.FacilityGroupAlternate
+  override val FacilityGroups: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FacilityGroups
   override val Factor: ImageVector
-    get() = dev.tireless.icons.carbon.Factor
-
+    get() = dev.tireless.icons.carbon.organization.data.Factor
   override val Fade: ImageVector
-    get() = dev.tireless.icons.carbon.Fade
-
+    get() = dev.tireless.icons.carbon.actions.operations.Fade
   override val Favorite: ImageVector
-    get() = dev.tireless.icons.carbon.Favorite
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Favorite
   override val FavoriteFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FavoriteFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.FavoriteFilled
   override val FavoriteHalf: ImageVector
-    get() = dev.tireless.icons.carbon.FavoriteHalf
-
+    get() = dev.tireless.icons.carbon.actions.toggle.FavoriteHalf
   override val FeatureMembership: ImageVector
-    get() = dev.tireless.icons.carbon.FeatureMembership
-
-  override val FeaturePicker: ImageVector
-    get() = dev.tireless.icons.carbon.FeaturePicker
-
-  override val FeatureTyping: ImageVector
-    get() = dev.tireless.icons.carbon.FeatureTyping
-
+    get() = dev.tireless.icons.carbon.organization.systems.FeatureMembership
   override val FeatureMembershipFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FeatureMembershipFilled
-
+    get() = dev.tireless.icons.carbon.organization.systems.FeatureMembershipFilled
+  override val FeaturePicker: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.FeaturePicker
+  override val FeatureTyping: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.FeatureTyping
+  override val FeedbackDocumentation: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FeedbackDocumentation
   override val FetchUpload: ImageVector
-    get() = dev.tireless.icons.carbon.FetchUpload
-
+    get() = dev.tireless.icons.carbon.tools.technology.FetchUpload
   override val FetchUploadCloud: ImageVector
-    get() = dev.tireless.icons.carbon.FetchUploadCloud
-
+    get() = dev.tireless.icons.carbon.tools.technology.FetchUploadCloud
+  override val FileChange: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FileChange
+  override val FileDiff: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FileDiff
   override val FileStorage: ImageVector
-    get() = dev.tireless.icons.carbon.FileStorage
-
+    get() = dev.tireless.icons.carbon.organization.systems.FileStorage
+  override val FileX: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FileX
   override val Filter: ImageVector
-    get() = dev.tireless.icons.carbon.Filter
-
+    get() = dev.tireless.icons.carbon.actions.operations.Filter
   override val FilterEdit: ImageVector
-    get() = dev.tireless.icons.carbon.FilterEdit
-
+    get() = dev.tireless.icons.carbon.actions.operations.FilterEdit
+  override val FilterFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.FilterFilled
   override val FilterRemove: ImageVector
-    get() = dev.tireless.icons.carbon.FilterRemove
-
+    get() = dev.tireless.icons.carbon.actions.operations.FilterRemove
   override val FilterReset: ImageVector
-    get() = dev.tireless.icons.carbon.FilterReset
-
+    get() = dev.tireless.icons.carbon.actions.operations.FilterReset
   override val Finance: ImageVector
-    get() = dev.tireless.icons.carbon.Finance
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Finance
   override val FinancialAssets: ImageVector
-    get() = dev.tireless.icons.carbon.FinancialAssets
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.FinancialAssets
   override val FingerprintRecognition: ImageVector
-    get() = dev.tireless.icons.carbon.FingerprintRecognition
-
+    get() = dev.tireless.icons.carbon.tools.technology.FingerprintRecognition
   override val Fire: ImageVector
-    get() = dev.tireless.icons.carbon.Fire
-
+    get() = dev.tireless.icons.carbon.planning.travel.Fire
   override val FireFill: ImageVector
-    get() = dev.tireless.icons.carbon.FireFill
-
+    get() = dev.tireless.icons.carbon.planning.travel.FireFill
   override val Firewall: ImageVector
-    get() = dev.tireless.icons.carbon.Firewall
-
+    get() = dev.tireless.icons.carbon.organization.systems.Firewall
   override val FirewallClassic: ImageVector
-    get() = dev.tireless.icons.carbon.FirewallClassic
-
+    get() = dev.tireless.icons.carbon.organization.systems.FirewallClassic
   override val Fish: ImageVector
-    get() = dev.tireless.icons.carbon.Fish
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Fish
   override val FishMultiple: ImageVector
-    get() = dev.tireless.icons.carbon.FishMultiple
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.FishMultiple
   override val FitToHeight: ImageVector
-    get() = dev.tireless.icons.carbon.FitToHeight
-
+    get() = dev.tireless.icons.carbon.actions.controls.FitToHeight
   override val FitToScreen: ImageVector
-    get() = dev.tireless.icons.carbon.FitToScreen
-
+    get() = dev.tireless.icons.carbon.actions.controls.FitToScreen
   override val FitToWidth: ImageVector
-    get() = dev.tireless.icons.carbon.FitToWidth
-
+    get() = dev.tireless.icons.carbon.actions.controls.FitToWidth
   override val Flag: ImageVector
-    get() = dev.tireless.icons.carbon.Flag
-
+    get() = dev.tireless.icons.carbon.actions.operations.Flag
   override val FlagFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FlagFilled
-
+    get() = dev.tireless.icons.carbon.actions.operations.FlagFilled
   override val FlaggingTaxi: ImageVector
-    get() = dev.tireless.icons.carbon.FlaggingTaxi
-
+    get() = dev.tireless.icons.carbon.planning.travel.FlaggingTaxi
   override val Flash: ImageVector
-    get() = dev.tireless.icons.carbon.Flash
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Flash
   override val FlashFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FlashFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.FlashFilled
   override val FlashOff: ImageVector
-    get() = dev.tireless.icons.carbon.FlashOff
-
+    get() = dev.tireless.icons.carbon.actions.toggle.FlashOff
   override val FlashOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.FlashOffFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.FlashOffFilled
   override val FlightInternational: ImageVector
-    get() = dev.tireless.icons.carbon.FlightInternational
-
+    get() = dev.tireless.icons.carbon.planning.travel.FlightInternational
   override val FlightRoster: ImageVector
-    get() = dev.tireless.icons.carbon.FlightRoster
-
+    get() = dev.tireless.icons.carbon.planning.travel.FlightRoster
   override val FlightSchedule: ImageVector
-    get() = dev.tireless.icons.carbon.FlightSchedule
-
+    get() = dev.tireless.icons.carbon.planning.travel.FlightSchedule
   override val FloatingIp: ImageVector
-    get() = dev.tireless.icons.carbon.FloatingIp
-
+    get() = dev.tireless.icons.carbon.organization.systems.FloatingIp
   override val Flood: ImageVector
-    get() = dev.tireless.icons.carbon.Flood
-
+    get() = dev.tireless.icons.carbon.planning.weather.Flood
   override val FloodWarning: ImageVector
-    get() = dev.tireless.icons.carbon.FloodWarning
-
+    get() = dev.tireless.icons.carbon.planning.weather.FloodWarning
   override val Floorplan: ImageVector
-    get() = dev.tireless.icons.carbon.Floorplan
-
+    get() = dev.tireless.icons.carbon.organization.file.Floorplan
   override val Flow: ImageVector
-    get() = dev.tireless.icons.carbon.Flow
-
+    get() = dev.tireless.icons.carbon.organization.data.Flow
+  override val FlowBranch: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.FlowBranch
+  override val FlowConditional: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.FlowConditional
   override val FlowConnection: ImageVector
-    get() = dev.tireless.icons.carbon.FlowConnection
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowConnection
   override val FlowData: ImageVector
-    get() = dev.tireless.icons.carbon.FlowData
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowData
   override val FlowLogsVpc: ImageVector
-    get() = dev.tireless.icons.carbon.FlowLogsVpc
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.FlowLogsVpc
+  override val FlowMerge: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.FlowMerge
   override val FlowModeler: ImageVector
-    get() = dev.tireless.icons.carbon.FlowModeler
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowModeler
   override val FlowModelerReference: ImageVector
-    get() = dev.tireless.icons.carbon.FlowModelerReference
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowModelerReference
+  override val FlowSequence: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.FlowSequence
   override val FlowStream: ImageVector
-    get() = dev.tireless.icons.carbon.FlowStream
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowStream
   override val FlowStreamReference: ImageVector
-    get() = dev.tireless.icons.carbon.FlowStreamReference
-
+    get() = dev.tireless.icons.carbon.organization.data.FlowStreamReference
   override val Fog: ImageVector
-    get() = dev.tireless.icons.carbon.Fog
-
+    get() = dev.tireless.icons.carbon.planning.weather.Fog
   override val Folder: ImageVector
-    get() = dev.tireless.icons.carbon.Folder
-
+    get() = dev.tireless.icons.carbon.organization.file.Folder
   override val FolderAdd: ImageVector
-    get() = dev.tireless.icons.carbon.FolderAdd
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderAdd
   override val FolderDetails: ImageVector
-    get() = dev.tireless.icons.carbon.FolderDetails
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderDetails
   override val FolderDetailsReference: ImageVector
-    get() = dev.tireless.icons.carbon.FolderDetailsReference
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderDetailsReference
   override val FolderMoveTo: ImageVector
-    get() = dev.tireless.icons.carbon.FolderMoveTo
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderMoveTo
   override val FolderOff: ImageVector
-    get() = dev.tireless.icons.carbon.FolderOff
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderOff
   override val FolderOpen: ImageVector
-    get() = dev.tireless.icons.carbon.FolderOpen
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderOpen
   override val FolderParent: ImageVector
-    get() = dev.tireless.icons.carbon.FolderParent
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderParent
   override val FolderShared: ImageVector
-    get() = dev.tireless.icons.carbon.FolderShared
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderShared
   override val FolderTree: ImageVector
-    get() = dev.tireless.icons.carbon.FolderTree
-
+    get() = dev.tireless.icons.carbon.organization.file.FolderTree
   override val Folders: ImageVector
-    get() = dev.tireless.icons.carbon.Folders
-
+    get() = dev.tireless.icons.carbon.organization.file.Folders
   override val FollowUpWorkOrder: ImageVector
-    get() = dev.tireless.icons.carbon.FollowUpWorkOrder
-
+    get() = dev.tireless.icons.carbon.actions.operations.FollowUpWorkOrder
   override val ForLoop: ImageVector
-    get() = dev.tireless.icons.carbon.ForLoop
-
+    get() = dev.tireless.icons.carbon.organization.systems.ForLoop
   override val ForecastHail: ImageVector
-    get() = dev.tireless.icons.carbon.ForecastHail
-
+    get() = dev.tireless.icons.carbon.planning.weather.ForecastHail
   override val ForecastHail30: ImageVector
-    get() = dev.tireless.icons.carbon.ForecastHail30
-
+    get() = dev.tireless.icons.carbon.planning.weather.ForecastHail30
   override val ForecastLightning: ImageVector
-    get() = dev.tireless.icons.carbon.ForecastLightning
-
+    get() = dev.tireless.icons.carbon.planning.weather.ForecastLightning
   override val ForecastLightning30: ImageVector
-    get() = dev.tireless.icons.carbon.ForecastLightning30
-
+    get() = dev.tireless.icons.carbon.planning.weather.ForecastLightning30
   override val Fork: ImageVector
-    get() = dev.tireless.icons.carbon.Fork
-
+    get() = dev.tireless.icons.carbon.actions.operations.Fork
   override val ForkNode: ImageVector
-    get() = dev.tireless.icons.carbon.ForkNode
-
+    get() = dev.tireless.icons.carbon.organization.systems.ForkNode
   override val Forum: ImageVector
-    get() = dev.tireless.icons.carbon.Forum
-
+    get() = dev.tireless.icons.carbon.tools.technology.Forum
   override val Forward10: ImageVector
-    get() = dev.tireless.icons.carbon.Forward10
-
+    get() = dev.tireless.icons.carbon.actions.controls.Forward10
   override val Forward30: ImageVector
-    get() = dev.tireless.icons.carbon.Forward30
-
+    get() = dev.tireless.icons.carbon.actions.controls.Forward30
   override val Forward5: ImageVector
-    get() = dev.tireless.icons.carbon.Forward5
-
+    get() = dev.tireless.icons.carbon.actions.controls.Forward5
+  override val FourK: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FourK
+  override val FourKFilled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.FourKFilled
   override val Fragile: ImageVector
-    get() = dev.tireless.icons.carbon.Fragile
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Fragile
   override val Fragments: ImageVector
-    get() = dev.tireless.icons.carbon.Fragments
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Fragments
   override val Friendship: ImageVector
-    get() = dev.tireless.icons.carbon.Friendship
-
+    get() = dev.tireless.icons.carbon.person.user.Friendship
   override val FruitBowl: ImageVector
-    get() = dev.tireless.icons.carbon.FruitBowl
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.FruitBowl
+  override val FuelCan: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.FuelCan
   override val Function: ImageVector
-    get() = dev.tireless.icons.carbon.Function
-
+    get() = dev.tireless.icons.carbon.tools.technology.Function
   override val Function2: ImageVector
-    get() = dev.tireless.icons.carbon.Function2
-
+    get() = dev.tireless.icons.carbon.tools.technology.Function2
   override val FunctionMath: ImageVector
-    get() = dev.tireless.icons.carbon.FunctionMath
-
+    get() = dev.tireless.icons.carbon.actions.operations.FunctionMath
   override val FunnelSequence: ImageVector
-    get() = dev.tireless.icons.carbon.FunnelSequence
-
+    get() = dev.tireless.icons.carbon.actions.operations.FunnelSequence
   override val FunnelSort: ImageVector
-    get() = dev.tireless.icons.carbon.FunnelSort
-
+    get() = dev.tireless.icons.carbon.actions.operations.FunnelSort
   override val GIF: ImageVector
-    get() = dev.tireless.icons.carbon.GIF
-
+    get() = dev.tireless.icons.carbon.organization.file.GIF
   override val GameConsole: ImageVector
-    get() = dev.tireless.icons.carbon.GameConsole
-
+    get() = dev.tireless.icons.carbon.tools.technology.GameConsole
   override val GameWireless: ImageVector
-    get() = dev.tireless.icons.carbon.GameWireless
-
+    get() = dev.tireless.icons.carbon.tools.technology.GameWireless
   override val Gamification: ImageVector
-    get() = dev.tireless.icons.carbon.Gamification
-
+    get() = dev.tireless.icons.carbon.organization.file.Gamification
   override val GasStation: ImageVector
-    get() = dev.tireless.icons.carbon.GasStation
-
+    get() = dev.tireless.icons.carbon.planning.travel.GasStation
+  override val GasStationDiesel: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.GasStationDiesel
+  override val GasStationEco: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.GasStationEco
   override val GasStationFilled: ImageVector
-    get() = dev.tireless.icons.carbon.GasStationFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.GasStationFilled
   override val Gateway: ImageVector
-    get() = dev.tireless.icons.carbon.Gateway
-
+    get() = dev.tireless.icons.carbon.organization.systems.Gateway
   override val GatewayApi: ImageVector
-    get() = dev.tireless.icons.carbon.GatewayApi
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayApi
+  override val GatewayExclusive: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayExclusive
+  override val GatewayInclusive: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayInclusive
+  override val GatewayInclusiveAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayInclusiveAlt
   override val GatewayMail: ImageVector
-    get() = dev.tireless.icons.carbon.GatewayMail
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayMail
+  override val GatewayParallel: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayParallel
+  override val GatewayParallelAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayParallelAlt
   override val GatewayPublic: ImageVector
-    get() = dev.tireless.icons.carbon.GatewayPublic
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayPublic
   override val GatewaySecurity: ImageVector
-    get() = dev.tireless.icons.carbon.GatewaySecurity
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewaySecurity
   override val GatewayUserAccess: ImageVector
-    get() = dev.tireless.icons.carbon.GatewayUserAccess
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayUserAccess
   override val GatewayVpn: ImageVector
-    get() = dev.tireless.icons.carbon.GatewayVpn
-
+    get() = dev.tireless.icons.carbon.organization.systems.GatewayVpn
   override val Gears: ImageVector
-    get() = dev.tireless.icons.carbon.Gears
-
+    get() = dev.tireless.icons.carbon.actions.operations.Gears
   override val Gem: ImageVector
-    get() = dev.tireless.icons.carbon.Gem
-
+    get() = dev.tireless.icons.carbon.organization.file.Gem
   override val GemReference: ImageVector
-    get() = dev.tireless.icons.carbon.GemReference
-
+    get() = dev.tireless.icons.carbon.organization.file.GemReference
   override val GenderFemale: ImageVector
-    get() = dev.tireless.icons.carbon.GenderFemale
-
+    get() = dev.tireless.icons.carbon.person.user.GenderFemale
   override val GenderMale: ImageVector
-    get() = dev.tireless.icons.carbon.GenderMale
-
+    get() = dev.tireless.icons.carbon.person.user.GenderMale
   override val GeneratePdf: ImageVector
-    get() = dev.tireless.icons.carbon.GeneratePdf
-
+    get() = dev.tireless.icons.carbon.organization.file.GeneratePdf
   override val Gift: ImageVector
-    get() = dev.tireless.icons.carbon.Gift
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Gift
+  override val GitRepo: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.GitRepo
   override val GlobalFilters: ImageVector
-    get() = dev.tireless.icons.carbon.GlobalFilters
-
+    get() = dev.tireless.icons.carbon.actions.operations.GlobalFilters
   override val GlobalLoanAndTrial: ImageVector
-    get() = dev.tireless.icons.carbon.GlobalLoanAndTrial
-
+    get() = dev.tireless.icons.carbon.organization.data.GlobalLoanAndTrial
   override val Globe: ImageVector
-    get() = dev.tireless.icons.carbon.Globe
-
+    get() = dev.tireless.icons.carbon.planning.travel.Globe
+  override val GlobePrivate: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.GlobePrivate
   override val Gradient: ImageVector
-    get() = dev.tireless.icons.carbon.Gradient
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Gradient
   override val GraphAggregator: ImageVector
-    get() = dev.tireless.icons.carbon.GraphAggregator
-
+    get() = dev.tireless.icons.carbon.actions.operations.GraphAggregator
   override val GraphicalDataFlow: ImageVector
-    get() = dev.tireless.icons.carbon.GraphicalDataFlow
-
+    get() = dev.tireless.icons.carbon.organization.data.GraphicalDataFlow
   override val Grid: ImageVector
-    get() = dev.tireless.icons.carbon.Grid
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Grid
   override val Group: ImageVector
-    get() = dev.tireless.icons.carbon.Group
-
+    get() = dev.tireless.icons.carbon.person.user.Group
   override val GroupAccess: ImageVector
-    get() = dev.tireless.icons.carbon.GroupAccess
-
+    get() = dev.tireless.icons.carbon.organization.systems.GroupAccess
   override val GroupAccount: ImageVector
-    get() = dev.tireless.icons.carbon.GroupAccount
-
+    get() = dev.tireless.icons.carbon.organization.systems.GroupAccount
   override val GroupObjects: ImageVector
-    get() = dev.tireless.icons.carbon.GroupObjects
-
-  override val GroupPresentation: ImageVector
-    get() = dev.tireless.icons.carbon.GroupPresentation
-
-  override val GroupResource: ImageVector
-    get() = dev.tireless.icons.carbon.GroupResource
-
-  override val GroupSecurity: ImageVector
-    get() = dev.tireless.icons.carbon.GroupSecurity
-
+    get() = dev.tireless.icons.carbon.actions.formatting.GroupObjects
   override val GroupObjectsNew: ImageVector
-    get() = dev.tireless.icons.carbon.GroupObjectsNew
-
+    get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsNew
   override val GroupObjectsSave: ImageVector
-    get() = dev.tireless.icons.carbon.GroupObjectsSave
-
+    get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsSave
+  override val GroupPresentation: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.GroupPresentation
+  override val GroupResource: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GroupResource
+  override val GroupSecurity: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.GroupSecurity
   override val Growth: ImageVector
-    get() = dev.tireless.icons.carbon.Growth
-
+    get() = dev.tireless.icons.carbon.organization.data.Growth
   override val Gui: ImageVector
-    get() = dev.tireless.icons.carbon.Gui
-
+    get() = dev.tireless.icons.carbon.organization.systems.Gui
   override val GuiManagement: ImageVector
-    get() = dev.tireless.icons.carbon.GuiManagement
-
+    get() = dev.tireless.icons.carbon.organization.systems.GuiManagement
   override val HD: ImageVector
-    get() = dev.tireless.icons.carbon.HD
-
-  override val HDR: ImageVector
-    get() = dev.tireless.icons.carbon.HDR
-
-  override val HTML: ImageVector
-    get() = dev.tireless.icons.carbon.HTML
-
-  override val HTTP: ImageVector
-    get() = dev.tireless.icons.carbon.HTTP
-
-  override val Hail: ImageVector
-    get() = dev.tireless.icons.carbon.Hail
-
-  override val Harbor: ImageVector
-    get() = dev.tireless.icons.carbon.Harbor
-
-  override val HardwareSecurityModule: ImageVector
-    get() = dev.tireless.icons.carbon.HardwareSecurityModule
-
-  override val Hashtag: ImageVector
-    get() = dev.tireless.icons.carbon.Hashtag
-
-  override val Haze: ImageVector
-    get() = dev.tireless.icons.carbon.Haze
-
-  override val HazeNight: ImageVector
-    get() = dev.tireless.icons.carbon.HazeNight
-
+    get() = dev.tireless.icons.carbon.organization.file.HD
   override val HDFilled: ImageVector
-    get() = dev.tireless.icons.carbon.HDFilled
-
-  override val Heading: ImageVector
-    get() = dev.tireless.icons.carbon.Heading
-
-  override val Headphones: ImageVector
-    get() = dev.tireless.icons.carbon.Headphones
-
-  override val Headset: ImageVector
-    get() = dev.tireless.icons.carbon.Headset
-
-  override val HealthCross: ImageVector
-    get() = dev.tireless.icons.carbon.HealthCross
-
-  override val Hearing: ImageVector
-    get() = dev.tireless.icons.carbon.Hearing
-
-  override val HeatMap: ImageVector
-    get() = dev.tireless.icons.carbon.HeatMap
-
-  override val HeatMap02: ImageVector
-    get() = dev.tireless.icons.carbon.HeatMap02
-
-  override val HeatMap03: ImageVector
-    get() = dev.tireless.icons.carbon.HeatMap03
-
-  override val HeatMapStocks: ImageVector
-    get() = dev.tireless.icons.carbon.HeatMapStocks
-
-  override val Helicopter: ImageVector
-    get() = dev.tireless.icons.carbon.Helicopter
-
-  override val Help: ImageVector
-    get() = dev.tireless.icons.carbon.Help
-
-  override val HelpDesk: ImageVector
-    get() = dev.tireless.icons.carbon.HelpDesk
-
-  override val HelpFilled: ImageVector
-    get() = dev.tireless.icons.carbon.HelpFilled
-
-  override val HexagonOutline: ImageVector
-    get() = dev.tireless.icons.carbon.HexagonOutline
-
-  override val HexagonSolid: ImageVector
-    get() = dev.tireless.icons.carbon.HexagonSolid
-
-  override val HexagonVerticalOutline: ImageVector
-    get() = dev.tireless.icons.carbon.HexagonVerticalOutline
-
-  override val HexagonVerticalSolid: ImageVector
-    get() = dev.tireless.icons.carbon.HexagonVerticalSolid
-
-  override val Home: ImageVector
-    get() = dev.tireless.icons.carbon.Home
-
-  override val HorizontalView: ImageVector
-    get() = dev.tireless.icons.carbon.HorizontalView
-
-  override val Hospital: ImageVector
-    get() = dev.tireless.icons.carbon.Hospital
-
-  override val HospitalBed: ImageVector
-    get() = dev.tireless.icons.carbon.HospitalBed
-
-  override val Hotel: ImageVector
-    get() = dev.tireless.icons.carbon.Hotel
-
-  override val Hourglass: ImageVector
-    get() = dev.tireless.icons.carbon.Hourglass
-
+    get() = dev.tireless.icons.carbon.organization.file.HDFilled
+  override val HDR: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.HDR
+  override val HTML: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.HTML
   override val HTMLReference: ImageVector
-    get() = dev.tireless.icons.carbon.HTMLReference
-
+    get() = dev.tireless.icons.carbon.organization.file.HTMLReference
+  override val HTTP: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.HTTP
+  override val Hail: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Hail
+  override val Harbor: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Harbor
+  override val HardwareSecurityModule: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.HardwareSecurityModule
+  override val Hashtag: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Hashtag
+  override val Haze: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Haze
+  override val HazeNight: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.HazeNight
+  override val Heading: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.Heading
+  override val Headphones: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Headphones
+  override val Headset: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Headset
+  override val HealthCross: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.health.HealthCross
+  override val Hearing: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Hearing
+  override val HeatMap: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HeatMap
+  override val HeatMap02: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HeatMap02
+  override val HeatMap03: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HeatMap03
+  override val HeatMapStocks: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HeatMapStocks
+  override val Helicopter: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Helicopter
+  override val Helmet: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.Helmet
+  override val Help: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.Help
+  override val HelpDesk: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.HelpDesk
+  override val HelpFilled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.HelpFilled
+  override val HexagonOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.HexagonOutline
+  override val HexagonSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.HexagonSolid
+  override val HexagonVerticalOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.HexagonVerticalOutline
+  override val HexagonVerticalSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.HexagonVerticalSolid
+  override val History: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.History
+  override val Home: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.Home
+  override val HorizontalLineDashed: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HorizontalLineDashed
+  override val HorizontalLineSolid: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.HorizontalLineSolid
+  override val HorizontalView: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.HorizontalView
+  override val Hospital: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Hospital
+  override val HospitalBed: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.HospitalBed
+  override val Hotel: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Hotel
+  override val Hourglass: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.Hourglass
   override val Humidity: ImageVector
-    get() = dev.tireless.icons.carbon.Humidity
-
+    get() = dev.tireless.icons.carbon.planning.weather.Humidity
   override val HumidityAlt: ImageVector
-    get() = dev.tireless.icons.carbon.HumidityAlt
-
+    get() = dev.tireless.icons.carbon.planning.weather.HumidityAlt
   override val Hurricane: ImageVector
-    get() = dev.tireless.icons.carbon.Hurricane
-
+    get() = dev.tireless.icons.carbon.planning.weather.Hurricane
   override val HybridNetworking: ImageVector
-    get() = dev.tireless.icons.carbon.HybridNetworking
-
+    get() = dev.tireless.icons.carbon.organization.data.HybridNetworking
   override val HybridNetworkingAlt: ImageVector
-    get() = dev.tireless.icons.carbon.HybridNetworkingAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.HybridNetworkingAlt
   override val IP: ImageVector
-    get() = dev.tireless.icons.carbon.IP
-
+    get() = dev.tireless.icons.carbon.organization.file.IP
   override val ISO: ImageVector
-    get() = dev.tireless.icons.carbon.ISO
-
-  override val IceAccretion: ImageVector
-    get() = dev.tireless.icons.carbon.IceAccretion
-
-  override val IceVision: ImageVector
-    get() = dev.tireless.icons.carbon.IceVision
-
-  override val IdManagement: ImageVector
-    get() = dev.tireless.icons.carbon.IdManagement
-
-  override val Idea: ImageVector
-    get() = dev.tireless.icons.carbon.Idea
-
-  override val Identification: ImageVector
-    get() = dev.tireless.icons.carbon.Identification
-
-  override val IfAction: ImageVector
-    get() = dev.tireless.icons.carbon.IfAction
-
-  override val Image: ImageVector
-    get() = dev.tireless.icons.carbon.Image
-
-  override val ImageCopy: ImageVector
-    get() = dev.tireless.icons.carbon.ImageCopy
-
-  override val ImageMedical: ImageVector
-    get() = dev.tireless.icons.carbon.ImageMedical
-
-  override val ImageReference: ImageVector
-    get() = dev.tireless.icons.carbon.ImageReference
-
-  override val ImageSearch: ImageVector
-    get() = dev.tireless.icons.carbon.ImageSearch
-
-  override val ImageSearchAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ImageSearchAlt
-
-  override val ImageService: ImageVector
-    get() = dev.tireless.icons.carbon.ImageService
-
-  override val ImageStoreLocal: ImageVector
-    get() = dev.tireless.icons.carbon.ImageStoreLocal
-
-  override val ImportExport: ImageVector
-    get() = dev.tireless.icons.carbon.ImportExport
-
-  override val Important: ImageVector
-    get() = dev.tireless.icons.carbon.Important
-
-  override val ImproveRelevance: ImageVector
-    get() = dev.tireless.icons.carbon.ImproveRelevance
-
-  override val InProgress: ImageVector
-    get() = dev.tireless.icons.carbon.InProgress
-
-  override val IncidentReporter: ImageVector
-    get() = dev.tireless.icons.carbon.IncidentReporter
-
-  override val Incomplete: ImageVector
-    get() = dev.tireless.icons.carbon.Incomplete
-
-  override val IncompleteCancel: ImageVector
-    get() = dev.tireless.icons.carbon.IncompleteCancel
-
-  override val IncompleteError: ImageVector
-    get() = dev.tireless.icons.carbon.IncompleteError
-
-  override val IncompleteWarning: ImageVector
-    get() = dev.tireless.icons.carbon.IncompleteWarning
-
-  override val IncreaseLevel: ImageVector
-    get() = dev.tireless.icons.carbon.IncreaseLevel
-
-  override val Industry: ImageVector
-    get() = dev.tireless.icons.carbon.Industry
-
-  override val InfinitySymbol: ImageVector
-    get() = dev.tireless.icons.carbon.InfinitySymbol
-
-  override val Information: ImageVector
-    get() = dev.tireless.icons.carbon.Information
-
-  override val InformationDisabled: ImageVector
-    get() = dev.tireless.icons.carbon.InformationDisabled
-
-  override val InformationFilled: ImageVector
-    get() = dev.tireless.icons.carbon.InformationFilled
-
-  override val InformationSquare: ImageVector
-    get() = dev.tireless.icons.carbon.InformationSquare
-
-  override val InformationSquareFilled: ImageVector
-    get() = dev.tireless.icons.carbon.InformationSquareFilled
-
-  override val InfrastructureClassic: ImageVector
-    get() = dev.tireless.icons.carbon.InfrastructureClassic
-
-  override val InProgressError: ImageVector
-    get() = dev.tireless.icons.carbon.InProgressError
-
-  override val InProgressWarning: ImageVector
-    get() = dev.tireless.icons.carbon.InProgressWarning
-
-  override val Insert: ImageVector
-    get() = dev.tireless.icons.carbon.Insert
-
-  override val InsertPage: ImageVector
-    get() = dev.tireless.icons.carbon.InsertPage
-
-  override val InsertSyntax: ImageVector
-    get() = dev.tireless.icons.carbon.InsertSyntax
-
-  override val Inspection: ImageVector
-    get() = dev.tireless.icons.carbon.Inspection
-
-  override val InstanceBx: ImageVector
-    get() = dev.tireless.icons.carbon.InstanceBx
-
-  override val InstanceClassic: ImageVector
-    get() = dev.tireless.icons.carbon.InstanceClassic
-
-  override val InstanceCx: ImageVector
-    get() = dev.tireless.icons.carbon.InstanceCx
-
-  override val InstanceMx: ImageVector
-    get() = dev.tireless.icons.carbon.InstanceMx
-
-  override val InstanceVirtual: ImageVector
-    get() = dev.tireless.icons.carbon.InstanceVirtual
-
-  override val Integration: ImageVector
-    get() = dev.tireless.icons.carbon.Integration
-
-  override val IntentRequestActive: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestActive
-
-  override val IntentRequestCreate: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestCreate
-
-  override val IntentRequestHeal: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestHeal
-
-  override val IntentRequestInactive: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestInactive
-
-  override val IntentRequestScaleIn: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestScaleIn
-
-  override val IntentRequestScaleOut: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestScaleOut
-
-  override val IntentRequestUninstall: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestUninstall
-
-  override val IntentRequestUpgrade: ImageVector
-    get() = dev.tireless.icons.carbon.IntentRequestUpgrade
-
-  override val Interactions: ImageVector
-    get() = dev.tireless.icons.carbon.Interactions
-
-  override val InterfaceDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.InterfaceDefinition
-
-  override val InterfaceDefinitionAlt: ImageVector
-    get() = dev.tireless.icons.carbon.InterfaceDefinitionAlt
-
-  override val InterfaceUsage: ImageVector
-    get() = dev.tireless.icons.carbon.InterfaceUsage
-
-  override val InterfaceUsage1: ImageVector
-    get() = dev.tireless.icons.carbon.InterfaceUsage1
-
-  override val InterfaceUsageAlt: ImageVector
-    get() = dev.tireless.icons.carbon.InterfaceUsageAlt
-
-  override val Intersect: ImageVector
-    get() = dev.tireless.icons.carbon.Intersect
-
-  override val IntrusionPrevention: ImageVector
-    get() = dev.tireless.icons.carbon.IntrusionPrevention
-
-  override val InventoryManagement: ImageVector
-    get() = dev.tireless.icons.carbon.InventoryManagement
-
-  override val IotConnect: ImageVector
-    get() = dev.tireless.icons.carbon.IotConnect
-
-  override val IotPlatform: ImageVector
-    get() = dev.tireless.icons.carbon.IotPlatform
-
+    get() = dev.tireless.icons.carbon.organization.file.ISO
   override val ISOFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ISOFilled
-
+    get() = dev.tireless.icons.carbon.organization.file.ISOFilled
   override val ISOOutline: ImageVector
-    get() = dev.tireless.icons.carbon.ISOOutline
-
+    get() = dev.tireless.icons.carbon.organization.file.ISOOutline
+  override val IceAccretion: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.IceAccretion
+  override val IceVision: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.IceVision
+  override val IdManagement: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IdManagement
+  override val Idea: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Idea
+  override val Identification: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.Identification
+  override val IfAction: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IfAction
+  override val IfElse: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.IfElse
+  override val Image: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.Image
+  override val ImageCopy: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.ImageCopy
+  override val ImageMedical: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.health.ImageMedical
+  override val ImageReference: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.ImageReference
+  override val ImageSearch: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.ImageSearch
+  override val ImageSearchAlt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.ImageSearchAlt
+  override val ImageService: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ImageService
+  override val ImageStoreLocal: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ImageStoreLocal
+  override val ImportExport: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.ImportExport
+  override val Important: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.Important
+  override val ImproveRelevance: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ImproveRelevance
+  override val InProgress: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InProgress
+  override val InProgressError: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InProgressError
+  override val InProgressWarning: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InProgressWarning
+  override val IncidentReporter: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.IncidentReporter
+  override val Incomplete: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.Incomplete
+  override val IncompleteCancel: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.IncompleteCancel
+  override val IncompleteError: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.IncompleteError
+  override val IncompleteWarning: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.IncompleteWarning
+  override val IncreaseLevel: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.IncreaseLevel
+  override val Industry: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Industry
+  override val InfinitySymbol: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.InfinitySymbol
+  override val Information: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.Information
+  override val InformationDisabled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InformationDisabled
+  override val InformationFilled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InformationFilled
+  override val InformationSquare: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InformationSquare
+  override val InformationSquareFilled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.InformationSquareFilled
+  override val InfrastructureClassic: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.InfrastructureClassic
+  override val Insert: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Insert
+  override val InsertPage: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.InsertPage
+  override val InsertSyntax: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.InsertSyntax
+  override val Inspection: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Inspection
+  override val InstanceBx: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InstanceBx
+  override val InstanceClassic: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InstanceClassic
+  override val InstanceCx: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InstanceCx
+  override val InstanceMx: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InstanceMx
+  override val InstanceVirtual: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InstanceVirtual
+  override val Integration: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Integration
+  override val IntentRequestActive: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestActive
+  override val IntentRequestCreate: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestCreate
+  override val IntentRequestHeal: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestHeal
+  override val IntentRequestInactive: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestInactive
+  override val IntentRequestScaleIn: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestScaleIn
+  override val IntentRequestScaleOut: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestScaleOut
+  override val IntentRequestUninstall: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestUninstall
+  override val IntentRequestUpgrade: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntentRequestUpgrade
+  override val Interactions: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Interactions
+  override val InterfaceDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InterfaceDefinition
+  override val InterfaceDefinitionAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InterfaceDefinitionAlt
+  override val InterfaceUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InterfaceUsage
+  override val InterfaceUsage1: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InterfaceUsage1
+  override val InterfaceUsageAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.InterfaceUsageAlt
+  override val Intersect: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Intersect
+  override val IntrusionPrevention: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.IntrusionPrevention
+  override val InventoryManagement: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.InventoryManagement
+  override val IotConnect: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.IotConnect
+  override val IotPlatform: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.IotPlatform
   override val ItemDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.ItemDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.ItemDefinition
   override val ItemUsage: ImageVector
-    get() = dev.tireless.icons.carbon.ItemUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.ItemUsage
   override val JPG: ImageVector
-    get() = dev.tireless.icons.carbon.JPG
-
+    get() = dev.tireless.icons.carbon.organization.file.JPG
   override val JSON: ImageVector
-    get() = dev.tireless.icons.carbon.JSON
-
-  override val JobDaemon: ImageVector
-    get() = dev.tireless.icons.carbon.JobDaemon
-
-  override val JobRun: ImageVector
-    get() = dev.tireless.icons.carbon.JobRun
-
-  override val JoinFull: ImageVector
-    get() = dev.tireless.icons.carbon.JoinFull
-
-  override val JoinInner: ImageVector
-    get() = dev.tireless.icons.carbon.JoinInner
-
-  override val JoinInnerAlt: ImageVector
-    get() = dev.tireless.icons.carbon.JoinInnerAlt
-
-  override val JoinLeft: ImageVector
-    get() = dev.tireless.icons.carbon.JoinLeft
-
-  override val JoinLeftOuter: ImageVector
-    get() = dev.tireless.icons.carbon.JoinLeftOuter
-
-  override val JoinNode: ImageVector
-    get() = dev.tireless.icons.carbon.JoinNode
-
-  override val JoinOuter: ImageVector
-    get() = dev.tireless.icons.carbon.JoinOuter
-
-  override val JoinRight: ImageVector
-    get() = dev.tireless.icons.carbon.JoinRight
-
-  override val JoinRightOuter: ImageVector
-    get() = dev.tireless.icons.carbon.JoinRightOuter
-
-  override val JsError: ImageVector
-    get() = dev.tireless.icons.carbon.JsError
-
+    get() = dev.tireless.icons.carbon.organization.file.JSON
   override val JSONReference: ImageVector
-    get() = dev.tireless.icons.carbon.JSONReference
-
+    get() = dev.tireless.icons.carbon.organization.file.JSONReference
+  override val Java: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Java
+  override val Jcl: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Jcl
+  override val JobDaemon: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.JobDaemon
+  override val JobRun: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.JobRun
+  override val JoinFull: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinFull
+  override val JoinInner: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinInner
+  override val JoinInnerAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinInnerAlt
+  override val JoinLeft: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinLeft
+  override val JoinLeftOuter: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinLeftOuter
+  override val JoinNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.JoinNode
+  override val JoinOuter: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinOuter
+  override val JoinRight: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinRight
+  override val JoinRightOuter: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.JoinRightOuter
+  override val JsError: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.JsError
   override val JumpLink: ImageVector
-    get() = dev.tireless.icons.carbon.JumpLink
-
+    get() = dev.tireless.icons.carbon.actions.operations.JumpLink
   override val KEY: ImageVector
-    get() = dev.tireless.icons.carbon.KEY
-
+    get() = dev.tireless.icons.carbon.organization.file.KEY
   override val KeepDry: ImageVector
-    get() = dev.tireless.icons.carbon.KeepDry
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.KeepDry
+  override val KeyValues: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.KeyValues
   override val Keyboard: ImageVector
-    get() = dev.tireless.icons.carbon.Keyboard
-
+    get() = dev.tireless.icons.carbon.tools.technology.Keyboard
   override val KeyboardOff: ImageVector
-    get() = dev.tireless.icons.carbon.KeyboardOff
-
+    get() = dev.tireless.icons.carbon.tools.technology.KeyboardOff
+  override val Keychain: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Keychain
   override val KioskDevice: ImageVector
-    get() = dev.tireless.icons.carbon.KioskDevice
-
+    get() = dev.tireless.icons.carbon.tools.technology.KioskDevice
   override val Kubelet: ImageVector
-    get() = dev.tireless.icons.carbon.Kubelet
-
-  override val Kubernetes: ImageVector
-    get() = dev.tireless.icons.carbon.Kubernetes
-
+    get() = dev.tireless.icons.carbon.organization.systems.Kubelet
   override val KubernetesControlPlaneNode: ImageVector
-    get() = dev.tireless.icons.carbon.KubernetesControlPlaneNode
-
+    get() = dev.tireless.icons.carbon.organization.systems.KubernetesControlPlaneNode
   override val KubernetesIpAddress: ImageVector
-    get() = dev.tireless.icons.carbon.KubernetesIpAddress
-
+    get() = dev.tireless.icons.carbon.organization.data.KubernetesIpAddress
   override val KubernetesOperator: ImageVector
-    get() = dev.tireless.icons.carbon.KubernetesOperator
-
+    get() = dev.tireless.icons.carbon.organization.systems.KubernetesOperator
   override val KubernetesPod: ImageVector
-    get() = dev.tireless.icons.carbon.KubernetesPod
-
+    get() = dev.tireless.icons.carbon.organization.data.KubernetesPod
   override val KubernetesWorkerNode: ImageVector
-    get() = dev.tireless.icons.carbon.KubernetesWorkerNode
-
+    get() = dev.tireless.icons.carbon.organization.systems.KubernetesWorkerNode
   override val Label: ImageVector
-    get() = dev.tireless.icons.carbon.Label
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Label
   override val Language: ImageVector
-    get() = dev.tireless.icons.carbon.Language
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Language
   override val Laptop: ImageVector
-    get() = dev.tireless.icons.carbon.Laptop
-
+    get() = dev.tireless.icons.carbon.tools.technology.Laptop
   override val Lasso: ImageVector
-    get() = dev.tireless.icons.carbon.Lasso
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Lasso
   override val LassoPolygon: ImageVector
-    get() = dev.tireless.icons.carbon.LassoPolygon
-
+    get() = dev.tireless.icons.carbon.actions.formatting.LassoPolygon
   override val Launch: ImageVector
-    get() = dev.tireless.icons.carbon.Launch
-
+    get() = dev.tireless.icons.carbon.actions.operations.Launch
   override val Layers: ImageVector
-    get() = dev.tireless.icons.carbon.Layers
-
+    get() = dev.tireless.icons.carbon.actions.operations.Layers
   override val LayersExternal: ImageVector
-    get() = dev.tireless.icons.carbon.LayersExternal
-
+    get() = dev.tireless.icons.carbon.actions.operations.LayersExternal
   override val Legend: ImageVector
-    get() = dev.tireless.icons.carbon.Legend
-
+    get() = dev.tireless.icons.carbon.organization.file.Legend
   override val LetterAa: ImageVector
-    get() = dev.tireless.icons.carbon.LetterAa
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterAa
   override val LetterBb: ImageVector
-    get() = dev.tireless.icons.carbon.LetterBb
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterBb
   override val LetterCc: ImageVector
-    get() = dev.tireless.icons.carbon.LetterCc
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterCc
   override val LetterDd: ImageVector
-    get() = dev.tireless.icons.carbon.LetterDd
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterDd
   override val LetterEe: ImageVector
-    get() = dev.tireless.icons.carbon.LetterEe
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterEe
   override val LetterFf: ImageVector
-    get() = dev.tireless.icons.carbon.LetterFf
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterFf
   override val LetterGg: ImageVector
-    get() = dev.tireless.icons.carbon.LetterGg
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterGg
   override val LetterHh: ImageVector
-    get() = dev.tireless.icons.carbon.LetterHh
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterHh
   override val LetterIi: ImageVector
-    get() = dev.tireless.icons.carbon.LetterIi
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterIi
   override val LetterJj: ImageVector
-    get() = dev.tireless.icons.carbon.LetterJj
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterJj
   override val LetterKk: ImageVector
-    get() = dev.tireless.icons.carbon.LetterKk
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterKk
   override val LetterLl: ImageVector
-    get() = dev.tireless.icons.carbon.LetterLl
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterLl
   override val LetterMm: ImageVector
-    get() = dev.tireless.icons.carbon.LetterMm
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterMm
   override val LetterNn: ImageVector
-    get() = dev.tireless.icons.carbon.LetterNn
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterNn
   override val LetterOo: ImageVector
-    get() = dev.tireless.icons.carbon.LetterOo
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterOo
   override val LetterPp: ImageVector
-    get() = dev.tireless.icons.carbon.LetterPp
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterPp
   override val LetterQq: ImageVector
-    get() = dev.tireless.icons.carbon.LetterQq
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterQq
   override val LetterRr: ImageVector
-    get() = dev.tireless.icons.carbon.LetterRr
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterRr
   override val LetterSs: ImageVector
-    get() = dev.tireless.icons.carbon.LetterSs
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterSs
   override val LetterTt: ImageVector
-    get() = dev.tireless.icons.carbon.LetterTt
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterTt
   override val LetterUu: ImageVector
-    get() = dev.tireless.icons.carbon.LetterUu
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterUu
   override val LetterVv: ImageVector
-    get() = dev.tireless.icons.carbon.LetterVv
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterVv
   override val LetterWw: ImageVector
-    get() = dev.tireless.icons.carbon.LetterWw
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterWw
   override val LetterXx: ImageVector
-    get() = dev.tireless.icons.carbon.LetterXx
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterXx
   override val LetterYy: ImageVector
-    get() = dev.tireless.icons.carbon.LetterYy
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterYy
   override val LetterZz: ImageVector
-    get() = dev.tireless.icons.carbon.LetterZz
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.LetterZz
   override val License: ImageVector
-    get() = dev.tireless.icons.carbon.License
-
+    get() = dev.tireless.icons.carbon.organization.file.License
   override val LicenseDraft: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseDraft
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseDraft
   override val LicenseGlobal: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseGlobal
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseGlobal
   override val LicenseMaintenance: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseMaintenance
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseMaintenance
   override val LicenseMaintenanceDraft: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseMaintenanceDraft
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseMaintenanceDraft
   override val LicenseThirdParty: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseThirdParty
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseThirdParty
   override val LicenseThirdPartyDraft: ImageVector
-    get() = dev.tireless.icons.carbon.LicenseThirdPartyDraft
-
+    get() = dev.tireless.icons.carbon.organization.file.LicenseThirdPartyDraft
   override val Lifesaver: ImageVector
-    get() = dev.tireless.icons.carbon.Lifesaver
-
+    get() = dev.tireless.icons.carbon.planning.travel.Lifesaver
   override val Light: ImageVector
-    get() = dev.tireless.icons.carbon.Light
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Light
   override val LightFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LightFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.LightFilled
   override val Lightning: ImageVector
-    get() = dev.tireless.icons.carbon.Lightning
-
+    get() = dev.tireless.icons.carbon.planning.weather.Lightning
+  override val LineThick: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.LineThick
+  override val LineThin: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.LineThin
   override val Link: ImageVector
-    get() = dev.tireless.icons.carbon.Link
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Link
   override val Linux: ImageVector
-    get() = dev.tireless.icons.carbon.Linux
-
+    get() = dev.tireless.icons.carbon.organization.data.Linux
   override val LinuxAlt: ImageVector
-    get() = dev.tireless.icons.carbon.LinuxAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.LinuxAlt
   override val LinuxNamespace: ImageVector
-    get() = dev.tireless.icons.carbon.LinuxNamespace
-
+    get() = dev.tireless.icons.carbon.organization.systems.LinuxNamespace
   override val List: ImageVector
-    get() = dev.tireless.icons.carbon.List
-
+    get() = dev.tireless.icons.carbon.actions.toggle.List
   override val ListBoxes: ImageVector
-    get() = dev.tireless.icons.carbon.ListBoxes
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListBoxes
   override val ListBulleted: ImageVector
-    get() = dev.tireless.icons.carbon.ListBulleted
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListBulleted
   override val ListChecked: ImageVector
-    get() = dev.tireless.icons.carbon.ListChecked
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListChecked
   override val ListCheckedMirror: ImageVector
-    get() = dev.tireless.icons.carbon.ListCheckedMirror
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListCheckedMirror
   override val ListDropdown: ImageVector
-    get() = dev.tireless.icons.carbon.ListDropdown
-
+    get() = dev.tireless.icons.carbon.organization.file.ListDropdown
   override val ListNumbered: ImageVector
-    get() = dev.tireless.icons.carbon.ListNumbered
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListNumbered
   override val ListNumberedMirror: ImageVector
-    get() = dev.tireless.icons.carbon.ListNumberedMirror
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ListNumberedMirror
   override val ListTree: ImageVector
-    get() = dev.tireless.icons.carbon.ListTree
-
+    get() = dev.tireless.icons.carbon.organization.data.ListTree
   override val LoadBalancerApplication: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerApplication
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerApplication
   override val LoadBalancerClassic: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerClassic
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerClassic
   override val LoadBalancerGlobal: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerGlobal
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerGlobal
   override val LoadBalancerListener: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerListener
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerListener
   override val LoadBalancerLocal: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerLocal
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerLocal
   override val LoadBalancerNetwork: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerNetwork
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerNetwork
   override val LoadBalancerPool: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerPool
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoadBalancerPool
   override val LoadBalancerVpc: ImageVector
-    get() = dev.tireless.icons.carbon.LoadBalancerVpc
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.LoadBalancerVpc
   override val Location: ImageVector
-    get() = dev.tireless.icons.carbon.Location
-
+    get() = dev.tireless.icons.carbon.planning.travel.Location
   override val LocationCompany: ImageVector
-    get() = dev.tireless.icons.carbon.LocationCompany
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationCompany
   override val LocationCompanyFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationCompanyFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationCompanyFilled
   override val LocationCurrent: ImageVector
-    get() = dev.tireless.icons.carbon.LocationCurrent
-
+    get() = dev.tireless.icons.carbon.tools.technology.LocationCurrent
   override val LocationFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationFilled
+  override val LocationGroup: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.LocationGroup
   override val LocationHazard: ImageVector
-    get() = dev.tireless.icons.carbon.LocationHazard
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationHazard
   override val LocationHazardFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationHazardFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationHazardFilled
   override val LocationHeart: ImageVector
-    get() = dev.tireless.icons.carbon.LocationHeart
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationHeart
   override val LocationHeartFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationHeartFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationHeartFilled
   override val LocationInfo: ImageVector
-    get() = dev.tireless.icons.carbon.LocationInfo
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationInfo
   override val LocationInfoFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationInfoFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationInfoFilled
   override val LocationPerson: ImageVector
-    get() = dev.tireless.icons.carbon.LocationPerson
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationPerson
   override val LocationPersonFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationPersonFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationPersonFilled
   override val LocationSave: ImageVector
-    get() = dev.tireless.icons.carbon.LocationSave
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationSave
   override val LocationStar: ImageVector
-    get() = dev.tireless.icons.carbon.LocationStar
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationStar
   override val LocationStarFilled: ImageVector
-    get() = dev.tireless.icons.carbon.LocationStarFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.LocationStarFilled
+  override val LocationSupplier: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.LocationSupplier
+  override val LocationSwitch: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.LocationSwitch
   override val Locked: ImageVector
-    get() = dev.tireless.icons.carbon.Locked
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Locked
   override val LockedAndBlocked: ImageVector
-    get() = dev.tireless.icons.carbon.LockedAndBlocked
-
+    get() = dev.tireless.icons.carbon.organization.status.LockedAndBlocked
+  override val LockedFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.LockedFilled
   override val LogicalPartition: ImageVector
-    get() = dev.tireless.icons.carbon.LogicalPartition
-
+    get() = dev.tireless.icons.carbon.organization.systems.LogicalPartition
   override val Login: ImageVector
-    get() = dev.tireless.icons.carbon.Login
-
+    get() = dev.tireless.icons.carbon.actions.operations.Login
   override val LogoAngular: ImageVector
-    get() = dev.tireless.icons.carbon.LogoAngular
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoAngular
   override val LogoAnsibleCommunity: ImageVector
-    get() = dev.tireless.icons.carbon.LogoAnsibleCommunity
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoAnsibleCommunity
+  override val LogoAstradb: ImageVector
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoAstradb
   override val LogoBluesky: ImageVector
-    get() = dev.tireless.icons.carbon.LogoBluesky
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoBluesky
   override val LogoDigg: ImageVector
-    get() = dev.tireless.icons.carbon.LogoDigg
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoDigg
   override val LogoDiscord: ImageVector
-    get() = dev.tireless.icons.carbon.LogoDiscord
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoDiscord
   override val LogoFacebook: ImageVector
-    get() = dev.tireless.icons.carbon.LogoFacebook
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoFacebook
   override val LogoFigma: ImageVector
-    get() = dev.tireless.icons.carbon.LogoFigma
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoFigma
   override val LogoFlickr: ImageVector
-    get() = dev.tireless.icons.carbon.LogoFlickr
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoFlickr
   override val LogoGit: ImageVector
-    get() = dev.tireless.icons.carbon.LogoGit
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoGit
   override val LogoGithub: ImageVector
-    get() = dev.tireless.icons.carbon.LogoGithub
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoGithub
   override val LogoGitlab: ImageVector
-    get() = dev.tireless.icons.carbon.LogoGitlab
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoGitlab
   override val LogoGlassdoor: ImageVector
-    get() = dev.tireless.icons.carbon.LogoGlassdoor
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoGlassdoor
   override val LogoInstagram: ImageVector
-    get() = dev.tireless.icons.carbon.LogoInstagram
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoInstagram
   override val LogoInvision: ImageVector
-    get() = dev.tireless.icons.carbon.LogoInvision
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoInvision
   override val LogoJupyter: ImageVector
-    get() = dev.tireless.icons.carbon.LogoJupyter
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoJupyter
   override val LogoKeybase: ImageVector
-    get() = dev.tireless.icons.carbon.LogoKeybase
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoKeybase
   override val LogoKubernetes: ImageVector
-    get() = dev.tireless.icons.carbon.LogoKubernetes
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoKubernetes
   override val LogoLinkedin: ImageVector
-    get() = dev.tireless.icons.carbon.LogoLinkedin
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoLinkedin
   override val LogoLivestream: ImageVector
-    get() = dev.tireless.icons.carbon.LogoLivestream
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoLivestream
   override val LogoMastodon: ImageVector
-    get() = dev.tireless.icons.carbon.LogoMastodon
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoMastodon
   override val LogoMedium: ImageVector
-    get() = dev.tireless.icons.carbon.LogoMedium
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoMedium
+  override val LogoMilvus: ImageVector
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoMilvus
+  override val LogoModelContextProtocol: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.LogoModelContextProtocol
   override val LogoNpm: ImageVector
-    get() = dev.tireless.icons.carbon.LogoNpm
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoNpm
+  override val LogoOpensearch: ImageVector
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoOpensearch
   override val LogoOpenshift: ImageVector
-    get() = dev.tireless.icons.carbon.LogoOpenshift
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoOpenshift
   override val LogoPinterest: ImageVector
-    get() = dev.tireless.icons.carbon.LogoPinterest
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoPinterest
   override val LogoPython: ImageVector
-    get() = dev.tireless.icons.carbon.LogoPython
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoPython
   override val LogoQuora: ImageVector
-    get() = dev.tireless.icons.carbon.LogoQuora
-
-  override val LogoReact: ImageVector
-    get() = dev.tireless.icons.carbon.LogoReact
-
-  override val LogoRedHatAiInstructlabOnIbmCloud: ImageVector
-    get() = dev.tireless.icons.carbon.LogoRedHatAiInstructlabOnIbmCloud
-
-  override val LogoRedHatAnsible: ImageVector
-    get() = dev.tireless.icons.carbon.LogoRedHatAnsible
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoQuora
   override val LogoRScript: ImageVector
-    get() = dev.tireless.icons.carbon.LogoRScript
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRScript
+  override val LogoReact: ImageVector
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoReact
+  override val LogoRedHatAnsible: ImageVector
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRedHatAnsible
   override val LogoSketch: ImageVector
-    get() = dev.tireless.icons.carbon.LogoSketch
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoSketch
   override val LogoSkype: ImageVector
-    get() = dev.tireless.icons.carbon.LogoSkype
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoSkype
   override val LogoSlack: ImageVector
-    get() = dev.tireless.icons.carbon.LogoSlack
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoSlack
   override val LogoSnapchat: ImageVector
-    get() = dev.tireless.icons.carbon.LogoSnapchat
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoSnapchat
   override val LogoSvelte: ImageVector
-    get() = dev.tireless.icons.carbon.LogoSvelte
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoSvelte
   override val LogoTumblr: ImageVector
-    get() = dev.tireless.icons.carbon.LogoTumblr
-
-  override val LogoTwitter: ImageVector
-    get() = dev.tireless.icons.carbon.LogoTwitter
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoTumblr
   override val LogoVmware: ImageVector
-    get() = dev.tireless.icons.carbon.LogoVmware
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoVmware
   override val LogoVmwareAlt: ImageVector
-    get() = dev.tireless.icons.carbon.LogoVmwareAlt
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoVmwareAlt
   override val LogoVue: ImageVector
-    get() = dev.tireless.icons.carbon.LogoVue
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoVue
   override val LogoWechat: ImageVector
-    get() = dev.tireless.icons.carbon.LogoWechat
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoWechat
   override val LogoX: ImageVector
-    get() = dev.tireless.icons.carbon.LogoX
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoX
   override val LogoXing: ImageVector
-    get() = dev.tireless.icons.carbon.LogoXing
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoXing
   override val LogoYelp: ImageVector
-    get() = dev.tireless.icons.carbon.LogoYelp
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoYelp
   override val LogoYoutube: ImageVector
-    get() = dev.tireless.icons.carbon.LogoYoutube
-
+    get() = dev.tireless.icons.carbon.brand.social.LogoYoutube
   override val Logout: ImageVector
-    get() = dev.tireless.icons.carbon.Logout
-
+    get() = dev.tireless.icons.carbon.actions.operations.Logout
   override val Loop: ImageVector
-    get() = dev.tireless.icons.carbon.Loop
-
+    get() = dev.tireless.icons.carbon.actions.operations.Loop
   override val LoopAlt: ImageVector
-    get() = dev.tireless.icons.carbon.LoopAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.LoopAlt
   override val LowSeverity: ImageVector
-    get() = dev.tireless.icons.carbon.LowSeverity
-
+    get() = dev.tireless.icons.carbon.organization.status.LowSeverity
   override val MAC: ImageVector
-    get() = dev.tireless.icons.carbon.MAC
-
+    get() = dev.tireless.icons.carbon.organization.file.MAC
   override val MOV: ImageVector
-    get() = dev.tireless.icons.carbon.MOV
-
+    get() = dev.tireless.icons.carbon.organization.file.MOV
   override val MP3: ImageVector
-    get() = dev.tireless.icons.carbon.MP3
-
+    get() = dev.tireless.icons.carbon.organization.file.MP3
   override val MP4: ImageVector
-    get() = dev.tireless.icons.carbon.MP4
-
+    get() = dev.tireless.icons.carbon.organization.file.MP4
   override val MPEG: ImageVector
-    get() = dev.tireless.icons.carbon.MPEG
-
+    get() = dev.tireless.icons.carbon.organization.file.MPEG
   override val MPG2: ImageVector
-    get() = dev.tireless.icons.carbon.MPG2
-
+    get() = dev.tireless.icons.carbon.organization.file.MPG2
   override val MacCommand: ImageVector
-    get() = dev.tireless.icons.carbon.MacCommand
-
+    get() = dev.tireless.icons.carbon.actions.operations.MacCommand
   override val MacOption: ImageVector
-    get() = dev.tireless.icons.carbon.MacOption
-
+    get() = dev.tireless.icons.carbon.actions.operations.MacOption
   override val MacShift: ImageVector
-    get() = dev.tireless.icons.carbon.MacShift
-
-  override val MachineLearning: ImageVector
-    get() = dev.tireless.icons.carbon.MachineLearning
-
+    get() = dev.tireless.icons.carbon.actions.operations.MacShift
   override val MachineLearningModel: ImageVector
-    get() = dev.tireless.icons.carbon.MachineLearningModel
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.MachineLearningModel
   override val MagicWand: ImageVector
-    get() = dev.tireless.icons.carbon.MagicWand
-
+    get() = dev.tireless.icons.carbon.actions.formatting.MagicWand
   override val MagicWandFilled: ImageVector
-    get() = dev.tireless.icons.carbon.MagicWandFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.MagicWandFilled
   override val MailAll: ImageVector
-    get() = dev.tireless.icons.carbon.MailAll
-
+    get() = dev.tireless.icons.carbon.tools.technology.MailAll
   override val MailReply: ImageVector
-    get() = dev.tireless.icons.carbon.MailReply
-
+    get() = dev.tireless.icons.carbon.tools.technology.MailReply
   override val ManageProtection: ImageVector
-    get() = dev.tireless.icons.carbon.ManageProtection
-
+    get() = dev.tireless.icons.carbon.actions.operations.ManageProtection
   override val ManagedSolutions: ImageVector
-    get() = dev.tireless.icons.carbon.ManagedSolutions
-
+    get() = dev.tireless.icons.carbon.organization.data.ManagedSolutions
   override val Map: ImageVector
-    get() = dev.tireless.icons.carbon.Map
-
+    get() = dev.tireless.icons.carbon.planning.travel.Map
   override val MapBoundary: ImageVector
-    get() = dev.tireless.icons.carbon.MapBoundary
-
-  override val MapCenter: ImageVector
-    get() = dev.tireless.icons.carbon.MapCenter
-
-  override val MapIdentify: ImageVector
-    get() = dev.tireless.icons.carbon.MapIdentify
-
+    get() = dev.tireless.icons.carbon.planning.travel.MapBoundary
   override val MapBoundaryVegetation: ImageVector
-    get() = dev.tireless.icons.carbon.MapBoundaryVegetation
-
+    get() = dev.tireless.icons.carbon.planning.weather.MapBoundaryVegetation
+  override val MapCenter: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.MapCenter
+  override val MapIdentify: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.MapIdentify
+  override val MappingClear: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.MappingClear
+  override val MappingHide: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.MappingHide
+  override val MappingShow: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.MappingShow
   override val Marginal: ImageVector
-    get() = dev.tireless.icons.carbon.Marginal
-
+    get() = dev.tireless.icons.carbon.organization.data.Marginal
   override val MarineWarning: ImageVector
-    get() = dev.tireless.icons.carbon.MarineWarning
-
+    get() = dev.tireless.icons.carbon.planning.weather.MarineWarning
+  override val Markdown: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Markdown
+  override val MaterialRequest: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.MaterialRequest
   override val MathCurve: ImageVector
-    get() = dev.tireless.icons.carbon.MathCurve
-
+    get() = dev.tireless.icons.carbon.organization.data.MathCurve
   override val Maximize: ImageVector
-    get() = dev.tireless.icons.carbon.Maximize
-
+    get() = dev.tireless.icons.carbon.actions.operations.Maximize
   override val MediaCast: ImageVector
-    get() = dev.tireless.icons.carbon.MediaCast
-
+    get() = dev.tireless.icons.carbon.tools.technology.MediaCast
   override val MediaLibrary: ImageVector
-    get() = dev.tireless.icons.carbon.MediaLibrary
-
+    get() = dev.tireless.icons.carbon.organization.file.MediaLibrary
   override val MediaLibraryFilled: ImageVector
-    get() = dev.tireless.icons.carbon.MediaLibraryFilled
-
+    get() = dev.tireless.icons.carbon.organization.file.MediaLibraryFilled
   override val Medication: ImageVector
-    get() = dev.tireless.icons.carbon.Medication
-
+    get() = dev.tireless.icons.carbon.enterprise.health.Medication
   override val MedicationAlert: ImageVector
-    get() = dev.tireless.icons.carbon.MedicationAlert
-
+    get() = dev.tireless.icons.carbon.enterprise.health.MedicationAlert
   override val MedicationReminder: ImageVector
-    get() = dev.tireless.icons.carbon.MedicationReminder
-
+    get() = dev.tireless.icons.carbon.enterprise.health.MedicationReminder
   override val Menu: ImageVector
-    get() = dev.tireless.icons.carbon.Menu
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Menu
   override val Merge: ImageVector
-    get() = dev.tireless.icons.carbon.Merge
-
+    get() = dev.tireless.icons.carbon.actions.operations.Merge
   override val MergeNode: ImageVector
-    get() = dev.tireless.icons.carbon.MergeNode
-
+    get() = dev.tireless.icons.carbon.organization.systems.MergeNode
   override val MessageQueue: ImageVector
-    get() = dev.tireless.icons.carbon.MessageQueue
-
+    get() = dev.tireless.icons.carbon.organization.systems.MessageQueue
+  override val MetadataDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataDefinition
+  override val MetadataDefinitionSemantic: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataDefinitionSemantic
+  override val MetadataUsage: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataUsage
   override val Meter: ImageVector
-    get() = dev.tireless.icons.carbon.Meter
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Meter
   override val MeterAlt: ImageVector
-    get() = dev.tireless.icons.carbon.MeterAlt
-
+    get() = dev.tireless.icons.carbon.tools.instruments.MeterAlt
   override val Microphone: ImageVector
-    get() = dev.tireless.icons.carbon.Microphone
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Microphone
   override val MicrophoneFilled: ImageVector
-    get() = dev.tireless.icons.carbon.MicrophoneFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.MicrophoneFilled
   override val MicrophoneOff: ImageVector
-    get() = dev.tireless.icons.carbon.MicrophoneOff
-
+    get() = dev.tireless.icons.carbon.actions.toggle.MicrophoneOff
   override val MicrophoneOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.MicrophoneOffFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.MicrophoneOffFilled
   override val Microscope: ImageVector
-    get() = dev.tireless.icons.carbon.Microscope
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Microscope
   override val Microservices1: ImageVector
-    get() = dev.tireless.icons.carbon.Microservices1
-
+    get() = dev.tireless.icons.carbon.organization.systems.Microservices1
   override val Microservices2: ImageVector
-    get() = dev.tireless.icons.carbon.Microservices2
-
+    get() = dev.tireless.icons.carbon.organization.systems.Microservices2
   override val Migrate: ImageVector
-    get() = dev.tireless.icons.carbon.Migrate
-
+    get() = dev.tireless.icons.carbon.actions.operations.Migrate
   override val MigrateAlt: ImageVector
-    get() = dev.tireless.icons.carbon.MigrateAlt
-
+    get() = dev.tireless.icons.carbon.actions.operations.MigrateAlt
   override val Milestone: ImageVector
-    get() = dev.tireless.icons.carbon.Milestone
-
+    get() = dev.tireless.icons.carbon.planning.travel.Milestone
   override val MilitaryCamp: ImageVector
-    get() = dev.tireless.icons.carbon.MilitaryCamp
-
+    get() = dev.tireless.icons.carbon.planning.travel.MilitaryCamp
+  override val MinimapOff: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.MinimapOff
+  override val MinimapOn: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.MinimapOn
   override val Minimize: ImageVector
-    get() = dev.tireless.icons.carbon.Minimize
-
+    get() = dev.tireless.icons.carbon.actions.operations.Minimize
+  override val MinusPlus: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.MinusPlus
+  override val MissingDataWarning: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.MissingDataWarning
   override val Misuse: ImageVector
-    get() = dev.tireless.icons.carbon.Misuse
-
+    get() = dev.tireless.icons.carbon.organization.status.Misuse
   override val MisuseOutline: ImageVector
-    get() = dev.tireless.icons.carbon.MisuseOutline
-
+    get() = dev.tireless.icons.carbon.organization.status.MisuseOutline
   override val MixedRainHail: ImageVector
-    get() = dev.tireless.icons.carbon.MixedRainHail
-
+    get() = dev.tireless.icons.carbon.planning.weather.MixedRainHail
   override val MlModelReference: ImageVector
-    get() = dev.tireless.icons.carbon.MlModelReference
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.MlModelReference
   override val Mobile: ImageVector
-    get() = dev.tireless.icons.carbon.Mobile
-
+    get() = dev.tireless.icons.carbon.tools.technology.Mobile
   override val MobileAdd: ImageVector
-    get() = dev.tireless.icons.carbon.MobileAdd
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileAdd
   override val MobileAudio: ImageVector
-    get() = dev.tireless.icons.carbon.MobileAudio
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileAudio
   override val MobileCheck: ImageVector
-    get() = dev.tireless.icons.carbon.MobileCheck
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileCheck
   override val MobileCrash: ImageVector
-    get() = dev.tireless.icons.carbon.MobileCrash
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileCrash
   override val MobileDownload: ImageVector
-    get() = dev.tireless.icons.carbon.MobileDownload
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileDownload
   override val MobileEvent: ImageVector
-    get() = dev.tireless.icons.carbon.MobileEvent
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileEvent
   override val MobileLandscape: ImageVector
-    get() = dev.tireless.icons.carbon.MobileLandscape
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileLandscape
   override val MobileRequest: ImageVector
-    get() = dev.tireless.icons.carbon.MobileRequest
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileRequest
   override val MobileSession: ImageVector
-    get() = dev.tireless.icons.carbon.MobileSession
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileSession
   override val MobileView: ImageVector
-    get() = dev.tireless.icons.carbon.MobileView
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileView
   override val MobileViewOrientation: ImageVector
-    get() = dev.tireless.icons.carbon.MobileViewOrientation
-
+    get() = dev.tireless.icons.carbon.tools.technology.MobileViewOrientation
   override val MobilityServices: ImageVector
-    get() = dev.tireless.icons.carbon.MobilityServices
-
+    get() = dev.tireless.icons.carbon.organization.systems.MobilityServices
   override val Model: ImageVector
-    get() = dev.tireless.icons.carbon.Model
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.Model
   override val ModelAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ModelAlt
-
+    get() = dev.tireless.icons.carbon.organization.file.ModelAlt
   override val ModelBuilder: ImageVector
-    get() = dev.tireless.icons.carbon.ModelBuilder
-
-  override val ModelFoundation: ImageVector
-    get() = dev.tireless.icons.carbon.ModelFoundation
-
-  override val ModelReference: ImageVector
-    get() = dev.tireless.icons.carbon.ModelReference
-
-  override val ModelTuned: ImageVector
-    get() = dev.tireless.icons.carbon.ModelTuned
-
+    get() = dev.tireless.icons.carbon.organization.data.ModelBuilder
   override val ModelBuilderReference: ImageVector
-    get() = dev.tireless.icons.carbon.ModelBuilderReference
-
+    get() = dev.tireless.icons.carbon.organization.data.ModelBuilderReference
+  override val ModelContentDoc: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ModelContentDoc
+  override val ModelFoundation: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.ModelFoundation
+  override val ModelReference: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.ModelReference
+  override val ModelTuned: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.ModelTuned
   override val ModifiedNewest: ImageVector
-    get() = dev.tireless.icons.carbon.ModifiedNewest
-
+    get() = dev.tireless.icons.carbon.actions.operations.ModifiedNewest
   override val ModifiedOldest: ImageVector
-    get() = dev.tireless.icons.carbon.ModifiedOldest
-
+    get() = dev.tireless.icons.carbon.actions.operations.ModifiedOldest
   override val Money: ImageVector
-    get() = dev.tireless.icons.carbon.Money
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Money
   override val Monster: ImageVector
-    get() = dev.tireless.icons.carbon.Monster
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Monster
   override val Monument: ImageVector
-    get() = dev.tireless.icons.carbon.Monument
-
+    get() = dev.tireless.icons.carbon.planning.travel.Monument
   override val Moon: ImageVector
-    get() = dev.tireless.icons.carbon.Moon
-
+    get() = dev.tireless.icons.carbon.planning.weather.Moon
   override val Moonrise: ImageVector
-    get() = dev.tireless.icons.carbon.Moonrise
-
+    get() = dev.tireless.icons.carbon.planning.weather.Moonrise
   override val Moonset: ImageVector
-    get() = dev.tireless.icons.carbon.Moonset
-
+    get() = dev.tireless.icons.carbon.planning.weather.Moonset
   override val MostlyCloudy: ImageVector
-    get() = dev.tireless.icons.carbon.MostlyCloudy
-
+    get() = dev.tireless.icons.carbon.planning.weather.MostlyCloudy
   override val MostlyCloudyNight: ImageVector
-    get() = dev.tireless.icons.carbon.MostlyCloudyNight
-
+    get() = dev.tireless.icons.carbon.planning.weather.MostlyCloudyNight
   override val Mountain: ImageVector
-    get() = dev.tireless.icons.carbon.Mountain
-
+    get() = dev.tireless.icons.carbon.planning.travel.Mountain
   override val Move: ImageVector
-    get() = dev.tireless.icons.carbon.Move
-
+    get() = dev.tireless.icons.carbon.actions.operations.Move
   override val Movement: ImageVector
-    get() = dev.tireless.icons.carbon.Movement
-
+    get() = dev.tireless.icons.carbon.person.senses.Movement
   override val MultiuserDevice: ImageVector
-    get() = dev.tireless.icons.carbon.MultiuserDevice
-
+    get() = dev.tireless.icons.carbon.tools.technology.MultiuserDevice
   override val Music: ImageVector
-    get() = dev.tireless.icons.carbon.Music
-
+    get() = dev.tireless.icons.carbon.organization.file.Music
   override val MusicAdd: ImageVector
-    get() = dev.tireless.icons.carbon.MusicAdd
-
+    get() = dev.tireless.icons.carbon.organization.file.MusicAdd
   override val MusicRemove: ImageVector
-    get() = dev.tireless.icons.carbon.MusicRemove
-
+    get() = dev.tireless.icons.carbon.organization.file.MusicRemove
   override val Mysql: ImageVector
-    get() = dev.tireless.icons.carbon.Mysql
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.Mysql
   override val NameSpace: ImageVector
-    get() = dev.tireless.icons.carbon.NameSpace
-
+    get() = dev.tireless.icons.carbon.organization.data.NameSpace
+  override val NamingConventions: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.NamingConventions
   override val NavaidCivil: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidCivil
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidCivil
   override val NavaidDme: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidDme
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidDme
   override val NavaidHelipad: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidHelipad
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidHelipad
   override val NavaidMilitary: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidMilitary
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidMilitary
   override val NavaidMilitaryCivil: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidMilitaryCivil
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidMilitaryCivil
   override val NavaidNdb: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidNdb
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidNdb
   override val NavaidNdbDme: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidNdbDme
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidNdbDme
   override val NavaidPrivate: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidPrivate
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidPrivate
   override val NavaidSeaplane: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidSeaplane
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidSeaplane
   override val NavaidTacan: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidTacan
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidTacan
   override val NavaidVhfor: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidVhfor
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidVhfor
   override val NavaidVor: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidVor
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidVor
   override val NavaidVordme: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidVordme
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidVordme
   override val NavaidVortac: ImageVector
-    get() = dev.tireless.icons.carbon.NavaidVortac
-
+    get() = dev.tireless.icons.carbon.planning.travel.NavaidVortac
   override val Need: ImageVector
-    get() = dev.tireless.icons.carbon.Need
-
+    get() = dev.tireless.icons.carbon.person.senses.Need
   override val Network1: ImageVector
-    get() = dev.tireless.icons.carbon.Network1
-
+    get() = dev.tireless.icons.carbon.organization.data.Network1
   override val Network2: ImageVector
-    get() = dev.tireless.icons.carbon.Network2
-
+    get() = dev.tireless.icons.carbon.organization.data.Network2
   override val Network3: ImageVector
-    get() = dev.tireless.icons.carbon.Network3
-
+    get() = dev.tireless.icons.carbon.organization.data.Network3
   override val Network3Reference: ImageVector
-    get() = dev.tireless.icons.carbon.Network3Reference
-
+    get() = dev.tireless.icons.carbon.organization.data.Network3Reference
   override val Network4: ImageVector
-    get() = dev.tireless.icons.carbon.Network4
-
+    get() = dev.tireless.icons.carbon.organization.data.Network4
   override val Network4Reference: ImageVector
-    get() = dev.tireless.icons.carbon.Network4Reference
-
+    get() = dev.tireless.icons.carbon.organization.data.Network4Reference
   override val NetworkAdminControl: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkAdminControl
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkAdminControl
   override val NetworkEnterprise: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkEnterprise
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkEnterprise
   override val NetworkInterface: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkInterface
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkInterface
   override val NetworkOverlay: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkOverlay
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkOverlay
   override val NetworkPublic: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkPublic
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkPublic
   override val NetworkTimeProtocol: ImageVector
-    get() = dev.tireless.icons.carbon.NetworkTimeProtocol
-
+    get() = dev.tireless.icons.carbon.organization.systems.NetworkTimeProtocol
   override val NewTab: ImageVector
-    get() = dev.tireless.icons.carbon.NewTab
-
+    get() = dev.tireless.icons.carbon.actions.operations.NewTab
   override val NextFilled: ImageVector
-    get() = dev.tireless.icons.carbon.NextFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.NextFilled
   override val NextOutline: ImageVector
-    get() = dev.tireless.icons.carbon.NextOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.NextOutline
   override val NoImage: ImageVector
-    get() = dev.tireless.icons.carbon.NoImage
-
+    get() = dev.tireless.icons.carbon.actions.formatting.NoImage
   override val NoTicket: ImageVector
-    get() = dev.tireless.icons.carbon.NoTicket
-
+    get() = dev.tireless.icons.carbon.organization.file.NoTicket
   override val Nominal: ImageVector
-    get() = dev.tireless.icons.carbon.Nominal
-
+    get() = dev.tireless.icons.carbon.organization.data.Nominal
   override val NonCertified: ImageVector
-    get() = dev.tireless.icons.carbon.NonCertified
-
+    get() = dev.tireless.icons.carbon.organization.file.NonCertified
   override val NoodleBowl: ImageVector
-    get() = dev.tireless.icons.carbon.NoodleBowl
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.NoodleBowl
   override val NotAvailable: ImageVector
-    get() = dev.tireless.icons.carbon.NotAvailable
-
+    get() = dev.tireless.icons.carbon.planning.weather.NotAvailable
   override val NotSent: ImageVector
-    get() = dev.tireless.icons.carbon.NotSent
-
-  override val Notebook: ImageVector
-    get() = dev.tireless.icons.carbon.Notebook
-
-  override val NotebookReference: ImageVector
-    get() = dev.tireless.icons.carbon.NotebookReference
-
-  override val Notification: ImageVector
-    get() = dev.tireless.icons.carbon.Notification
-
-  override val NotificationCounter: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationCounter
-
-  override val NotificationFilled: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationFilled
-
-  override val NotificationNew: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationNew
-
-  override val NotificationOff: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationOff
-
-  override val NotificationOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationOffFilled
-
-  override val NotificationsPaused: ImageVector
-    get() = dev.tireless.icons.carbon.NotificationsPaused
-
+    get() = dev.tireless.icons.carbon.actions.operations.NotSent
   override val NotSentFilled: ImageVector
-    get() = dev.tireless.icons.carbon.NotSentFilled
-
+    get() = dev.tireless.icons.carbon.actions.operations.NotSentFilled
+  override val Notebook: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Notebook
+  override val NotebookReference: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.NotebookReference
+  override val Notification: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.Notification
+  override val NotificationCounter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.NotificationCounter
+  override val NotificationFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.NotificationFilled
+  override val NotificationNew: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.NotificationNew
+  override val NotificationOff: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.NotificationOff
+  override val NotificationOffFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.NotificationOffFilled
+  override val NotificationsPaused: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.NotificationsPaused
   override val NullSign: ImageVector
-    get() = dev.tireless.icons.carbon.NullSign
-
+    get() = dev.tireless.icons.carbon.organization.data.NullSign
   override val Number0: ImageVector
-    get() = dev.tireless.icons.carbon.Number0
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number0
   override val Number1: ImageVector
-    get() = dev.tireless.icons.carbon.Number1
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number1
   override val Number2: ImageVector
-    get() = dev.tireless.icons.carbon.Number2
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number2
   override val Number3: ImageVector
-    get() = dev.tireless.icons.carbon.Number3
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number3
   override val Number4: ImageVector
-    get() = dev.tireless.icons.carbon.Number4
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number4
   override val Number5: ImageVector
-    get() = dev.tireless.icons.carbon.Number5
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number5
   override val Number6: ImageVector
-    get() = dev.tireless.icons.carbon.Number6
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number6
   override val Number7: ImageVector
-    get() = dev.tireless.icons.carbon.Number7
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number7
   override val Number8: ImageVector
-    get() = dev.tireless.icons.carbon.Number8
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number8
   override val Number9: ImageVector
-    get() = dev.tireless.icons.carbon.Number9
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Number9
   override val NumberSmall0: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall0
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall0
   override val NumberSmall1: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall1
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall1
   override val NumberSmall2: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall2
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall2
   override val NumberSmall3: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall3
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall3
   override val NumberSmall4: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall4
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall4
   override val NumberSmall5: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall5
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall5
   override val NumberSmall6: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall6
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall6
   override val NumberSmall7: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall7
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall7
   override val NumberSmall8: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall8
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall8
   override val NumberSmall9: ImageVector
-    get() = dev.tireless.icons.carbon.NumberSmall9
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.NumberSmall9
   override val Object: ImageVector
-    get() = dev.tireless.icons.carbon.Object
-
+    get() = dev.tireless.icons.carbon.tools.technology.Object
   override val ObjectStorage: ImageVector
-    get() = dev.tireless.icons.carbon.ObjectStorage
-
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ObjectStorage
   override val ObjectStorageAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ObjectStorageAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.ObjectStorageAlt
   override val ObservedHail: ImageVector
-    get() = dev.tireless.icons.carbon.ObservedHail
-
+    get() = dev.tireless.icons.carbon.planning.weather.ObservedHail
   override val ObservedLightning: ImageVector
-    get() = dev.tireless.icons.carbon.ObservedLightning
-
+    get() = dev.tireless.icons.carbon.planning.weather.ObservedLightning
+  override val OffsetEnvironmental: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.OffsetEnvironmental
   override val Omega: ImageVector
-    get() = dev.tireless.icons.carbon.Omega
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Omega
   override val Opacity: ImageVector
-    get() = dev.tireless.icons.carbon.Opacity
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Opacity
   override val OpenPanelBottom: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelBottom
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelBottom
   override val OpenPanelFilledBottom: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelFilledBottom
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelFilledBottom
   override val OpenPanelFilledLeft: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelFilledLeft
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelFilledLeft
   override val OpenPanelFilledRight: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelFilledRight
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelFilledRight
   override val OpenPanelFilledTop: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelFilledTop
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelFilledTop
   override val OpenPanelLeft: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelLeft
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelLeft
   override val OpenPanelRight: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelRight
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelRight
   override val OpenPanelTop: ImageVector
-    get() = dev.tireless.icons.carbon.OpenPanelTop
-
+    get() = dev.tireless.icons.carbon.actions.controls.OpenPanelTop
+  override val OpenStripe: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.OpenStripe
   override val OperationsField: ImageVector
-    get() = dev.tireless.icons.carbon.OperationsField
-
+    get() = dev.tireless.icons.carbon.actions.operations.OperationsField
   override val OperationsRecord: ImageVector
-    get() = dev.tireless.icons.carbon.OperationsRecord
-
+    get() = dev.tireless.icons.carbon.actions.operations.OperationsRecord
   override val Orchestrate: ImageVector
-    get() = dev.tireless.icons.carbon.Orchestrate
-
+    get() = dev.tireless.icons.carbon.organization.systems.Orchestrate
   override val OrderDetails: ImageVector
-    get() = dev.tireless.icons.carbon.OrderDetails
-
+    get() = dev.tireless.icons.carbon.organization.file.OrderDetails
+  override val OrderServer: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.OrderServer
+  override val OrderStorm: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.OrderStorm
+  override val OrderStratus: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.OrderStratus
   override val Ordinal: ImageVector
-    get() = dev.tireless.icons.carbon.Ordinal
-
+    get() = dev.tireless.icons.carbon.organization.data.Ordinal
   override val Outage: ImageVector
-    get() = dev.tireless.icons.carbon.Outage
-
+    get() = dev.tireless.icons.carbon.tools.technology.Outage
   override val OutlookSevere: ImageVector
-    get() = dev.tireless.icons.carbon.OutlookSevere
-
+    get() = dev.tireless.icons.carbon.planning.weather.OutlookSevere
   override val OverflowMenuHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.OverflowMenuHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.navigation.OverflowMenuHorizontal
   override val OverflowMenuVertical: ImageVector
-    get() = dev.tireless.icons.carbon.OverflowMenuVertical
-
+    get() = dev.tireless.icons.carbon.actions.navigation.OverflowMenuVertical
   override val Overlay: ImageVector
-    get() = dev.tireless.icons.carbon.Overlay
-
+    get() = dev.tireless.icons.carbon.actions.operations.Overlay
   override val PDF: ImageVector
-    get() = dev.tireless.icons.carbon.PDF
-
-  override val PNG: ImageVector
-    get() = dev.tireless.icons.carbon.PNG
-
-  override val PPT: ImageVector
-    get() = dev.tireless.icons.carbon.PPT
-
-  override val Package: ImageVector
-    get() = dev.tireless.icons.carbon.Package
-
-  override val PackageNode: ImageVector
-    get() = dev.tireless.icons.carbon.PackageNode
-
-  override val PackageTextAnalysis: ImageVector
-    get() = dev.tireless.icons.carbon.PackageTextAnalysis
-
-  override val PageBreak: ImageVector
-    get() = dev.tireless.icons.carbon.PageBreak
-
-  override val PageFirst: ImageVector
-    get() = dev.tireless.icons.carbon.PageFirst
-
-  override val PageLast: ImageVector
-    get() = dev.tireless.icons.carbon.PageLast
-
-  override val PageNumber: ImageVector
-    get() = dev.tireless.icons.carbon.PageNumber
-
-  override val PaintBrush: ImageVector
-    get() = dev.tireless.icons.carbon.PaintBrush
-
-  override val PaintBrushAlt: ImageVector
-    get() = dev.tireless.icons.carbon.PaintBrushAlt
-
-  override val PalmTree: ImageVector
-    get() = dev.tireless.icons.carbon.PalmTree
-
-  override val PanHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.PanHorizontal
-
-  override val PanVertical: ImageVector
-    get() = dev.tireless.icons.carbon.PanVertical
-
-  override val PanelExpansion: ImageVector
-    get() = dev.tireless.icons.carbon.PanelExpansion
-
-  override val Paragraph: ImageVector
-    get() = dev.tireless.icons.carbon.Paragraph
-
-  override val Parameter: ImageVector
-    get() = dev.tireless.icons.carbon.Parameter
-
-  override val ParentChild: ImageVector
-    get() = dev.tireless.icons.carbon.ParentChild
-
-  override val ParentNode: ImageVector
-    get() = dev.tireless.icons.carbon.ParentNode
-
-  override val PartDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.PartDefinition
-
-  override val PartUsage: ImageVector
-    get() = dev.tireless.icons.carbon.PartUsage
-
-  override val PartitionAuto: ImageVector
-    get() = dev.tireless.icons.carbon.PartitionAuto
-
-  override val PartitionCollection: ImageVector
-    get() = dev.tireless.icons.carbon.PartitionCollection
-
-  override val PartitionRepartition: ImageVector
-    get() = dev.tireless.icons.carbon.PartitionRepartition
-
-  override val PartitionSame: ImageVector
-    get() = dev.tireless.icons.carbon.PartitionSame
-
-  override val PartitionSpecific: ImageVector
-    get() = dev.tireless.icons.carbon.PartitionSpecific
-
-  override val PartlyCloudy: ImageVector
-    get() = dev.tireless.icons.carbon.PartlyCloudy
-
-  override val PartlyCloudyNight: ImageVector
-    get() = dev.tireless.icons.carbon.PartlyCloudyNight
-
-  override val Partnership: ImageVector
-    get() = dev.tireless.icons.carbon.Partnership
-
-  override val PassengerDrinks: ImageVector
-    get() = dev.tireless.icons.carbon.PassengerDrinks
-
-  override val PassengerPlus: ImageVector
-    get() = dev.tireless.icons.carbon.PassengerPlus
-
-  override val Password: ImageVector
-    get() = dev.tireless.icons.carbon.Password
-
-  override val Paste: ImageVector
-    get() = dev.tireless.icons.carbon.Paste
-
-  override val Pause: ImageVector
-    get() = dev.tireless.icons.carbon.Pause
-
-  override val PauseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PauseFilled
-
-  override val PauseFuture: ImageVector
-    get() = dev.tireless.icons.carbon.PauseFuture
-
-  override val PauseOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PauseOutline
-
-  override val PauseOutlineFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PauseOutlineFilled
-
-  override val PausePast: ImageVector
-    get() = dev.tireless.icons.carbon.PausePast
-
-  override val PcnENode: ImageVector
-    get() = dev.tireless.icons.carbon.PcnENode
-
-  override val PcnMilitary: ImageVector
-    get() = dev.tireless.icons.carbon.PcnMilitary
-
-  override val PcnPNode: ImageVector
-    get() = dev.tireless.icons.carbon.PcnPNode
-
-  override val PcnZNode: ImageVector
-    get() = dev.tireless.icons.carbon.PcnZNode
-
+    get() = dev.tireless.icons.carbon.organization.file.PDF
   override val PDFReference: ImageVector
-    get() = dev.tireless.icons.carbon.PDFReference
-
+    get() = dev.tireless.icons.carbon.organization.file.PDFReference
+  override val PNG: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PNG
+  override val PPT: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PPT
+  override val Package: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Package
+  override val PackageLibrary: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PackageLibrary
+  override val PackageNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PackageNode
+  override val PackageTextAnalysis: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PackageTextAnalysis
+  override val PageBreak: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.PageBreak
+  override val PageFirst: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.PageFirst
+  override val PageLast: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.PageLast
+  override val PageNumber: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.PageNumber
+  override val PaintBrush: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.PaintBrush
+  override val PaintBrushAlt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.PaintBrushAlt
+  override val PalmTree: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.PalmTree
+  override val PanHorizontal: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.PanHorizontal
+  override val PanVertical: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.PanVertical
+  override val PanelExpansion: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PanelExpansion
+  override val Paragraph: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.Paragraph
+  override val ParallelogramOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.ParallelogramOutline
+  override val ParallelogramSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.ParallelogramSolid
+  override val Parameter: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Parameter
+  override val ParameterAction: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ParameterAction
+  override val ParentChild: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ParentChild
+  override val ParentNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ParentNode
+  override val PartDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PartDefinition
+  override val PartUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PartUsage
+  override val PartitionAuto: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.PartitionAuto
+  override val PartitionCollection: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.PartitionCollection
+  override val PartitionRepartition: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.PartitionRepartition
+  override val PartitionSame: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.PartitionSame
+  override val PartitionSpecific: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.PartitionSpecific
+  override val PartlyCloudy: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.PartlyCloudy
+  override val PartlyCloudyNight: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.PartlyCloudyNight
+  override val Partnership: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.Partnership
+  override val PartyPopper: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.PartyPopper
+  override val PassengerDrinks: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.PassengerDrinks
+  override val PassengerPlus: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.PassengerPlus
+  override val Password: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Password
+  override val Paste: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Paste
+  override val Pause: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.Pause
+  override val PauseFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.PauseFilled
+  override val PauseFuture: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.PauseFuture
+  override val PauseOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.PauseOutline
+  override val PauseOutlineFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.PauseOutlineFilled
+  override val PausePast: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.PausePast
+  override val PaymentMethods: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PaymentMethods
+  override val PcnENode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PcnENode
+  override val PcnMilitary: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PcnMilitary
+  override val PcnPNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PcnPNode
+  override val PcnZNode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PcnZNode
   override val Pedestrian: ImageVector
-    get() = dev.tireless.icons.carbon.Pedestrian
-
+    get() = dev.tireless.icons.carbon.planning.travel.Pedestrian
   override val PedestrianChild: ImageVector
-    get() = dev.tireless.icons.carbon.PedestrianChild
-
+    get() = dev.tireless.icons.carbon.planning.travel.PedestrianChild
   override val PedestrianFamily: ImageVector
-    get() = dev.tireless.icons.carbon.PedestrianFamily
-
+    get() = dev.tireless.icons.carbon.planning.travel.PedestrianFamily
   override val Pen: ImageVector
-    get() = dev.tireless.icons.carbon.Pen
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Pen
   override val PenFountain: ImageVector
-    get() = dev.tireless.icons.carbon.PenFountain
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PenFountain
   override val Pending: ImageVector
-    get() = dev.tireless.icons.carbon.Pending
-
+    get() = dev.tireless.icons.carbon.organization.status.Pending
   override val PendingFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PendingFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.PendingFilled
   override val PentagonDownOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonDownOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonDownOutline
   override val PentagonDownSolid: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonDownSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonDownSolid
   override val PentagonLeftOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonLeftOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonLeftOutline
   override val PentagonLeftSolid: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonLeftSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonLeftSolid
   override val PentagonOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonOutline
   override val PentagonRightOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonRightOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonRightOutline
   override val PentagonRightSolid: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonRightSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonRightSolid
   override val PentagonSolid: ImageVector
-    get() = dev.tireless.icons.carbon.PentagonSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PentagonSolid
   override val Percentage: ImageVector
-    get() = dev.tireless.icons.carbon.Percentage
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Percentage
   override val PercentageFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PercentageFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PercentageFilled
   override val PerformAction: ImageVector
-    get() = dev.tireless.icons.carbon.PerformAction
-
+    get() = dev.tireless.icons.carbon.organization.systems.PerformAction
   override val Person: ImageVector
-    get() = dev.tireless.icons.carbon.Person
-
+    get() = dev.tireless.icons.carbon.person.user.Person
   override val PersonFavorite: ImageVector
-    get() = dev.tireless.icons.carbon.PersonFavorite
-
+    get() = dev.tireless.icons.carbon.person.user.PersonFavorite
   override val Pest: ImageVector
-    get() = dev.tireless.icons.carbon.Pest
-
+    get() = dev.tireless.icons.carbon.planning.weather.Pest
   override val Phone: ImageVector
-    get() = dev.tireless.icons.carbon.Phone
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Phone
   override val PhoneApplication: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneApplication
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneApplication
   override val PhoneBlock: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneBlock
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneBlock
   override val PhoneBlockFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneBlockFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneBlockFilled
   override val PhoneFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneFilled
   override val PhoneIncoming: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneIncoming
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneIncoming
   override val PhoneIncomingFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneIncomingFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneIncomingFilled
   override val PhoneIp: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneIp
-
+    get() = dev.tireless.icons.carbon.tools.technology.PhoneIp
   override val PhoneOff: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneOff
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneOff
   override val PhoneOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneOffFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneOffFilled
   override val PhoneOutgoing: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneOutgoing
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneOutgoing
   override val PhoneOutgoingFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneOutgoingFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneOutgoingFilled
   override val PhoneSettings: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneSettings
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneSettings
   override val PhoneVoice: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneVoice
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneVoice
   override val PhoneVoiceFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PhoneVoiceFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.PhoneVoiceFilled
   override val PhraseSentiment: ImageVector
-    get() = dev.tireless.icons.carbon.PhraseSentiment
-
+    get() = dev.tireless.icons.carbon.organization.data.PhraseSentiment
   override val PicnicArea: ImageVector
-    get() = dev.tireless.icons.carbon.PicnicArea
-
+    get() = dev.tireless.icons.carbon.planning.travel.PicnicArea
   override val PiggyBank: ImageVector
-    get() = dev.tireless.icons.carbon.PiggyBank
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PiggyBank
   override val PiggyBankSlot: ImageVector
-    get() = dev.tireless.icons.carbon.PiggyBankSlot
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PiggyBankSlot
   override val Pills: ImageVector
-    get() = dev.tireless.icons.carbon.Pills
-
+    get() = dev.tireless.icons.carbon.enterprise.health.Pills
   override val PillsAdd: ImageVector
-    get() = dev.tireless.icons.carbon.PillsAdd
-
+    get() = dev.tireless.icons.carbon.enterprise.health.PillsAdd
   override val PillsSubtract: ImageVector
-    get() = dev.tireless.icons.carbon.PillsSubtract
-
+    get() = dev.tireless.icons.carbon.enterprise.health.PillsSubtract
   override val Pin: ImageVector
-    get() = dev.tireless.icons.carbon.Pin
-
+    get() = dev.tireless.icons.carbon.actions.operations.Pin
   override val PinFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PinFilled
-
+    get() = dev.tireless.icons.carbon.actions.operations.PinFilled
   override val Pipelines: ImageVector
-    get() = dev.tireless.icons.carbon.Pipelines
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Pipelines
   override val PivotHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.PivotHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.operations.PivotHorizontal
   override val PivotVertical: ImageVector
-    get() = dev.tireless.icons.carbon.PivotVertical
-
+    get() = dev.tireless.icons.carbon.actions.operations.PivotVertical
   override val Plan: ImageVector
-    get() = dev.tireless.icons.carbon.Plan
-
+    get() = dev.tireless.icons.carbon.organization.file.Plan
   override val Plane: ImageVector
-    get() = dev.tireless.icons.carbon.Plane
-
+    get() = dev.tireless.icons.carbon.planning.travel.Plane
   override val PlanePrivate: ImageVector
-    get() = dev.tireless.icons.carbon.PlanePrivate
-
+    get() = dev.tireless.icons.carbon.planning.travel.PlanePrivate
   override val PlaneSea: ImageVector
-    get() = dev.tireless.icons.carbon.PlaneSea
-
+    get() = dev.tireless.icons.carbon.planning.travel.PlaneSea
   override val PlatformAutomation: ImageVector
-    get() = dev.tireless.icons.carbon.PlatformAutomation
-
+    get() = dev.tireless.icons.carbon.organization.systems.PlatformAutomation
   override val Platforms: ImageVector
-    get() = dev.tireless.icons.carbon.Platforms
-
+    get() = dev.tireless.icons.carbon.tools.technology.Platforms
   override val Play: ImageVector
-    get() = dev.tireless.icons.carbon.Play
-
+    get() = dev.tireless.icons.carbon.actions.controls.Play
   override val PlayFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PlayFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.PlayFilled
   override val PlayFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.PlayFilledAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.PlayFilledAlt
   override val PlayOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PlayOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.PlayOutline
   override val PlayOutlineFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PlayOutlineFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.PlayOutlineFilled
   override val Playlist: ImageVector
-    get() = dev.tireless.icons.carbon.Playlist
-
+    get() = dev.tireless.icons.carbon.organization.file.Playlist
+  override val Pli: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Pli
   override val Plug: ImageVector
-    get() = dev.tireless.icons.carbon.Plug
-
+    get() = dev.tireless.icons.carbon.tools.technology.Plug
   override val PlugFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PlugFilled
-
+    get() = dev.tireless.icons.carbon.tools.technology.PlugFilled
   override val Point: ImageVector
-    get() = dev.tireless.icons.carbon.Point
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Point
   override val PointOfPresence: ImageVector
-    get() = dev.tireless.icons.carbon.PointOfPresence
-
+    get() = dev.tireless.icons.carbon.organization.systems.PointOfPresence
   override val Police: ImageVector
-    get() = dev.tireless.icons.carbon.Police
-
+    get() = dev.tireless.icons.carbon.planning.travel.Police
   override val Policy: ImageVector
-    get() = dev.tireless.icons.carbon.Policy
-
+    get() = dev.tireless.icons.carbon.organization.file.Policy
   override val PopIn: ImageVector
-    get() = dev.tireless.icons.carbon.PopIn
-
+    get() = dev.tireless.icons.carbon.actions.operations.PopIn
   override val Popup: ImageVector
-    get() = dev.tireless.icons.carbon.Popup
-
+    get() = dev.tireless.icons.carbon.organization.file.Popup
   override val PortDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.PortDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.PortDefinition
   override val PortInput: ImageVector
-    get() = dev.tireless.icons.carbon.PortInput
-
+    get() = dev.tireless.icons.carbon.tools.technology.PortInput
   override val PortOutput: ImageVector
-    get() = dev.tireless.icons.carbon.PortOutput
-
+    get() = dev.tireless.icons.carbon.tools.technology.PortOutput
   override val PortUsage: ImageVector
-    get() = dev.tireless.icons.carbon.PortUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.PortUsage
   override val Portfolio: ImageVector
-    get() = dev.tireless.icons.carbon.Portfolio
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Portfolio
+  override val PortfolioGroups: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PortfolioGroups
+  override val PortfolioManagement: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PortfolioManagement
   override val Power: ImageVector
-    get() = dev.tireless.icons.carbon.Power
-
-  override val PowerEnterprisePoolsMeteredCapacityIntegration: ImageVector
-    get() = dev.tireless.icons.carbon.PowerEnterprisePoolsMeteredCapacityIntegration
-
-  override val PowerVirtualServerDisasterRecoveryAutomation: ImageVector
-    get() = dev.tireless.icons.carbon.PowerVirtualServerDisasterRecoveryAutomation
-
+    get() = dev.tireless.icons.carbon.actions.controls.Power
+  override val PreProdEnvironment: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PreProdEnvironment
   override val PresentationFile: ImageVector
-    get() = dev.tireless.icons.carbon.PresentationFile
-
+    get() = dev.tireless.icons.carbon.organization.data.PresentationFile
   override val Pressure: ImageVector
-    get() = dev.tireless.icons.carbon.Pressure
-
+    get() = dev.tireless.icons.carbon.planning.weather.Pressure
   override val PressureFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PressureFilled
-
+    get() = dev.tireless.icons.carbon.planning.weather.PressureFilled
   override val PreviousFilled: ImageVector
-    get() = dev.tireless.icons.carbon.PreviousFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.PreviousFilled
   override val PreviousOutline: ImageVector
-    get() = dev.tireless.icons.carbon.PreviousOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.PreviousOutline
   override val PricingConsumption: ImageVector
-    get() = dev.tireless.icons.carbon.PricingConsumption
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PricingConsumption
   override val PricingContainer: ImageVector
-    get() = dev.tireless.icons.carbon.PricingContainer
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PricingContainer
   override val PricingQuickProposal: ImageVector
-    get() = dev.tireless.icons.carbon.PricingQuickProposal
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PricingQuickProposal
   override val PricingTailored: ImageVector
-    get() = dev.tireless.icons.carbon.PricingTailored
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PricingTailored
   override val PricingTraditional: ImageVector
-    get() = dev.tireless.icons.carbon.PricingTraditional
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.PricingTraditional
   override val Printer: ImageVector
-    get() = dev.tireless.icons.carbon.Printer
-
+    get() = dev.tireless.icons.carbon.tools.technology.Printer
+  override val PriorityHigh: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.PriorityHigh
+  override val PriorityLow: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.PriorityLow
+  override val PrivateNetwork: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.PrivateNetwork
   override val Process: ImageVector
-    get() = dev.tireless.icons.carbon.Process
-
+    get() = dev.tireless.icons.carbon.actions.operations.Process
   override val ProcessAutomate: ImageVector
-    get() = dev.tireless.icons.carbon.ProcessAutomate
-
+    get() = dev.tireless.icons.carbon.actions.operations.ProcessAutomate
   override val Product: ImageVector
-    get() = dev.tireless.icons.carbon.Product
-
+    get() = dev.tireless.icons.carbon.organization.file.Product
+  override val ProductCategories: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.ProductCategories
+  override val ProductionEnvironment: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ProductionEnvironment
+  override val ProductionService: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ProductionService
+  override val Program: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Program
+  override val ProgramAction: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ProgramAction
   override val ProgressBar: ImageVector
-    get() = dev.tireless.icons.carbon.ProgressBar
-
+    get() = dev.tireless.icons.carbon.organization.data.ProgressBar
   override val ProgressBarRound: ImageVector
-    get() = dev.tireless.icons.carbon.ProgressBarRound
-
+    get() = dev.tireless.icons.carbon.organization.data.ProgressBarRound
   override val Promote: ImageVector
-    get() = dev.tireless.icons.carbon.Promote
-
+    get() = dev.tireless.icons.carbon.actions.operations.Promote
   override val PromptSession: ImageVector
-    get() = dev.tireless.icons.carbon.PromptSession
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.PromptSession
   override val PromptTemplate: ImageVector
-    get() = dev.tireless.icons.carbon.PromptTemplate
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.PromptTemplate
   override val PropertyRelationship: ImageVector
-    get() = dev.tireless.icons.carbon.PropertyRelationship
-
+    get() = dev.tireless.icons.carbon.organization.systems.PropertyRelationship
   override val PullRequest: ImageVector
-    get() = dev.tireless.icons.carbon.PullRequest
-
+    get() = dev.tireless.icons.carbon.actions.operations.PullRequest
   override val PunctuationCheck: ImageVector
-    get() = dev.tireless.icons.carbon.PunctuationCheck
-
+    get() = dev.tireless.icons.carbon.actions.formatting.PunctuationCheck
   override val Purchase: ImageVector
-    get() = dev.tireless.icons.carbon.Purchase
-
-  override val Qiskit: ImageVector
-    get() = dev.tireless.icons.carbon.Qiskit
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Purchase
+  override val PurchasingOrganizations: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.PurchasingOrganizations
   override val QqPlot: ImageVector
-    get() = dev.tireless.icons.carbon.QqPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.QqPlot
   override val QrCode: ImageVector
-    get() = dev.tireless.icons.carbon.QrCode
-
+    get() = dev.tireless.icons.carbon.tools.technology.QrCode
   override val QuadrantPlot: ImageVector
-    get() = dev.tireless.icons.carbon.QuadrantPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.QuadrantPlot
   override val Query: ImageVector
-    get() = dev.tireless.icons.carbon.Query
-
+    get() = dev.tireless.icons.carbon.actions.operations.Query
   override val QueryQueue: ImageVector
-    get() = dev.tireless.icons.carbon.QueryQueue
-
+    get() = dev.tireless.icons.carbon.organization.data.QueryQueue
   override val QuestionAnswering: ImageVector
-    get() = dev.tireless.icons.carbon.QuestionAnswering
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.QuestionAnswering
   override val Queued: ImageVector
-    get() = dev.tireless.icons.carbon.Queued
-
+    get() = dev.tireless.icons.carbon.organization.status.Queued
   override val Quotes: ImageVector
-    get() = dev.tireless.icons.carbon.Quotes
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Quotes
   override val RAG: ImageVector
-    get() = dev.tireless.icons.carbon.RAG
-
+    get() = dev.tireless.icons.carbon.enterprise.ai.RAG
   override val RAW: ImageVector
-    get() = dev.tireless.icons.carbon.RAW
-
+    get() = dev.tireless.icons.carbon.organization.file.RAW
   override val Radar: ImageVector
-    get() = dev.tireless.icons.carbon.Radar
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Radar
   override val RadarEnhanced: ImageVector
-    get() = dev.tireless.icons.carbon.RadarEnhanced
-
+    get() = dev.tireless.icons.carbon.planning.weather.RadarEnhanced
   override val RadarWeather: ImageVector
-    get() = dev.tireless.icons.carbon.RadarWeather
-
+    get() = dev.tireless.icons.carbon.planning.weather.RadarWeather
   override val Radio: ImageVector
-    get() = dev.tireless.icons.carbon.Radio
-
+    get() = dev.tireless.icons.carbon.tools.technology.Radio
   override val RadioButton: ImageVector
-    get() = dev.tireless.icons.carbon.RadioButton
-
+    get() = dev.tireless.icons.carbon.actions.toggle.RadioButton
   override val RadioButtonChecked: ImageVector
-    get() = dev.tireless.icons.carbon.RadioButtonChecked
-
+    get() = dev.tireless.icons.carbon.actions.toggle.RadioButtonChecked
   override val RadioCombat: ImageVector
-    get() = dev.tireless.icons.carbon.RadioCombat
-
+    get() = dev.tireless.icons.carbon.tools.technology.RadioCombat
   override val RadioPushToTalk: ImageVector
-    get() = dev.tireless.icons.carbon.RadioPushToTalk
-
+    get() = dev.tireless.icons.carbon.tools.technology.RadioPushToTalk
   override val Rain: ImageVector
-    get() = dev.tireless.icons.carbon.Rain
-
+    get() = dev.tireless.icons.carbon.planning.weather.Rain
   override val RainDrizzle: ImageVector
-    get() = dev.tireless.icons.carbon.RainDrizzle
-
+    get() = dev.tireless.icons.carbon.planning.weather.RainDrizzle
   override val RainDrop: ImageVector
-    get() = dev.tireless.icons.carbon.RainDrop
-
+    get() = dev.tireless.icons.carbon.planning.weather.RainDrop
   override val RainHeavy: ImageVector
-    get() = dev.tireless.icons.carbon.RainHeavy
-
+    get() = dev.tireless.icons.carbon.planning.weather.RainHeavy
   override val RainScattered: ImageVector
-    get() = dev.tireless.icons.carbon.RainScattered
-
+    get() = dev.tireless.icons.carbon.planning.weather.RainScattered
   override val RainScatteredNight: ImageVector
-    get() = dev.tireless.icons.carbon.RainScatteredNight
-
+    get() = dev.tireless.icons.carbon.planning.weather.RainScatteredNight
   override val ReadMe: ImageVector
-    get() = dev.tireless.icons.carbon.ReadMe
-
+    get() = dev.tireless.icons.carbon.actions.operations.ReadMe
   override val ReadingGlasses: ImageVector
-    get() = dev.tireless.icons.carbon.ReadingGlasses
-
+    get() = dev.tireless.icons.carbon.enterprise.health.ReadingGlasses
   override val Receipt: ImageVector
-    get() = dev.tireless.icons.carbon.Receipt
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Receipt
+  override val ReceiptVerification: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ReceiptVerification
   override val RecentlyViewed: ImageVector
-    get() = dev.tireless.icons.carbon.RecentlyViewed
-
+    get() = dev.tireless.icons.carbon.actions.operations.RecentlyViewed
   override val Recommend: ImageVector
-    get() = dev.tireless.icons.carbon.Recommend
-
+    get() = dev.tireless.icons.carbon.actions.operations.Recommend
   override val Recording: ImageVector
-    get() = dev.tireless.icons.carbon.Recording
-
+    get() = dev.tireless.icons.carbon.actions.controls.Recording
   override val RecordingFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RecordingFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.RecordingFilled
   override val RecordingFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.RecordingFilledAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.RecordingFilledAlt
   override val Recycle: ImageVector
-    get() = dev.tireless.icons.carbon.Recycle
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Recycle
   override val Redefinition: ImageVector
-    get() = dev.tireless.icons.carbon.Redefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.Redefinition
   override val Redo: ImageVector
-    get() = dev.tireless.icons.carbon.Redo
-
+    get() = dev.tireless.icons.carbon.actions.operations.Redo
   override val RefEvapotranspiration: ImageVector
-    get() = dev.tireless.icons.carbon.RefEvapotranspiration
-
+    get() = dev.tireless.icons.carbon.planning.weather.RefEvapotranspiration
   override val ReferenceArchitecture: ImageVector
-    get() = dev.tireless.icons.carbon.ReferenceArchitecture
-
+    get() = dev.tireless.icons.carbon.organization.file.ReferenceArchitecture
   override val ReflectHorizontal: ImageVector
-    get() = dev.tireless.icons.carbon.ReflectHorizontal
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ReflectHorizontal
   override val ReflectVertical: ImageVector
-    get() = dev.tireless.icons.carbon.ReflectVertical
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ReflectVertical
+  override val Refrigerant: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Refrigerant
   override val Reminder: ImageVector
-    get() = dev.tireless.icons.carbon.Reminder
-
+    get() = dev.tireless.icons.carbon.planning.time.Reminder
   override val ReminderMedical: ImageVector
-    get() = dev.tireless.icons.carbon.ReminderMedical
-
+    get() = dev.tireless.icons.carbon.planning.time.ReminderMedical
   override val RemoteConnection: ImageVector
-    get() = dev.tireless.icons.carbon.RemoteConnection
-
+    get() = dev.tireless.icons.carbon.organization.systems.RemoteConnection
   override val Renew: ImageVector
-    get() = dev.tireless.icons.carbon.Renew
-
+    get() = dev.tireless.icons.carbon.actions.operations.Renew
+  override val RenewAlt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.RenewAlt
   override val Repeat: ImageVector
-    get() = dev.tireless.icons.carbon.Repeat
-
+    get() = dev.tireless.icons.carbon.actions.operations.Repeat
   override val RepeatOne: ImageVector
-    get() = dev.tireless.icons.carbon.RepeatOne
-
+    get() = dev.tireless.icons.carbon.actions.operations.RepeatOne
   override val Replicate: ImageVector
-    get() = dev.tireless.icons.carbon.Replicate
-
+    get() = dev.tireless.icons.carbon.actions.operations.Replicate
   override val Reply: ImageVector
-    get() = dev.tireless.icons.carbon.Reply
-
+    get() = dev.tireless.icons.carbon.actions.operations.Reply
   override val ReplyAll: ImageVector
-    get() = dev.tireless.icons.carbon.ReplyAll
-
+    get() = dev.tireless.icons.carbon.actions.operations.ReplyAll
   override val RepoArtifact: ImageVector
-    get() = dev.tireless.icons.carbon.RepoArtifact
-
+    get() = dev.tireless.icons.carbon.organization.file.RepoArtifact
   override val RepoSourceCode: ImageVector
-    get() = dev.tireless.icons.carbon.RepoSourceCode
-
+    get() = dev.tireless.icons.carbon.organization.file.RepoSourceCode
   override val Report: ImageVector
-    get() = dev.tireless.icons.carbon.Report
-
+    get() = dev.tireless.icons.carbon.organization.data.Report
+  override val ReportChart: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ReportChart
   override val ReportData: ImageVector
-    get() = dev.tireless.icons.carbon.ReportData
-
+    get() = dev.tireless.icons.carbon.organization.data.ReportData
+  override val ReportGrowth: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ReportGrowth
+  override val RepresentationTextual: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.RepresentationTextual
   override val RequestQuote: ImageVector
-    get() = dev.tireless.icons.carbon.RequestQuote
-
+    get() = dev.tireless.icons.carbon.actions.operations.RequestQuote
   override val RequirementDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.RequirementDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.RequirementDefinition
   override val RequirementUsage: ImageVector
-    get() = dev.tireless.icons.carbon.RequirementUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.RequirementUsage
   override val Reset: ImageVector
-    get() = dev.tireless.icons.carbon.Reset
-
+    get() = dev.tireless.icons.carbon.actions.operations.Reset
   override val ResetAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ResetAlt
-
+    get() = dev.tireless.icons.carbon.actions.operations.ResetAlt
   override val Restart: ImageVector
-    get() = dev.tireless.icons.carbon.Restart
-
+    get() = dev.tireless.icons.carbon.actions.operations.Restart
   override val Restaurant: ImageVector
-    get() = dev.tireless.icons.carbon.Restaurant
-
+    get() = dev.tireless.icons.carbon.planning.travel.Restaurant
   override val RestaurantFine: ImageVector
-    get() = dev.tireless.icons.carbon.RestaurantFine
-
+    get() = dev.tireless.icons.carbon.planning.travel.RestaurantFine
   override val Result: ImageVector
-    get() = dev.tireless.icons.carbon.Result
-
+    get() = dev.tireless.icons.carbon.organization.file.Result
   override val ResultDraft: ImageVector
-    get() = dev.tireless.icons.carbon.ResultDraft
-
+    get() = dev.tireless.icons.carbon.organization.file.ResultDraft
   override val ResultNew: ImageVector
-    get() = dev.tireless.icons.carbon.ResultNew
-
+    get() = dev.tireless.icons.carbon.organization.file.ResultNew
   override val ResultOld: ImageVector
-    get() = dev.tireless.icons.carbon.ResultOld
-
+    get() = dev.tireless.icons.carbon.organization.file.ResultOld
   override val RetryFailed: ImageVector
-    get() = dev.tireless.icons.carbon.RetryFailed
-
+    get() = dev.tireless.icons.carbon.actions.operations.RetryFailed
   override val Return: ImageVector
-    get() = dev.tireless.icons.carbon.Return
-
+    get() = dev.tireless.icons.carbon.actions.operations.Return
   override val Review: ImageVector
-    get() = dev.tireless.icons.carbon.Review
-
+    get() = dev.tireless.icons.carbon.actions.operations.Review
   override val Rewind10: ImageVector
-    get() = dev.tireless.icons.carbon.Rewind10
-
+    get() = dev.tireless.icons.carbon.actions.controls.Rewind10
   override val Rewind30: ImageVector
-    get() = dev.tireless.icons.carbon.Rewind30
-
+    get() = dev.tireless.icons.carbon.actions.controls.Rewind30
   override val Rewind5: ImageVector
-    get() = dev.tireless.icons.carbon.Rewind5
-
+    get() = dev.tireless.icons.carbon.actions.controls.Rewind5
+  override val Rexx: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Rexx
   override val RightPanelClose: ImageVector
-    get() = dev.tireless.icons.carbon.RightPanelClose
-
+    get() = dev.tireless.icons.carbon.actions.controls.RightPanelClose
   override val RightPanelCloseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RightPanelCloseFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.RightPanelCloseFilled
   override val RightPanelOpen: ImageVector
-    get() = dev.tireless.icons.carbon.RightPanelOpen
-
+    get() = dev.tireless.icons.carbon.actions.controls.RightPanelOpen
   override val RightPanelOpenFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RightPanelOpenFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.RightPanelOpenFilled
   override val Road: ImageVector
-    get() = dev.tireless.icons.carbon.Road
-
+    get() = dev.tireless.icons.carbon.planning.travel.Road
   override val RoadWeather: ImageVector
-    get() = dev.tireless.icons.carbon.RoadWeather
-
+    get() = dev.tireless.icons.carbon.planning.travel.RoadWeather
   override val Roadmap: ImageVector
-    get() = dev.tireless.icons.carbon.Roadmap
-
+    get() = dev.tireless.icons.carbon.organization.file.Roadmap
   override val Rocket: ImageVector
-    get() = dev.tireless.icons.carbon.Rocket
-
+    get() = dev.tireless.icons.carbon.tools.technology.Rocket
   override val Rotate: ImageVector
-    get() = dev.tireless.icons.carbon.Rotate
-
+    get() = dev.tireless.icons.carbon.actions.operations.Rotate
   override val RotateClockwise: ImageVector
-    get() = dev.tireless.icons.carbon.RotateClockwise
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateClockwise
   override val RotateClockwiseAlt: ImageVector
-    get() = dev.tireless.icons.carbon.RotateClockwiseAlt
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateClockwiseAlt
   override val RotateClockwiseAltFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RotateClockwiseAltFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateClockwiseAltFilled
   override val RotateClockwiseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RotateClockwiseFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateClockwiseFilled
   override val RotateCounterclockwise: ImageVector
-    get() = dev.tireless.icons.carbon.RotateCounterclockwise
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateCounterclockwise
   override val RotateCounterclockwiseAlt: ImageVector
-    get() = dev.tireless.icons.carbon.RotateCounterclockwiseAlt
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateCounterclockwiseAlt
   override val RotateCounterclockwiseAltFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RotateCounterclockwiseAltFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateCounterclockwiseAltFilled
   override val RotateCounterclockwiseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RotateCounterclockwiseFilled
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RotateCounterclockwiseFilled
   override val Router: ImageVector
-    get() = dev.tireless.icons.carbon.Router
-
+    get() = dev.tireless.icons.carbon.organization.systems.Router
   override val RouterVoice: ImageVector
-    get() = dev.tireless.icons.carbon.RouterVoice
-
+    get() = dev.tireless.icons.carbon.organization.systems.RouterVoice
   override val RouterWifi: ImageVector
-    get() = dev.tireless.icons.carbon.RouterWifi
-
+    get() = dev.tireless.icons.carbon.organization.systems.RouterWifi
   override val Row: ImageVector
-    get() = dev.tireless.icons.carbon.Row
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Row
   override val RowCollapse: ImageVector
-    get() = dev.tireless.icons.carbon.RowCollapse
-
+    get() = dev.tireless.icons.carbon.organization.data.RowCollapse
   override val RowDelete: ImageVector
-    get() = dev.tireless.icons.carbon.RowDelete
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RowDelete
   override val RowExpand: ImageVector
-    get() = dev.tireless.icons.carbon.RowExpand
-
+    get() = dev.tireless.icons.carbon.organization.data.RowExpand
   override val RowInsert: ImageVector
-    get() = dev.tireless.icons.carbon.RowInsert
-
+    get() = dev.tireless.icons.carbon.actions.formatting.RowInsert
   override val Rss: ImageVector
-    get() = dev.tireless.icons.carbon.Rss
-
+    get() = dev.tireless.icons.carbon.tools.technology.Rss
   override val Rule: ImageVector
-    get() = dev.tireless.icons.carbon.Rule
-
+    get() = dev.tireless.icons.carbon.organization.file.Rule
   override val RuleCancelled: ImageVector
-    get() = dev.tireless.icons.carbon.RuleCancelled
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleCancelled
   override val RuleDataQuality: ImageVector
-    get() = dev.tireless.icons.carbon.RuleDataQuality
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleDataQuality
   override val RuleDraft: ImageVector
-    get() = dev.tireless.icons.carbon.RuleDraft
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleDraft
   override val RuleFilled: ImageVector
-    get() = dev.tireless.icons.carbon.RuleFilled
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleFilled
+  override val RuleGroupingDataQuality: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.RuleGroupingDataQuality
   override val RuleLocked: ImageVector
-    get() = dev.tireless.icons.carbon.RuleLocked
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleLocked
   override val RulePartial: ImageVector
-    get() = dev.tireless.icons.carbon.RulePartial
-
+    get() = dev.tireless.icons.carbon.organization.file.RulePartial
   override val RuleTest: ImageVector
-    get() = dev.tireless.icons.carbon.RuleTest
-
+    get() = dev.tireless.icons.carbon.organization.file.RuleTest
   override val Ruler: ImageVector
-    get() = dev.tireless.icons.carbon.Ruler
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Ruler
   override val RulerAlt: ImageVector
-    get() = dev.tireless.icons.carbon.RulerAlt
-
+    get() = dev.tireless.icons.carbon.tools.instruments.RulerAlt
   override val Run: ImageVector
-    get() = dev.tireless.icons.carbon.Run
-
+    get() = dev.tireless.icons.carbon.actions.operations.Run
   override val RunMirror: ImageVector
-    get() = dev.tireless.icons.carbon.RunMirror
-
+    get() = dev.tireless.icons.carbon.actions.operations.RunMirror
   override val RunViewIcon: ImageVector
-    get() = dev.tireless.icons.carbon.RunViewIcon
-
+    get() = dev.tireless.icons.carbon.organization.systems.RunViewIcon
   override val Running: ImageVector
-    get() = dev.tireless.icons.carbon.Running
-
+    get() = dev.tireless.icons.carbon.person.user.Running
   override val SAP: ImageVector
-    get() = dev.tireless.icons.carbon.SAP
-
+    get() = dev.tireless.icons.carbon.brand.designanddevelopment.SAP
   override val SDK: ImageVector
-    get() = dev.tireless.icons.carbon.SDK
-
+    get() = dev.tireless.icons.carbon.organization.file.SDK
   override val SLM: ImageVector
-    get() = dev.tireless.icons.carbon.SLM
-
+    get() = dev.tireless.icons.carbon.organization.file.SLM
   override val SQL: ImageVector
-    get() = dev.tireless.icons.carbon.SQL
-
+    get() = dev.tireless.icons.carbon.organization.file.SQL
   override val SVG: ImageVector
-    get() = dev.tireless.icons.carbon.SVG
-
+    get() = dev.tireless.icons.carbon.organization.file.SVG
   override val SailboatCoastal: ImageVector
-    get() = dev.tireless.icons.carbon.SailboatCoastal
-
+    get() = dev.tireless.icons.carbon.planning.weather.SailboatCoastal
   override val SailboatOffshore: ImageVector
-    get() = dev.tireless.icons.carbon.SailboatOffshore
-
+    get() = dev.tireless.icons.carbon.planning.weather.SailboatOffshore
   override val SalesOps: ImageVector
-    get() = dev.tireless.icons.carbon.SalesOps
-
+    get() = dev.tireless.icons.carbon.person.user.SalesOps
   override val SankeyDiagram: ImageVector
-    get() = dev.tireless.icons.carbon.SankeyDiagram
-
+    get() = dev.tireless.icons.carbon.organization.data.SankeyDiagram
   override val SankeyDiagramAlt: ImageVector
-    get() = dev.tireless.icons.carbon.SankeyDiagramAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.SankeyDiagramAlt
   override val Satellite: ImageVector
-    get() = dev.tireless.icons.carbon.Satellite
-
+    get() = dev.tireless.icons.carbon.tools.technology.Satellite
   override val SatelliteRadar: ImageVector
-    get() = dev.tireless.icons.carbon.SatelliteRadar
-
+    get() = dev.tireless.icons.carbon.planning.weather.SatelliteRadar
   override val SatelliteWeather: ImageVector
-    get() = dev.tireless.icons.carbon.SatelliteWeather
-
+    get() = dev.tireless.icons.carbon.planning.weather.SatelliteWeather
   override val SatisfyDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.SatisfyDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.SatisfyDefinition
   override val SatisfyUsage: ImageVector
-    get() = dev.tireless.icons.carbon.SatisfyUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.SatisfyUsage
   override val Save: ImageVector
-    get() = dev.tireless.icons.carbon.Save
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Save
   override val SaveModel: ImageVector
-    get() = dev.tireless.icons.carbon.SaveModel
-
+    get() = dev.tireless.icons.carbon.actions.operations.SaveModel
   override val Scale: ImageVector
-    get() = dev.tireless.icons.carbon.Scale
-
+    get() = dev.tireless.icons.carbon.organization.file.Scale
   override val Scales: ImageVector
-    get() = dev.tireless.icons.carbon.Scales
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Scales
   override val ScalesTipped: ImageVector
-    get() = dev.tireless.icons.carbon.ScalesTipped
-
+    get() = dev.tireless.icons.carbon.tools.instruments.ScalesTipped
   override val Scalpel: ImageVector
-    get() = dev.tireless.icons.carbon.Scalpel
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Scalpel
   override val Scan: ImageVector
-    get() = dev.tireless.icons.carbon.Scan
-
+    get() = dev.tireless.icons.carbon.actions.operations.Scan
   override val ScanAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ScanAlt
-
+    get() = dev.tireless.icons.carbon.actions.operations.ScanAlt
   override val ScanDisabled: ImageVector
-    get() = dev.tireless.icons.carbon.ScanDisabled
-
+    get() = dev.tireless.icons.carbon.actions.operations.ScanDisabled
   override val ScatterMatrix: ImageVector
-    get() = dev.tireless.icons.carbon.ScatterMatrix
-
+    get() = dev.tireless.icons.carbon.organization.data.ScatterMatrix
   override val Schematics: ImageVector
-    get() = dev.tireless.icons.carbon.Schematics
-
-  override val ScisControlTower: ImageVector
-    get() = dev.tireless.icons.carbon.ScisControlTower
-
-  override val ScisTransparentSupply: ImageVector
-    get() = dev.tireless.icons.carbon.ScisTransparentSupply
-
+    get() = dev.tireless.icons.carbon.organization.data.Schematics
   override val Scooter: ImageVector
-    get() = dev.tireless.icons.carbon.Scooter
-
+    get() = dev.tireless.icons.carbon.planning.travel.Scooter
   override val ScooterFront: ImageVector
-    get() = dev.tireless.icons.carbon.ScooterFront
-
+    get() = dev.tireless.icons.carbon.planning.travel.ScooterFront
   override val Screen: ImageVector
-    get() = dev.tireless.icons.carbon.Screen
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Screen
   override val ScreenMap: ImageVector
-    get() = dev.tireless.icons.carbon.ScreenMap
-
-  override val ScreenOff: ImageVector
-    get() = dev.tireless.icons.carbon.ScreenOff
-
+    get() = dev.tireless.icons.carbon.organization.systems.ScreenMap
   override val ScreenMapSet: ImageVector
-    get() = dev.tireless.icons.carbon.ScreenMapSet
-
+    get() = dev.tireless.icons.carbon.organization.systems.ScreenMapSet
+  override val ScreenOff: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ScreenOff
   override val Script: ImageVector
-    get() = dev.tireless.icons.carbon.Script
-
+    get() = dev.tireless.icons.carbon.organization.file.Script
   override val ScriptReference: ImageVector
-    get() = dev.tireless.icons.carbon.ScriptReference
-
+    get() = dev.tireless.icons.carbon.organization.file.ScriptReference
   override val Search: ImageVector
-    get() = dev.tireless.icons.carbon.Search
-
+    get() = dev.tireless.icons.carbon.actions.operations.Search
   override val SearchAdvanced: ImageVector
-    get() = dev.tireless.icons.carbon.SearchAdvanced
-
+    get() = dev.tireless.icons.carbon.actions.operations.SearchAdvanced
   override val SearchLocate: ImageVector
-    get() = dev.tireless.icons.carbon.SearchLocate
-
+    get() = dev.tireless.icons.carbon.actions.operations.SearchLocate
   override val SearchLocateMirror: ImageVector
-    get() = dev.tireless.icons.carbon.SearchLocateMirror
-
+    get() = dev.tireless.icons.carbon.actions.operations.SearchLocateMirror
   override val Security: ImageVector
-    get() = dev.tireless.icons.carbon.Security
-
+    get() = dev.tireless.icons.carbon.organization.file.Security
   override val SecurityServices: ImageVector
-    get() = dev.tireless.icons.carbon.SecurityServices
-
+    get() = dev.tireless.icons.carbon.organization.systems.SecurityServices
   override val Select01: ImageVector
-    get() = dev.tireless.icons.carbon.Select01
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Select01
   override val Select02: ImageVector
-    get() = dev.tireless.icons.carbon.Select02
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Select02
   override val SelectWindow: ImageVector
-    get() = dev.tireless.icons.carbon.SelectWindow
-
+    get() = dev.tireless.icons.carbon.actions.navigation.SelectWindow
   override val Send: ImageVector
-    get() = dev.tireless.icons.carbon.Send
-
-  override val SendAlt: ImageVector
-    get() = dev.tireless.icons.carbon.SendAlt
-
-  override val SendAltFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SendAltFilled
-
-  override val SendBackward: ImageVector
-    get() = dev.tireless.icons.carbon.SendBackward
-
-  override val SendFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SendFilled
-
-  override val SendToBack: ImageVector
-    get() = dev.tireless.icons.carbon.SendToBack
-
+    get() = dev.tireless.icons.carbon.actions.operations.Send
   override val SendActionUsage: ImageVector
-    get() = dev.tireless.icons.carbon.SendActionUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.SendActionUsage
+  override val SendAlt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.SendAlt
+  override val SendAltFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.SendAltFilled
+  override val SendBackward: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.SendBackward
+  override val SendFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.SendFilled
+  override val SendToBack: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.SendToBack
+  override val Sensor: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Sensor
+  override val SequentialPalette: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.SequentialPalette
   override val ServerDns: ImageVector
-    get() = dev.tireless.icons.carbon.ServerDns
-
+    get() = dev.tireless.icons.carbon.organization.systems.ServerDns
   override val ServerProxy: ImageVector
-    get() = dev.tireless.icons.carbon.ServerProxy
-
+    get() = dev.tireless.icons.carbon.organization.systems.ServerProxy
   override val ServerTime: ImageVector
-    get() = dev.tireless.icons.carbon.ServerTime
-
+    get() = dev.tireless.icons.carbon.organization.systems.ServerTime
+  override val ServerTimeUsage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.ServerTimeUsage
   override val ServerlessFleet: ImageVector
-    get() = dev.tireless.icons.carbon.ServerlessFleet
-
+    get() = dev.tireless.icons.carbon.tools.technology.ServerlessFleet
   override val ServiceDesk: ImageVector
-    get() = dev.tireless.icons.carbon.ServiceDesk
-
+    get() = dev.tireless.icons.carbon.planning.travel.ServiceDesk
   override val ServiceId: ImageVector
-    get() = dev.tireless.icons.carbon.ServiceId
-
+    get() = dev.tireless.icons.carbon.tools.technology.ServiceId
   override val ServiceLevels: ImageVector
-    get() = dev.tireless.icons.carbon.ServiceLevels
-
+    get() = dev.tireless.icons.carbon.organization.data.ServiceLevels
   override val SessionBorderControl: ImageVector
-    get() = dev.tireless.icons.carbon.SessionBorderControl
-
+    get() = dev.tireless.icons.carbon.organization.systems.SessionBorderControl
   override val Settings: ImageVector
-    get() = dev.tireless.icons.carbon.Settings
-
+    get() = dev.tireless.icons.carbon.actions.controls.Settings
   override val SettingsAdjust: ImageVector
-    get() = dev.tireless.icons.carbon.SettingsAdjust
-
+    get() = dev.tireless.icons.carbon.actions.controls.SettingsAdjust
   override val SettingsCheck: ImageVector
-    get() = dev.tireless.icons.carbon.SettingsCheck
-
+    get() = dev.tireless.icons.carbon.actions.controls.SettingsCheck
   override val SettingsEdit: ImageVector
-    get() = dev.tireless.icons.carbon.SettingsEdit
-
+    get() = dev.tireless.icons.carbon.actions.controls.SettingsEdit
   override val SettingsServices: ImageVector
-    get() = dev.tireless.icons.carbon.SettingsServices
-
+    get() = dev.tireless.icons.carbon.actions.controls.SettingsServices
   override val SettingsView: ImageVector
-    get() = dev.tireless.icons.carbon.SettingsView
-
+    get() = dev.tireless.icons.carbon.actions.controls.SettingsView
+  override val Shadow: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Shadow
   override val ShapeExcept: ImageVector
-    get() = dev.tireless.icons.carbon.ShapeExcept
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ShapeExcept
   override val ShapeExclude: ImageVector
-    get() = dev.tireless.icons.carbon.ShapeExclude
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ShapeExclude
   override val ShapeIntersect: ImageVector
-    get() = dev.tireless.icons.carbon.ShapeIntersect
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ShapeIntersect
   override val ShapeJoin: ImageVector
-    get() = dev.tireless.icons.carbon.ShapeJoin
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ShapeJoin
   override val ShapeUnite: ImageVector
-    get() = dev.tireless.icons.carbon.ShapeUnite
-
+    get() = dev.tireless.icons.carbon.actions.formatting.ShapeUnite
   override val Shapes: ImageVector
-    get() = dev.tireless.icons.carbon.Shapes
-
+    get() = dev.tireless.icons.carbon.organization.systems.Shapes
   override val Share: ImageVector
-    get() = dev.tireless.icons.carbon.Share
-
+    get() = dev.tireless.icons.carbon.tools.technology.Share
   override val ShareKnowledge: ImageVector
-    get() = dev.tireless.icons.carbon.ShareKnowledge
-
+    get() = dev.tireless.icons.carbon.organization.data.ShareKnowledge
+  override val ShieldAlert: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.ShieldAlert
+  override val ShieldInfinity: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.ShieldInfinity
+  override val ShipmentDelivery: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShipmentDelivery
   override val ShoppingBag: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingBag
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingBag
   override val ShoppingCart: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCart
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCart
   override val ShoppingCartArrowDown: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartArrowDown
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartArrowDown
   override val ShoppingCartArrowUp: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartArrowUp
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartArrowUp
   override val ShoppingCartClear: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartClear
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartClear
   override val ShoppingCartError: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartError
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartError
   override val ShoppingCartMinus: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartMinus
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartMinus
   override val ShoppingCartPlus: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCartPlus
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCartPlus
   override val ShoppingCatalog: ImageVector
-    get() = dev.tireless.icons.carbon.ShoppingCatalog
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingCatalog
   override val ShowDataCards: ImageVector
-    get() = dev.tireless.icons.carbon.ShowDataCards
-
+    get() = dev.tireless.icons.carbon.organization.data.ShowDataCards
   override val ShrinkScreen: ImageVector
-    get() = dev.tireless.icons.carbon.ShrinkScreen
-
+    get() = dev.tireless.icons.carbon.actions.controls.ShrinkScreen
   override val ShrinkScreenFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ShrinkScreenFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.ShrinkScreenFilled
   override val Shuffle: ImageVector
-    get() = dev.tireless.icons.carbon.Shuffle
-
+    get() = dev.tireless.icons.carbon.actions.operations.Shuffle
   override val Shuttle: ImageVector
-    get() = dev.tireless.icons.carbon.Shuttle
-
+    get() = dev.tireless.icons.carbon.planning.travel.Shuttle
   override val SidePanelClose: ImageVector
-    get() = dev.tireless.icons.carbon.SidePanelClose
-
+    get() = dev.tireless.icons.carbon.actions.controls.SidePanelClose
   override val SidePanelCloseFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SidePanelCloseFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SidePanelCloseFilled
   override val SidePanelOpen: ImageVector
-    get() = dev.tireless.icons.carbon.SidePanelOpen
-
+    get() = dev.tireless.icons.carbon.actions.controls.SidePanelOpen
   override val SidePanelOpenFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SidePanelOpenFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SidePanelOpenFilled
   override val Sight: ImageVector
-    get() = dev.tireless.icons.carbon.Sight
-
+    get() = dev.tireless.icons.carbon.person.user.Sight
   override val Sigma: ImageVector
-    get() = dev.tireless.icons.carbon.Sigma
-
+    get() = dev.tireless.icons.carbon.organization.alphanumeric.Sigma
   override val SignalStrength: ImageVector
-    get() = dev.tireless.icons.carbon.SignalStrength
-
+    get() = dev.tireless.icons.carbon.tools.technology.SignalStrength
   override val SimCard: ImageVector
-    get() = dev.tireless.icons.carbon.SimCard
-
+    get() = dev.tireless.icons.carbon.tools.technology.SimCard
   override val SkillLevel: ImageVector
-    get() = dev.tireless.icons.carbon.SkillLevel
-
+    get() = dev.tireless.icons.carbon.organization.data.SkillLevel
   override val SkillLevelAdvanced: ImageVector
-    get() = dev.tireless.icons.carbon.SkillLevelAdvanced
-
+    get() = dev.tireless.icons.carbon.organization.data.SkillLevelAdvanced
   override val SkillLevelBasic: ImageVector
-    get() = dev.tireless.icons.carbon.SkillLevelBasic
-
+    get() = dev.tireless.icons.carbon.organization.data.SkillLevelBasic
   override val SkillLevelIntermediate: ImageVector
-    get() = dev.tireless.icons.carbon.SkillLevelIntermediate
-
+    get() = dev.tireless.icons.carbon.organization.data.SkillLevelIntermediate
   override val SkipBack: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBack
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBack
   override val SkipBackFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBackFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBackFilled
   override val SkipBackOutline: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBackOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBackOutline
   override val SkipBackOutlineFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBackOutlineFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBackOutlineFilled
   override val SkipBackOutlineSolid: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBackOutlineSolid
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBackOutlineSolid
   override val SkipBackSolidFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipBackSolidFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipBackSolidFilled
   override val SkipForward: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForward
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForward
   override val SkipForwardFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForwardFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForwardFilled
   override val SkipForwardOutline: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForwardOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForwardOutline
   override val SkipForwardOutlineFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForwardOutlineFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForwardOutlineFilled
   override val SkipForwardOutlineSolid: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForwardOutlineSolid
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForwardOutlineSolid
   override val SkipForwardSolidFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SkipForwardSolidFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.SkipForwardSolidFilled
   override val Sleet: ImageVector
-    get() = dev.tireless.icons.carbon.Sleet
-
+    get() = dev.tireless.icons.carbon.planning.weather.Sleet
   override val Slisor: ImageVector
-    get() = dev.tireless.icons.carbon.Slisor
-
+    get() = dev.tireless.icons.carbon.organization.systems.Slisor
   override val Smell: ImageVector
-    get() = dev.tireless.icons.carbon.Smell
-
+    get() = dev.tireless.icons.carbon.person.senses.Smell
   override val Smoke: ImageVector
-    get() = dev.tireless.icons.carbon.Smoke
-
+    get() = dev.tireless.icons.carbon.planning.weather.Smoke
   override val Snooze: ImageVector
-    get() = dev.tireless.icons.carbon.Snooze
-
+    get() = dev.tireless.icons.carbon.planning.time.Snooze
   override val Snow: ImageVector
-    get() = dev.tireless.icons.carbon.Snow
-
+    get() = dev.tireless.icons.carbon.planning.weather.Snow
   override val SnowBlizzard: ImageVector
-    get() = dev.tireless.icons.carbon.SnowBlizzard
-
+    get() = dev.tireless.icons.carbon.planning.weather.SnowBlizzard
   override val SnowDensity: ImageVector
-    get() = dev.tireless.icons.carbon.SnowDensity
-
+    get() = dev.tireless.icons.carbon.planning.weather.SnowDensity
   override val SnowHeavy: ImageVector
-    get() = dev.tireless.icons.carbon.SnowHeavy
-
+    get() = dev.tireless.icons.carbon.planning.weather.SnowHeavy
   override val SnowScattered: ImageVector
-    get() = dev.tireless.icons.carbon.SnowScattered
-
+    get() = dev.tireless.icons.carbon.planning.weather.SnowScattered
   override val SnowScatteredNight: ImageVector
-    get() = dev.tireless.icons.carbon.SnowScatteredNight
-
+    get() = dev.tireless.icons.carbon.planning.weather.SnowScatteredNight
   override val Snowflake: ImageVector
-    get() = dev.tireless.icons.carbon.Snowflake
-
+    get() = dev.tireless.icons.carbon.planning.weather.Snowflake
   override val Soccer: ImageVector
-    get() = dev.tireless.icons.carbon.Soccer
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Soccer
+  override val Socket: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Socket
   override val SoftwareResource: ImageVector
-    get() = dev.tireless.icons.carbon.SoftwareResource
-
+    get() = dev.tireless.icons.carbon.organization.systems.SoftwareResource
   override val SoftwareResourceCluster: ImageVector
-    get() = dev.tireless.icons.carbon.SoftwareResourceCluster
-
-  override val SoftwareResourceResource: ImageVector
-    get() = dev.tireless.icons.carbon.SoftwareResourceResource
-
+    get() = dev.tireless.icons.carbon.organization.systems.SoftwareResourceCluster
+  override val SoftwareResourceReference: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.SoftwareResourceReference
   override val SoilMoisture: ImageVector
-    get() = dev.tireless.icons.carbon.SoilMoisture
-
-  override val SoilTemperature: ImageVector
-    get() = dev.tireless.icons.carbon.SoilTemperature
-
+    get() = dev.tireless.icons.carbon.planning.weather.SoilMoisture
   override val SoilMoistureField: ImageVector
-    get() = dev.tireless.icons.carbon.SoilMoistureField
-
+    get() = dev.tireless.icons.carbon.planning.weather.SoilMoistureField
   override val SoilMoistureGlobal: ImageVector
-    get() = dev.tireless.icons.carbon.SoilMoistureGlobal
-
+    get() = dev.tireless.icons.carbon.planning.weather.SoilMoistureGlobal
+  override val SoilTemperature: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.SoilTemperature
   override val SoilTemperatureField: ImageVector
-    get() = dev.tireless.icons.carbon.SoilTemperatureField
-
+    get() = dev.tireless.icons.carbon.planning.weather.SoilTemperatureField
   override val SoilTemperatureGlobal: ImageVector
-    get() = dev.tireless.icons.carbon.SoilTemperatureGlobal
-
+    get() = dev.tireless.icons.carbon.planning.weather.SoilTemperatureGlobal
   override val SolarPanel: ImageVector
-    get() = dev.tireless.icons.carbon.SolarPanel
-
+    get() = dev.tireless.icons.carbon.planning.weather.SolarPanel
   override val SortAscending: ImageVector
-    get() = dev.tireless.icons.carbon.SortAscending
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortAscending
   override val SortDescending: ImageVector
-    get() = dev.tireless.icons.carbon.SortDescending
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortDescending
   override val SortRemove: ImageVector
-    get() = dev.tireless.icons.carbon.SortRemove
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortRemove
   override val SortingAToZ: ImageVector
-    get() = dev.tireless.icons.carbon.SortingAToZ
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortingAToZ
   override val SortingHighestToLowestNumber: ImageVector
-    get() = dev.tireless.icons.carbon.SortingHighestToLowestNumber
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortingHighestToLowestNumber
   override val SortingLowestToHighestNumber: ImageVector
-    get() = dev.tireless.icons.carbon.SortingLowestToHighestNumber
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortingLowestToHighestNumber
   override val SortingZToA: ImageVector
-    get() = dev.tireless.icons.carbon.SortingZToA
-
+    get() = dev.tireless.icons.carbon.actions.operations.SortingZToA
   override val SourceControl: ImageVector
-    get() = dev.tireless.icons.carbon.SourceControl
-
+    get() = dev.tireless.icons.carbon.organization.systems.SourceControl
   override val SpellCheck: ImageVector
-    get() = dev.tireless.icons.carbon.SpellCheck
-
+    get() = dev.tireless.icons.carbon.actions.formatting.SpellCheck
   override val Split: ImageVector
-    get() = dev.tireless.icons.carbon.Split
-
+    get() = dev.tireless.icons.carbon.actions.operations.Split
   override val SplitScreen: ImageVector
-    get() = dev.tireless.icons.carbon.SplitScreen
-
+    get() = dev.tireless.icons.carbon.actions.operations.SplitScreen
   override val SprayPaint: ImageVector
-    get() = dev.tireless.icons.carbon.SprayPaint
-
+    get() = dev.tireless.icons.carbon.actions.formatting.SprayPaint
   override val Sprout: ImageVector
-    get() = dev.tireless.icons.carbon.Sprout
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Sprout
   override val SpyreAccelerator: ImageVector
-    get() = dev.tireless.icons.carbon.SpyreAccelerator
-
+    get() = dev.tireless.icons.carbon.organization.systems.SpyreAccelerator
   override val SquareFill: ImageVector
-    get() = dev.tireless.icons.carbon.SquareFill
-
+    get() = dev.tireless.icons.carbon.organization.status.SquareFill
   override val SquareOutline: ImageVector
-    get() = dev.tireless.icons.carbon.SquareOutline
-
+    get() = dev.tireless.icons.carbon.actions.formatting.SquareOutline
+  override val SquareSlash: ImageVector
+    get() = dev.tireless.icons.carbon.actions.controls.SquareSlash
   override val SquareSolid: ImageVector
-    get() = dev.tireless.icons.carbon.SquareSolid
-
+    get() = dev.tireless.icons.carbon.actions.formatting.SquareSolid
   override val StackLimitation: ImageVector
-    get() = dev.tireless.icons.carbon.StackLimitation
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.StackLimitation
   override val Stamp: ImageVector
-    get() = dev.tireless.icons.carbon.Stamp
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Stamp
   override val Star: ImageVector
-    get() = dev.tireless.icons.carbon.Star
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Star
   override val StarFilled: ImageVector
-    get() = dev.tireless.icons.carbon.StarFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.StarFilled
   override val StarHalf: ImageVector
-    get() = dev.tireless.icons.carbon.StarHalf
-
+    get() = dev.tireless.icons.carbon.actions.toggle.StarHalf
   override val StarReview: ImageVector
-    get() = dev.tireless.icons.carbon.StarReview
-
+    get() = dev.tireless.icons.carbon.organization.file.StarReview
+  override val StateDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StateDefinition
+  override val StateExhibit: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StateExhibit
   override val StayInside: ImageVector
-    get() = dev.tireless.icons.carbon.StayInside
-
+    get() = dev.tireless.icons.carbon.planning.weather.StayInside
   override val StemLeafPlot: ImageVector
-    get() = dev.tireless.icons.carbon.StemLeafPlot
-
+    get() = dev.tireless.icons.carbon.organization.data.StemLeafPlot
   override val Stethoscope: ImageVector
-    get() = dev.tireless.icons.carbon.Stethoscope
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Stethoscope
   override val Stickies: ImageVector
-    get() = dev.tireless.icons.carbon.Stickies
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Stickies
   override val Stop: ImageVector
-    get() = dev.tireless.icons.carbon.Stop
-
+    get() = dev.tireless.icons.carbon.actions.controls.Stop
   override val StopFilled: ImageVector
-    get() = dev.tireless.icons.carbon.StopFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.StopFilled
   override val StopFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.StopFilledAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.StopFilledAlt
   override val StopOutline: ImageVector
-    get() = dev.tireless.icons.carbon.StopOutline
-
+    get() = dev.tireless.icons.carbon.actions.controls.StopOutline
   override val StopOutlineFilled: ImageVector
-    get() = dev.tireless.icons.carbon.StopOutlineFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.StopOutlineFilled
   override val StopSign: ImageVector
-    get() = dev.tireless.icons.carbon.StopSign
-
+    get() = dev.tireless.icons.carbon.planning.travel.StopSign
   override val StopSignFilled: ImageVector
-    get() = dev.tireless.icons.carbon.StopSignFilled
-
+    get() = dev.tireless.icons.carbon.planning.travel.StopSignFilled
   override val StoragePool: ImageVector
-    get() = dev.tireless.icons.carbon.StoragePool
-
+    get() = dev.tireless.icons.carbon.organization.data.StoragePool
   override val StorageRequest: ImageVector
-    get() = dev.tireless.icons.carbon.StorageRequest
-
+    get() = dev.tireless.icons.carbon.organization.data.StorageRequest
   override val Store: ImageVector
-    get() = dev.tireless.icons.carbon.Store
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Store
+  override val Storm: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Storm
   override val StormTracker: ImageVector
-    get() = dev.tireless.icons.carbon.StormTracker
-
+    get() = dev.tireless.icons.carbon.planning.weather.StormTracker
   override val StrategyPlay: ImageVector
-    get() = dev.tireless.icons.carbon.StrategyPlay
-
+    get() = dev.tireless.icons.carbon.actions.operations.StrategyPlay
+  override val Stratus: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.Stratus
   override val Strawberry: ImageVector
-    get() = dev.tireless.icons.carbon.Strawberry
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Strawberry
+  override val StreamingEmbedded: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StreamingEmbedded
   override val StringInteger: ImageVector
-    get() = dev.tireless.icons.carbon.StringInteger
-
+    get() = dev.tireless.icons.carbon.organization.data.StringInteger
   override val StringText: ImageVector
-    get() = dev.tireless.icons.carbon.StringText
-
+    get() = dev.tireless.icons.carbon.organization.data.StringText
   override val Subclassification: ImageVector
-    get() = dev.tireless.icons.carbon.Subclassification
-
+    get() = dev.tireless.icons.carbon.organization.systems.Subclassification
   override val Subdirectory: ImageVector
-    get() = dev.tireless.icons.carbon.Subdirectory
-
+    get() = dev.tireless.icons.carbon.organization.file.Subdirectory
   override val Subflow: ImageVector
-    get() = dev.tireless.icons.carbon.Subflow
-
+    get() = dev.tireless.icons.carbon.organization.data.Subflow
   override val SubflowLocal: ImageVector
-    get() = dev.tireless.icons.carbon.SubflowLocal
-
+    get() = dev.tireless.icons.carbon.organization.data.SubflowLocal
   override val SubjectDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.SubjectDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.SubjectDefinition
   override val SubjectUsage: ImageVector
-    get() = dev.tireless.icons.carbon.SubjectUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.SubjectUsage
   override val SubnetAclRules: ImageVector
-    get() = dev.tireless.icons.carbon.SubnetAclRules
-
+    get() = dev.tireless.icons.carbon.organization.systems.SubnetAclRules
+  override val Subprocess: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.Subprocess
   override val Subsetting: ImageVector
-    get() = dev.tireless.icons.carbon.Subsetting
-
+    get() = dev.tireless.icons.carbon.organization.systems.Subsetting
   override val Subtract: ImageVector
-    get() = dev.tireless.icons.carbon.Subtract
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Subtract
   override val SubtractAlt: ImageVector
-    get() = dev.tireless.icons.carbon.SubtractAlt
-
+    get() = dev.tireless.icons.carbon.actions.navigation.SubtractAlt
   override val SubtractFilled: ImageVector
-    get() = dev.tireless.icons.carbon.SubtractFilled
-
+    get() = dev.tireless.icons.carbon.actions.navigation.SubtractFilled
   override val SubtractLarge: ImageVector
-    get() = dev.tireless.icons.carbon.SubtractLarge
-
+    get() = dev.tireless.icons.carbon.actions.navigation.SubtractLarge
   override val Succession: ImageVector
-    get() = dev.tireless.icons.carbon.Succession
-
+    get() = dev.tireless.icons.carbon.organization.systems.Succession
   override val SuccessionFlowConnection: ImageVector
-    get() = dev.tireless.icons.carbon.SuccessionFlowConnection
-
+    get() = dev.tireless.icons.carbon.organization.systems.SuccessionFlowConnection
   override val SummaryKPI: ImageVector
-    get() = dev.tireless.icons.carbon.SummaryKPI
-
+    get() = dev.tireless.icons.carbon.organization.data.SummaryKPI
   override val SummaryKPIMirror: ImageVector
-    get() = dev.tireless.icons.carbon.SummaryKPIMirror
-
+    get() = dev.tireless.icons.carbon.organization.data.SummaryKPIMirror
   override val Sun: ImageVector
-    get() = dev.tireless.icons.carbon.Sun
-
+    get() = dev.tireless.icons.carbon.planning.weather.Sun
   override val Sunrise: ImageVector
-    get() = dev.tireless.icons.carbon.Sunrise
-
+    get() = dev.tireless.icons.carbon.planning.weather.Sunrise
   override val Sunset: ImageVector
-    get() = dev.tireless.icons.carbon.Sunset
-
+    get() = dev.tireless.icons.carbon.planning.weather.Sunset
   override val SupportVectorMachine: ImageVector
-    get() = dev.tireless.icons.carbon.SupportVectorMachine
-
+    get() = dev.tireless.icons.carbon.organization.data.SupportVectorMachine
   override val SurrogateKeyDatabase: ImageVector
-    get() = dev.tireless.icons.carbon.SurrogateKeyDatabase
-
+    get() = dev.tireless.icons.carbon.organization.data.SurrogateKeyDatabase
   override val SurrogateKeyFlatFile: ImageVector
-    get() = dev.tireless.icons.carbon.SurrogateKeyFlatFile
-
+    get() = dev.tireless.icons.carbon.organization.data.SurrogateKeyFlatFile
   override val Sustainability: ImageVector
-    get() = dev.tireless.icons.carbon.Sustainability
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Sustainability
   override val Swim: ImageVector
-    get() = dev.tireless.icons.carbon.Swim
-
+    get() = dev.tireless.icons.carbon.planning.travel.Swim
   override val SwimlaneDVertical: ImageVector
-    get() = dev.tireless.icons.carbon.SwimlaneDVertical
-
+    get() = dev.tireless.icons.carbon.organization.systems.SwimlaneDVertical
+  override val Switch: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Switch
   override val SwitchLayer2: ImageVector
-    get() = dev.tireless.icons.carbon.SwitchLayer2
-
+    get() = dev.tireless.icons.carbon.organization.systems.SwitchLayer2
   override val SwitchLayer3: ImageVector
-    get() = dev.tireless.icons.carbon.SwitchLayer3
-
+    get() = dev.tireless.icons.carbon.organization.systems.SwitchLayer3
   override val Switcher: ImageVector
-    get() = dev.tireless.icons.carbon.Switcher
-
+    get() = dev.tireless.icons.carbon.actions.navigation.Switcher
+  override val Swot: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Swot
+  override val SwotFilled: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.SwotFilled
   override val SyncSettings: ImageVector
-    get() = dev.tireless.icons.carbon.SyncSettings
-
+    get() = dev.tireless.icons.carbon.actions.operations.SyncSettings
   override val SysProvision: ImageVector
-    get() = dev.tireless.icons.carbon.SysProvision
-
-  override val SysplexDistributor: ImageVector
-    get() = dev.tireless.icons.carbon.SysplexDistributor
-
+    get() = dev.tireless.icons.carbon.organization.data.SysProvision
   override val TIF: ImageVector
-    get() = dev.tireless.icons.carbon.TIF
-
+    get() = dev.tireless.icons.carbon.organization.file.TIF
   override val TSV: ImageVector
-    get() = dev.tireless.icons.carbon.TSV
-
+    get() = dev.tireless.icons.carbon.organization.file.TSV
   override val TXT: ImageVector
-    get() = dev.tireless.icons.carbon.TXT
-
-  override val Table: ImageVector
-    get() = dev.tireless.icons.carbon.Table
-
-  override val TableAlias: ImageVector
-    get() = dev.tireless.icons.carbon.TableAlias
-
-  override val TableBuilt: ImageVector
-    get() = dev.tireless.icons.carbon.TableBuilt
-
-  override val TableOfContents: ImageVector
-    get() = dev.tireless.icons.carbon.TableOfContents
-
-  override val TableShortcut: ImageVector
-    get() = dev.tireless.icons.carbon.TableShortcut
-
-  override val TableSplit: ImageVector
-    get() = dev.tireless.icons.carbon.TableSplit
-
-  override val Tablet: ImageVector
-    get() = dev.tireless.icons.carbon.Tablet
-
-  override val TabletLandscape: ImageVector
-    get() = dev.tireless.icons.carbon.TabletLandscape
-
-  override val Tag: ImageVector
-    get() = dev.tireless.icons.carbon.Tag
-
-  override val TagEdit: ImageVector
-    get() = dev.tireless.icons.carbon.TagEdit
-
-  override val TagExport: ImageVector
-    get() = dev.tireless.icons.carbon.TagExport
-
-  override val TagGroup: ImageVector
-    get() = dev.tireless.icons.carbon.TagGroup
-
-  override val TagImport: ImageVector
-    get() = dev.tireless.icons.carbon.TagImport
-
-  override val TagNone: ImageVector
-    get() = dev.tireless.icons.carbon.TagNone
-
-  override val Tank: ImageVector
-    get() = dev.tireless.icons.carbon.Tank
-
-  override val Task: ImageVector
-    get() = dev.tireless.icons.carbon.Task
-
-  override val TaskAdd: ImageVector
-    get() = dev.tireless.icons.carbon.TaskAdd
-
-  override val TaskApproved: ImageVector
-    get() = dev.tireless.icons.carbon.TaskApproved
-
-  override val TaskAssetView: ImageVector
-    get() = dev.tireless.icons.carbon.TaskAssetView
-
-  override val TaskComplete: ImageVector
-    get() = dev.tireless.icons.carbon.TaskComplete
-
-  override val TaskLocation: ImageVector
-    get() = dev.tireless.icons.carbon.TaskLocation
-
-  override val TaskRemove: ImageVector
-    get() = dev.tireless.icons.carbon.TaskRemove
-
-  override val TaskSettings: ImageVector
-    get() = dev.tireless.icons.carbon.TaskSettings
-
-  override val TaskStar: ImageVector
-    get() = dev.tireless.icons.carbon.TaskStar
-
-  override val TaskTools: ImageVector
-    get() = dev.tireless.icons.carbon.TaskTools
-
-  override val TaskView: ImageVector
-    get() = dev.tireless.icons.carbon.TaskView
-
-  override val Taste: ImageVector
-    get() = dev.tireless.icons.carbon.Taste
-
-  override val Taxi: ImageVector
-    get() = dev.tireless.icons.carbon.Taxi
-
-  override val TcpIpService: ImageVector
-    get() = dev.tireless.icons.carbon.TcpIpService
-
-  override val Temperature: ImageVector
-    get() = dev.tireless.icons.carbon.Temperature
-
-  override val TemperatureCelsius: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureCelsius
-
-  override val TemperatureCelsiusAlt: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureCelsiusAlt
-
-  override val TemperatureFahrenheit: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureFahrenheit
-
-  override val TemperatureFahrenheitAlt: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureFahrenheitAlt
-
-  override val TemperatureFeelsLike: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureFeelsLike
-
-  override val TemperatureFrigid: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureFrigid
-
-  override val TemperatureHot: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureHot
-
-  override val TemperatureInversion: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureInversion
-
-  override val TemperatureMax: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureMax
-
-  override val TemperatureMin: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureMin
-
-  override val TemperatureWater: ImageVector
-    get() = dev.tireless.icons.carbon.TemperatureWater
-
-  override val Template: ImageVector
-    get() = dev.tireless.icons.carbon.Template
-
-  override val Tennis: ImageVector
-    get() = dev.tireless.icons.carbon.Tennis
-
-  override val TennisBall: ImageVector
-    get() = dev.tireless.icons.carbon.TennisBall
-
-  override val Term: ImageVector
-    get() = dev.tireless.icons.carbon.Term
-
-  override val TermReference: ImageVector
-    get() = dev.tireless.icons.carbon.TermReference
-
-  override val Terminal: ImageVector
-    get() = dev.tireless.icons.carbon.Terminal
-
-  override val Terminal3270: ImageVector
-    get() = dev.tireless.icons.carbon.Terminal3270
-
-  override val TestTool: ImageVector
-    get() = dev.tireless.icons.carbon.TestTool
-
-  override val TextAlignCenter: ImageVector
-    get() = dev.tireless.icons.carbon.TextAlignCenter
-
-  override val TextAlignJustify: ImageVector
-    get() = dev.tireless.icons.carbon.TextAlignJustify
-
-  override val TextAlignLeft: ImageVector
-    get() = dev.tireless.icons.carbon.TextAlignLeft
-
-  override val TextAlignMixed: ImageVector
-    get() = dev.tireless.icons.carbon.TextAlignMixed
-
-  override val TextAlignRight: ImageVector
-    get() = dev.tireless.icons.carbon.TextAlignRight
-
-  override val TextAllCaps: ImageVector
-    get() = dev.tireless.icons.carbon.TextAllCaps
-
-  override val TextBold: ImageVector
-    get() = dev.tireless.icons.carbon.TextBold
-
-  override val TextClearFormat: ImageVector
-    get() = dev.tireless.icons.carbon.TextClearFormat
-
-  override val TextColor: ImageVector
-    get() = dev.tireless.icons.carbon.TextColor
-
-  override val TextCreation: ImageVector
-    get() = dev.tireless.icons.carbon.TextCreation
-
-  override val TextFill: ImageVector
-    get() = dev.tireless.icons.carbon.TextFill
-
-  override val TextFont: ImageVector
-    get() = dev.tireless.icons.carbon.TextFont
-
-  override val TextFootnote: ImageVector
-    get() = dev.tireless.icons.carbon.TextFootnote
-
-  override val TextHighlight: ImageVector
-    get() = dev.tireless.icons.carbon.TextHighlight
-
-  override val TextIndent: ImageVector
-    get() = dev.tireless.icons.carbon.TextIndent
-
-  override val TextIndentLess: ImageVector
-    get() = dev.tireless.icons.carbon.TextIndentLess
-
-  override val TextIndentMore: ImageVector
-    get() = dev.tireless.icons.carbon.TextIndentMore
-
-  override val TextItalic: ImageVector
-    get() = dev.tireless.icons.carbon.TextItalic
-
-  override val TextKerning: ImageVector
-    get() = dev.tireless.icons.carbon.TextKerning
-
-  override val TextLeading: ImageVector
-    get() = dev.tireless.icons.carbon.TextLeading
-
-  override val TextLineSpacing: ImageVector
-    get() = dev.tireless.icons.carbon.TextLineSpacing
-
-  override val TextLink: ImageVector
-    get() = dev.tireless.icons.carbon.TextLink
-
-  override val TextLongParagraph: ImageVector
-    get() = dev.tireless.icons.carbon.TextLongParagraph
-
-  override val TextMining: ImageVector
-    get() = dev.tireless.icons.carbon.TextMining
-
-  override val TextNewLine: ImageVector
-    get() = dev.tireless.icons.carbon.TextNewLine
-
-  override val TextScale: ImageVector
-    get() = dev.tireless.icons.carbon.TextScale
-
-  override val TextSelection: ImageVector
-    get() = dev.tireless.icons.carbon.TextSelection
-
-  override val TextShortParagraph: ImageVector
-    get() = dev.tireless.icons.carbon.TextShortParagraph
-
-  override val TextSmallCaps: ImageVector
-    get() = dev.tireless.icons.carbon.TextSmallCaps
-
-  override val TextStrikethrough: ImageVector
-    get() = dev.tireless.icons.carbon.TextStrikethrough
-
-  override val TextSubscript: ImageVector
-    get() = dev.tireless.icons.carbon.TextSubscript
-
-  override val TextSuperscript: ImageVector
-    get() = dev.tireless.icons.carbon.TextSuperscript
-
-  override val TextTracking: ImageVector
-    get() = dev.tireless.icons.carbon.TextTracking
-
-  override val TextUnderline: ImageVector
-    get() = dev.tireless.icons.carbon.TextUnderline
-
-  override val TextVerticalAlignment: ImageVector
-    get() = dev.tireless.icons.carbon.TextVerticalAlignment
-
-  override val TextWrap: ImageVector
-    get() = dev.tireless.icons.carbon.TextWrap
-
-  override val TextLinkAnalysis: ImageVector
-    get() = dev.tireless.icons.carbon.TextLinkAnalysis
-
-  override val TextMiningApplier: ImageVector
-    get() = dev.tireless.icons.carbon.TextMiningApplier
-
-  override val Theater: ImageVector
-    get() = dev.tireless.icons.carbon.Theater
-
-  override val ThisSideUp: ImageVector
-    get() = dev.tireless.icons.carbon.ThisSideUp
-
-  override val Thumbnail1: ImageVector
-    get() = dev.tireless.icons.carbon.Thumbnail1
-
-  override val Thumbnail2: ImageVector
-    get() = dev.tireless.icons.carbon.Thumbnail2
-
-  override val ThumbsDown: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsDown
-
-  override val ThumbsUp: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsUp
-
-  override val ThumbsUpDouble: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsUpDouble
-
-  override val ThumbsDownFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsDownFilled
-
-  override val ThumbsUpFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsUpFilled
-
-  override val ThumbsUpDoubleFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ThumbsUpDoubleFilled
-
-  override val Thunderstorm: ImageVector
-    get() = dev.tireless.icons.carbon.Thunderstorm
-
-  override val ThunderstormScattered: ImageVector
-    get() = dev.tireless.icons.carbon.ThunderstormScattered
-
-  override val ThunderstormScatteredNight: ImageVector
-    get() = dev.tireless.icons.carbon.ThunderstormScatteredNight
-
-  override val ThunderstormSevere: ImageVector
-    get() = dev.tireless.icons.carbon.ThunderstormSevere
-
-  override val ThunderstormStrong: ImageVector
-    get() = dev.tireless.icons.carbon.ThunderstormStrong
-
-  override val Ticket: ImageVector
-    get() = dev.tireless.icons.carbon.Ticket
-
-  override val Tides: ImageVector
-    get() = dev.tireless.icons.carbon.Tides
-
-  override val Time: ImageVector
-    get() = dev.tireless.icons.carbon.Time
-
-  override val TimeFilled: ImageVector
-    get() = dev.tireless.icons.carbon.TimeFilled
-
-  override val TimePlot: ImageVector
-    get() = dev.tireless.icons.carbon.TimePlot
-
-  override val Timer: ImageVector
-    get() = dev.tireless.icons.carbon.Timer
-
-  override val TimingBelt: ImageVector
-    get() = dev.tireless.icons.carbon.TimingBelt
-
-  override val ToolBox: ImageVector
-    get() = dev.tireless.icons.carbon.ToolBox
-
-  override val ToolKit: ImageVector
-    get() = dev.tireless.icons.carbon.ToolKit
-
-  override val Tools: ImageVector
-    get() = dev.tireless.icons.carbon.Tools
-
-  override val ToolsAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ToolsAlt
-
-  override val TopDataSets: ImageVector
-    get() = dev.tireless.icons.carbon.TopDataSets
-
-  override val TopPrograms: ImageVector
-    get() = dev.tireless.icons.carbon.TopPrograms
-
-  override val Tornado: ImageVector
-    get() = dev.tireless.icons.carbon.Tornado
-
-  override val TornadoWarning: ImageVector
-    get() = dev.tireless.icons.carbon.TornadoWarning
-
-  override val Touch1: ImageVector
-    get() = dev.tireless.icons.carbon.Touch1
-
-  override val Touch1Filled: ImageVector
-    get() = dev.tireless.icons.carbon.Touch1Filled
-
-  override val Touch1Down: ImageVector
-    get() = dev.tireless.icons.carbon.Touch1Down
-
-  override val Touch1DownFilled: ImageVector
-    get() = dev.tireless.icons.carbon.Touch1DownFilled
-
-  override val Touch2: ImageVector
-    get() = dev.tireless.icons.carbon.Touch2
-
-  override val Touch2Filled: ImageVector
-    get() = dev.tireless.icons.carbon.Touch2Filled
-
-  override val TouchInteraction: ImageVector
-    get() = dev.tireless.icons.carbon.TouchInteraction
-
-  override val Tour: ImageVector
-    get() = dev.tireless.icons.carbon.Tour
-
-  override val TrafficCone: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficCone
-
-  override val TrafficEvent: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficEvent
-
-  override val TrafficFlow: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficFlow
-
-  override val TrafficFlowIncident: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficFlowIncident
-
-  override val TrafficIncident: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficIncident
-
-  override val TrafficWeatherIncident: ImageVector
-    get() = dev.tireless.icons.carbon.TrafficWeatherIncident
-
-  override val Train: ImageVector
-    get() = dev.tireless.icons.carbon.Train
-
-  override val TrainHeart: ImageVector
-    get() = dev.tireless.icons.carbon.TrainHeart
-
-  override val TrainProfile: ImageVector
-    get() = dev.tireless.icons.carbon.TrainProfile
-
-  override val TrainSpeed: ImageVector
-    get() = dev.tireless.icons.carbon.TrainSpeed
-
-  override val TrainTicket: ImageVector
-    get() = dev.tireless.icons.carbon.TrainTicket
-
-  override val TrainTime: ImageVector
-    get() = dev.tireless.icons.carbon.TrainTime
-
-  override val Tram: ImageVector
-    get() = dev.tireless.icons.carbon.Tram
-
-  override val TransformBinary: ImageVector
-    get() = dev.tireless.icons.carbon.TransformBinary
-
-  override val TransformCode: ImageVector
-    get() = dev.tireless.icons.carbon.TransformCode
-
-  override val TransformInstructions: ImageVector
-    get() = dev.tireless.icons.carbon.TransformInstructions
-
-  override val TransformLanguage: ImageVector
-    get() = dev.tireless.icons.carbon.TransformLanguage
-
-  override val Transgender: ImageVector
-    get() = dev.tireless.icons.carbon.Transgender
-
-  override val Translate: ImageVector
-    get() = dev.tireless.icons.carbon.Translate
-
-  override val TransmissionLte: ImageVector
-    get() = dev.tireless.icons.carbon.TransmissionLte
-
-  override val Transpose: ImageVector
-    get() = dev.tireless.icons.carbon.Transpose
-
-  override val TrashCan: ImageVector
-    get() = dev.tireless.icons.carbon.TrashCan
-
-  override val Tree: ImageVector
-    get() = dev.tireless.icons.carbon.Tree
-
-  override val TreeFallRisk: ImageVector
-    get() = dev.tireless.icons.carbon.TreeFallRisk
-
-  override val TreeView: ImageVector
-    get() = dev.tireless.icons.carbon.TreeView
-
-  override val TreeViewAlt: ImageVector
-    get() = dev.tireless.icons.carbon.TreeViewAlt
-
-  override val TriangleDownOutline: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleDownOutline
-
-  override val TriangleDownSolid: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleDownSolid
-
-  override val TriangleLeftOutline: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleLeftOutline
-
-  override val TriangleLeftSolid: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleLeftSolid
-
-  override val TriangleOutline: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleOutline
-
-  override val TriangleRightOutline: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleRightOutline
-
-  override val TriangleRightSolid: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleRightSolid
-
-  override val TriangleSolid: ImageVector
-    get() = dev.tireless.icons.carbon.TriangleSolid
-
-  override val Trigger: ImageVector
-    get() = dev.tireless.icons.carbon.Trigger
-
-  override val Trophy: ImageVector
-    get() = dev.tireless.icons.carbon.Trophy
-
-  override val TrophyFilled: ImageVector
-    get() = dev.tireless.icons.carbon.TrophyFilled
-
-  override val TropicalStorm: ImageVector
-    get() = dev.tireless.icons.carbon.TropicalStorm
-
-  override val TropicalWarning: ImageVector
-    get() = dev.tireless.icons.carbon.TropicalWarning
-
-  override val TropicalStormModelTracks: ImageVector
-    get() = dev.tireless.icons.carbon.TropicalStormModelTracks
-
-  override val TropicalStormTracks: ImageVector
-    get() = dev.tireless.icons.carbon.TropicalStormTracks
-
-  override val Tsq: ImageVector
-    get() = dev.tireless.icons.carbon.Tsq
-
-  override val Tsunami: ImageVector
-    get() = dev.tireless.icons.carbon.Tsunami
-
-  override val Tuning: ImageVector
-    get() = dev.tireless.icons.carbon.Tuning
-
-  override val TwoFactorAuthentication: ImageVector
-    get() = dev.tireless.icons.carbon.TwoFactorAuthentication
-
-  override val TwoPersonLift: ImageVector
-    get() = dev.tireless.icons.carbon.TwoPersonLift
-
+    get() = dev.tireless.icons.carbon.organization.file.TXT
   override val TXTReference: ImageVector
-    get() = dev.tireless.icons.carbon.TXTReference
-
+    get() = dev.tireless.icons.carbon.organization.file.TXTReference
+  override val Table: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Table
+  override val TableAdd: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TableAdd
+  override val TableAlias: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TableAlias
+  override val TableBuilt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TableBuilt
+  override val TableOfContents: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TableOfContents
+  override val TableShortcut: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TableShortcut
+  override val TableSplit: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TableSplit
+  override val Tablet: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Tablet
+  override val TabletLandscape: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.TabletLandscape
+  override val Tag: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Tag
+  override val TagEdit: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TagEdit
+  override val TagExport: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TagExport
+  override val TagGroup: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TagGroup
+  override val TagImport: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TagImport
+  override val TagNone: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TagNone
+  override val Tank: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Tank
+  override val Target: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Target
+  override val Task: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Task
+  override val TaskAdd: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskAdd
+  override val TaskApproved: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskApproved
+  override val TaskAssetView: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskAssetView
+  override val TaskBlank: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskBlank
+  override val TaskComplete: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskComplete
+  override val TaskEdit: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskEdit
+  override val TaskHold: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskHold
+  override val TaskLocation: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskLocation
+  override val TaskProgress: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskProgress
+  override val TaskRemove: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskRemove
+  override val TaskSettings: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskSettings
+  override val TaskStar: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskStar
+  override val TaskTools: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskTools
+  override val TaskUser: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskUser
+  override val TaskView: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.TaskView
+  override val Taste: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Taste
+  override val Taxi: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Taxi
+  override val TcpIpService: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.TcpIpService
+  override val Temperature: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Temperature
+  override val TemperatureCelsius: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureCelsius
+  override val TemperatureCelsiusAlt: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureCelsiusAlt
+  override val TemperatureFahrenheit: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureFahrenheit
+  override val TemperatureFahrenheitAlt: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureFahrenheitAlt
+  override val TemperatureFeelsLike: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureFeelsLike
+  override val TemperatureFrigid: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureFrigid
+  override val TemperatureHot: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureHot
+  override val TemperatureInversion: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureInversion
+  override val TemperatureMax: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureMax
+  override val TemperatureMin: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureMin
+  override val TemperatureWater: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TemperatureWater
+  override val Template: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Template
+  override val Tennis: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Tennis
+  override val TennisBall: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.TennisBall
+  override val Term: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Term
+  override val TermReference: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TermReference
+  override val Terminal: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Terminal
+  override val Terminal3270: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.Terminal3270
+  override val TestTool: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TestTool
+  override val TextAlignCenter: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAlignCenter
+  override val TextAlignJustify: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAlignJustify
+  override val TextAlignLeft: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAlignLeft
+  override val TextAlignMixed: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAlignMixed
+  override val TextAlignRight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAlignRight
+  override val TextAllCaps: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextAllCaps
+  override val TextBold: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextBold
+  override val TextClearFormat: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextClearFormat
+  override val TextColor: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextColor
+  override val TextCreation: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextCreation
+  override val TextFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextFill
+  override val TextFont: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextFont
+  override val TextFootnote: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextFootnote
+  override val TextHighlight: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextHighlight
+  override val TextIndent: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextIndent
+  override val TextIndentLess: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextIndentLess
+  override val TextIndentMore: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextIndentMore
+  override val TextItalic: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextItalic
+  override val TextKerning: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextKerning
+  override val TextLeading: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextLeading
+  override val TextLineSpacing: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextLineSpacing
+  override val TextLink: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TextLink
+  override val TextLinkAnalysis: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TextLinkAnalysis
+  override val TextLongParagraph: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextLongParagraph
+  override val TextMining: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TextMining
+  override val TextMiningApplier: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TextMiningApplier
+  override val TextNewLine: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextNewLine
+  override val TextScale: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextScale
+  override val TextSelection: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextSelection
+  override val TextShortParagraph: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextShortParagraph
+  override val TextSmallCaps: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextSmallCaps
+  override val TextStrikethrough: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextStrikethrough
+  override val TextSubscript: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextSubscript
+  override val TextSuperscript: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextSuperscript
+  override val TextTracking: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextTracking
+  override val TextUnderline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextUnderline
+  override val TextVerticalAlignment: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextVerticalAlignment
+  override val TextWrap: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TextWrap
+  override val Theater: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Theater
+  override val ThisSideUp: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.ThisSideUp
+  override val Thumbnail1: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.Thumbnail1
+  override val Thumbnail2: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.Thumbnail2
+  override val ThumbsDown: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsDown
+  override val ThumbsDownFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsDownFilled
+  override val ThumbsUp: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUp
+  override val ThumbsUpDouble: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpDouble
+  override val ThumbsUpDoubleFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpDoubleFilled
+  override val ThumbsUpFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpFilled
+  override val Thunderstorm: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Thunderstorm
+  override val ThunderstormScattered: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.ThunderstormScattered
+  override val ThunderstormScatteredNight: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.ThunderstormScatteredNight
+  override val ThunderstormSevere: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.ThunderstormSevere
+  override val ThunderstormStrong: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.ThunderstormStrong
+  override val Ticket: ImageVector
+    get() = dev.tireless.icons.carbon.organization.file.Ticket
+  override val Tides: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Tides
+  override val Tilde: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Tilde
+  override val TildeLarge: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TildeLarge
+  override val Time: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.Time
+  override val TimeFilled: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.TimeFilled
+  override val TimePlot: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TimePlot
+  override val Timeline: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Timeline
+  override val Timer: ImageVector
+    get() = dev.tireless.icons.carbon.planning.time.Timer
+  override val TimingBelt: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.TimingBelt
+  override val ToggleOff: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ToggleOff
+  override val ToggleOffFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ToggleOffFill
+  override val ToggleOn: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ToggleOn
+  override val ToggleOnFill: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.ToggleOnFill
+  override val ToolBox: ImageVector
+    get() = dev.tireless.icons.carbon.tools.instruments.ToolBox
+  override val ToolKit: ImageVector
+    get() = dev.tireless.icons.carbon.tools.instruments.ToolKit
+  override val Tools: ImageVector
+    get() = dev.tireless.icons.carbon.tools.instruments.Tools
+  override val ToolsAlt: ImageVector
+    get() = dev.tireless.icons.carbon.tools.instruments.ToolsAlt
+  override val TopDataSets: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.TopDataSets
+  override val TopPrograms: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.TopPrograms
+  override val Tornado: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Tornado
+  override val TornadoWarning: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TornadoWarning
+  override val Touch1: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch1
+  override val Touch1Down: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch1Down
+  override val Touch1DownFilled: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch1DownFilled
+  override val Touch1Filled: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch1Filled
+  override val Touch2: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch2
+  override val Touch2Filled: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.Touch2Filled
+  override val TouchInteraction: ImageVector
+    get() = dev.tireless.icons.carbon.person.senses.TouchInteraction
+  override val Tour: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Tour
+  override val Trace: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.Trace
+  override val TrafficCone: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficCone
+  override val TrafficEvent: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficEvent
+  override val TrafficFlow: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficFlow
+  override val TrafficFlowIncident: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficFlowIncident
+  override val TrafficIncident: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficIncident
+  override val TrafficWeatherIncident: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrafficWeatherIncident
+  override val Train: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Train
+  override val TrainHeart: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrainHeart
+  override val TrainProfile: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrainProfile
+  override val TrainSpeed: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrainSpeed
+  override val TrainTicket: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrainTicket
+  override val TrainTime: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.TrainTime
+  override val Tram: ImageVector
+    get() = dev.tireless.icons.carbon.planning.travel.Tram
+  override val TransformBinary: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TransformBinary
+  override val TransformCode: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TransformCode
+  override val TransformInstructions: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TransformInstructions
+  override val TransformLanguage: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TransformLanguage
+  override val TransformPipeline: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TransformPipeline
+  override val Transgender: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.Transgender
+  override val Translate: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Translate
+  override val TransmissionLte: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.TransmissionLte
+  override val Transpose: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.Transpose
+  override val TrashCan: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TrashCan
+  override val Tree: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Tree
+  override val TreeFallRisk: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TreeFallRisk
+  override val TreeView: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TreeView
+  override val TreeViewAlt: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TreeViewAlt
+  override val TriangleDownOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleDownOutline
+  override val TriangleDownSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleDownSolid
+  override val TriangleLeftOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleLeftOutline
+  override val TriangleLeftSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleLeftSolid
+  override val TriangleOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleOutline
+  override val TriangleRightOutline: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleRightOutline
+  override val TriangleRightSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleRightSolid
+  override val TriangleSolid: ImageVector
+    get() = dev.tireless.icons.carbon.actions.formatting.TriangleSolid
+  override val Trigger: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Trigger
+  override val Trophy: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.Trophy
+  override val TrophyFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.TrophyFilled
+  override val TropicalStorm: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TropicalStorm
+  override val TropicalStormModelTracks: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TropicalStormModelTracks
+  override val TropicalStormTracks: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TropicalStormTracks
+  override val TropicalWarning: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.TropicalWarning
+  override val TryCatch: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.TryCatch
+  override val Tsq: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.Tsq
+  override val Tsunami: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.Tsunami
+  override val Tuning: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.Tuning
+  override val TwoFactorAuthentication: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.TwoFactorAuthentication
+  override val TwoPersonLift: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.commerce.TwoPersonLift
   override val TypePattern: ImageVector
-    get() = dev.tireless.icons.carbon.TypePattern
-
+    get() = dev.tireless.icons.carbon.organization.data.TypePattern
   override val Types: ImageVector
-    get() = dev.tireless.icons.carbon.Types
-
+    get() = dev.tireless.icons.carbon.organization.data.Types
   override val URL: ImageVector
-    get() = dev.tireless.icons.carbon.URL
-
+    get() = dev.tireless.icons.carbon.organization.file.URL
   override val USB: ImageVector
-    get() = dev.tireless.icons.carbon.USB
-
+    get() = dev.tireless.icons.carbon.tools.technology.USB
   override val Umbrella: ImageVector
-    get() = dev.tireless.icons.carbon.Umbrella
-
+    get() = dev.tireless.icons.carbon.tools.instruments.Umbrella
+  override val UnassignedWorkOrder: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.UnassignedWorkOrder
   override val Undefined: ImageVector
-    get() = dev.tireless.icons.carbon.Undefined
-
+    get() = dev.tireless.icons.carbon.organization.status.Undefined
   override val UndefinedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UndefinedFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.UndefinedFilled
   override val Undo: ImageVector
-    get() = dev.tireless.icons.carbon.Undo
-
+    get() = dev.tireless.icons.carbon.actions.operations.Undo
+  override val UnfoldOpen: ImageVector
+    get() = dev.tireless.icons.carbon.actions.operations.UnfoldOpen
   override val UngroupObjects: ImageVector
-    get() = dev.tireless.icons.carbon.UngroupObjects
-
+    get() = dev.tireless.icons.carbon.actions.formatting.UngroupObjects
   override val Unknown: ImageVector
-    get() = dev.tireless.icons.carbon.Unknown
-
+    get() = dev.tireless.icons.carbon.organization.status.Unknown
   override val UnknownFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UnknownFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.UnknownFilled
   override val Unlink: ImageVector
-    get() = dev.tireless.icons.carbon.Unlink
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Unlink
   override val Unlocked: ImageVector
-    get() = dev.tireless.icons.carbon.Unlocked
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Unlocked
+  override val UnlockedFilled: ImageVector
+    get() = dev.tireless.icons.carbon.actions.toggle.UnlockedFilled
+  override val Unplug: ImageVector
+    get() = dev.tireless.icons.carbon.actions.navigation.Unplug
   override val Unsaved: ImageVector
-    get() = dev.tireless.icons.carbon.Unsaved
-
+    get() = dev.tireless.icons.carbon.actions.formatting.Unsaved
   override val UpToTop: ImageVector
-    get() = dev.tireless.icons.carbon.UpToTop
-
+    get() = dev.tireless.icons.carbon.actions.navigation.UpToTop
   override val UpdateComplete: ImageVector
-    get() = dev.tireless.icons.carbon.UpdateComplete
-
+    get() = dev.tireless.icons.carbon.actions.operations.UpdateComplete
   override val UpdateNow: ImageVector
-    get() = dev.tireless.icons.carbon.UpdateNow
-
+    get() = dev.tireless.icons.carbon.actions.operations.UpdateNow
   override val Upgrade: ImageVector
-    get() = dev.tireless.icons.carbon.Upgrade
-
+    get() = dev.tireless.icons.carbon.actions.operations.Upgrade
   override val Upload: ImageVector
-    get() = dev.tireless.icons.carbon.Upload
-
+    get() = dev.tireless.icons.carbon.organization.file.Upload
   override val Upstream: ImageVector
-    get() = dev.tireless.icons.carbon.Upstream
-
+    get() = dev.tireless.icons.carbon.organization.data.Upstream
   override val UsageIncludedUseCase: ImageVector
-    get() = dev.tireless.icons.carbon.UsageIncludedUseCase
-
+    get() = dev.tireless.icons.carbon.organization.systems.UsageIncludedUseCase
   override val UseCaseDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.UseCaseDefinition
-
+    get() = dev.tireless.icons.carbon.organization.systems.UseCaseDefinition
+  override val UseCaseInclude: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.UseCaseInclude
   override val UseCaseUsage: ImageVector
-    get() = dev.tireless.icons.carbon.UseCaseUsage
-
+    get() = dev.tireless.icons.carbon.organization.systems.UseCaseUsage
   override val User: ImageVector
-    get() = dev.tireless.icons.carbon.User
-
+    get() = dev.tireless.icons.carbon.person.user.User
   override val UserAccess: ImageVector
-    get() = dev.tireless.icons.carbon.UserAccess
-
+    get() = dev.tireless.icons.carbon.person.user.UserAccess
   override val UserAccessLocked: ImageVector
-    get() = dev.tireless.icons.carbon.UserAccessLocked
-
+    get() = dev.tireless.icons.carbon.person.user.UserAccessLocked
   override val UserAccessUnlocked: ImageVector
-    get() = dev.tireless.icons.carbon.UserAccessUnlocked
-
+    get() = dev.tireless.icons.carbon.person.user.UserAccessUnlocked
   override val UserActivity: ImageVector
-    get() = dev.tireless.icons.carbon.UserActivity
-
+    get() = dev.tireless.icons.carbon.person.user.UserActivity
   override val UserAdmin: ImageVector
-    get() = dev.tireless.icons.carbon.UserAdmin
-
+    get() = dev.tireless.icons.carbon.person.user.UserAdmin
   override val UserAvatar: ImageVector
-    get() = dev.tireless.icons.carbon.UserAvatar
-
+    get() = dev.tireless.icons.carbon.person.user.UserAvatar
   override val UserAvatarFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UserAvatarFilled
-
+    get() = dev.tireless.icons.carbon.person.user.UserAvatarFilled
   override val UserAvatarFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.UserAvatarFilledAlt
-
+    get() = dev.tireless.icons.carbon.person.user.UserAvatarFilledAlt
   override val UserCertification: ImageVector
-    get() = dev.tireless.icons.carbon.UserCertification
-
+    get() = dev.tireless.icons.carbon.person.user.UserCertification
   override val UserData: ImageVector
-    get() = dev.tireless.icons.carbon.UserData
-
+    get() = dev.tireless.icons.carbon.person.user.UserData
   override val UserFavorite: ImageVector
-    get() = dev.tireless.icons.carbon.UserFavorite
-
+    get() = dev.tireless.icons.carbon.person.user.UserFavorite
   override val UserFavoriteAlt: ImageVector
-    get() = dev.tireless.icons.carbon.UserFavoriteAlt
-
+    get() = dev.tireless.icons.carbon.person.user.UserFavoriteAlt
   override val UserFavoriteAltFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UserFavoriteAltFilled
-
+    get() = dev.tireless.icons.carbon.person.user.UserFavoriteAltFilled
   override val UserFeedback: ImageVector
-    get() = dev.tireless.icons.carbon.UserFeedback
-
+    get() = dev.tireless.icons.carbon.person.user.UserFeedback
   override val UserFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UserFilled
-
+    get() = dev.tireless.icons.carbon.person.user.UserFilled
   override val UserFollow: ImageVector
-    get() = dev.tireless.icons.carbon.UserFollow
-
+    get() = dev.tireless.icons.carbon.person.user.UserFollow
   override val UserIdentification: ImageVector
-    get() = dev.tireless.icons.carbon.UserIdentification
-
+    get() = dev.tireless.icons.carbon.person.user.UserIdentification
   override val UserMilitary: ImageVector
-    get() = dev.tireless.icons.carbon.UserMilitary
-
+    get() = dev.tireless.icons.carbon.person.user.UserMilitary
+  override val UserMinus: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserMinus
   override val UserMultiple: ImageVector
-    get() = dev.tireless.icons.carbon.UserMultiple
-
+    get() = dev.tireless.icons.carbon.person.user.UserMultiple
   override val UserOnline: ImageVector
-    get() = dev.tireless.icons.carbon.UserOnline
-
+    get() = dev.tireless.icons.carbon.person.user.UserOnline
   override val UserProfile: ImageVector
-    get() = dev.tireless.icons.carbon.UserProfile
-
-  override val UserRole: ImageVector
-    get() = dev.tireless.icons.carbon.UserRole
-
-  override val UserService: ImageVector
-    get() = dev.tireless.icons.carbon.UserService
-
-  override val UserServiceDesk: ImageVector
-    get() = dev.tireless.icons.carbon.UserServiceDesk
-
-  override val UserSettings: ImageVector
-    get() = dev.tireless.icons.carbon.UserSettings
-
-  override val UserSimulation: ImageVector
-    get() = dev.tireless.icons.carbon.UserSimulation
-
-  override val UserSpeaker: ImageVector
-    get() = dev.tireless.icons.carbon.UserSpeaker
-
-  override val UserSponsor: ImageVector
-    get() = dev.tireless.icons.carbon.UserSponsor
-
-  override val UserXRay: ImageVector
-    get() = dev.tireless.icons.carbon.UserXRay
-
+    get() = dev.tireless.icons.carbon.person.user.UserProfile
   override val UserProfileAlt: ImageVector
-    get() = dev.tireless.icons.carbon.UserProfileAlt
-
+    get() = dev.tireless.icons.carbon.person.user.UserProfileAlt
+  override val UserRole: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserRole
+  override val UserService: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserService
+  override val UserServiceDesk: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserServiceDesk
+  override val UserSettings: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserSettings
+  override val UserSimulation: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserSimulation
+  override val UserSpeaker: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserSpeaker
+  override val UserSponsor: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserSponsor
+  override val UserXRay: ImageVector
+    get() = dev.tireless.icons.carbon.person.user.UserXRay
+  override val UtilityExpense: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.UtilityExpense
   override val UvIndex: ImageVector
-    get() = dev.tireless.icons.carbon.UvIndex
-
+    get() = dev.tireless.icons.carbon.planning.weather.UvIndex
   override val UvIndexAlt: ImageVector
-    get() = dev.tireless.icons.carbon.UvIndexAlt
-
+    get() = dev.tireless.icons.carbon.planning.weather.UvIndexAlt
   override val UvIndexFilled: ImageVector
-    get() = dev.tireless.icons.carbon.UvIndexFilled
-
+    get() = dev.tireless.icons.carbon.planning.weather.UvIndexFilled
   override val VPN: ImageVector
-    get() = dev.tireless.icons.carbon.VPN
-
+    get() = dev.tireless.icons.carbon.tools.technology.VPN
   override val ValueVariable: ImageVector
-    get() = dev.tireless.icons.carbon.ValueVariable
-
+    get() = dev.tireless.icons.carbon.organization.data.ValueVariable
   override val ValueVariableAlt: ImageVector
-    get() = dev.tireless.icons.carbon.ValueVariableAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.ValueVariableAlt
   override val Van: ImageVector
-    get() = dev.tireless.icons.carbon.Van
-
+    get() = dev.tireless.icons.carbon.planning.travel.Van
   override val VegetationAsset: ImageVector
-    get() = dev.tireless.icons.carbon.VegetationAsset
-
+    get() = dev.tireless.icons.carbon.planning.weather.VegetationAsset
   override val VegetationEncroachment: ImageVector
-    get() = dev.tireless.icons.carbon.VegetationEncroachment
-
+    get() = dev.tireless.icons.carbon.planning.weather.VegetationEncroachment
   override val VegetationHeight: ImageVector
-    get() = dev.tireless.icons.carbon.VegetationHeight
-
+    get() = dev.tireless.icons.carbon.planning.weather.VegetationHeight
   override val VehicleApi: ImageVector
-    get() = dev.tireless.icons.carbon.VehicleApi
-
+    get() = dev.tireless.icons.carbon.organization.systems.VehicleApi
   override val VehicleConnected: ImageVector
-    get() = dev.tireless.icons.carbon.VehicleConnected
-
+    get() = dev.tireless.icons.carbon.organization.systems.VehicleConnected
   override val VehicleInsights: ImageVector
-    get() = dev.tireless.icons.carbon.VehicleInsights
-
+    get() = dev.tireless.icons.carbon.organization.systems.VehicleInsights
   override val VehicleServices: ImageVector
-    get() = dev.tireless.icons.carbon.VehicleServices
-
+    get() = dev.tireless.icons.carbon.organization.systems.VehicleServices
   override val Version: ImageVector
-    get() = dev.tireless.icons.carbon.Version
-
+    get() = dev.tireless.icons.carbon.organization.file.Version
   override val VersionMajor: ImageVector
-    get() = dev.tireless.icons.carbon.VersionMajor
-
+    get() = dev.tireless.icons.carbon.organization.file.VersionMajor
   override val VersionMinor: ImageVector
-    get() = dev.tireless.icons.carbon.VersionMinor
-
+    get() = dev.tireless.icons.carbon.organization.file.VersionMinor
   override val VersionPatch: ImageVector
-    get() = dev.tireless.icons.carbon.VersionPatch
-
+    get() = dev.tireless.icons.carbon.organization.file.VersionPatch
   override val VerticalFold: ImageVector
-    get() = dev.tireless.icons.carbon.VerticalFold
-
+    get() = dev.tireless.icons.carbon.actions.operations.VerticalFold
   override val VerticalView: ImageVector
-    get() = dev.tireless.icons.carbon.VerticalView
-
+    get() = dev.tireless.icons.carbon.actions.formatting.VerticalView
   override val Video: ImageVector
-    get() = dev.tireless.icons.carbon.Video
-
+    get() = dev.tireless.icons.carbon.actions.toggle.Video
   override val VideoAdd: ImageVector
-    get() = dev.tireless.icons.carbon.VideoAdd
-
+    get() = dev.tireless.icons.carbon.actions.controls.VideoAdd
   override val VideoChat: ImageVector
-    get() = dev.tireless.icons.carbon.VideoChat
-
+    get() = dev.tireless.icons.carbon.actions.controls.VideoChat
   override val VideoFilled: ImageVector
-    get() = dev.tireless.icons.carbon.VideoFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.VideoFilled
   override val VideoOff: ImageVector
-    get() = dev.tireless.icons.carbon.VideoOff
-
+    get() = dev.tireless.icons.carbon.actions.toggle.VideoOff
   override val VideoOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.VideoOffFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.VideoOffFilled
   override val VideoPlayer: ImageVector
-    get() = dev.tireless.icons.carbon.VideoPlayer
-
+    get() = dev.tireless.icons.carbon.actions.controls.VideoPlayer
   override val View: ImageVector
-    get() = dev.tireless.icons.carbon.View
-
+    get() = dev.tireless.icons.carbon.actions.toggle.View
+  override val ViewDefinition: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ViewDefinition
   override val ViewFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ViewFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.ViewFilled
+  override val ViewMatrix: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ViewMatrix
   override val ViewMode1: ImageVector
-    get() = dev.tireless.icons.carbon.ViewMode1
-
+    get() = dev.tireless.icons.carbon.actions.toggle.ViewMode1
   override val ViewMode2: ImageVector
-    get() = dev.tireless.icons.carbon.ViewMode2
-
+    get() = dev.tireless.icons.carbon.actions.toggle.ViewMode2
   override val ViewNext: ImageVector
-    get() = dev.tireless.icons.carbon.ViewNext
-
+    get() = dev.tireless.icons.carbon.actions.operations.ViewNext
   override val ViewOff: ImageVector
-    get() = dev.tireless.icons.carbon.ViewOff
-
+    get() = dev.tireless.icons.carbon.actions.toggle.ViewOff
   override val ViewOffFilled: ImageVector
-    get() = dev.tireless.icons.carbon.ViewOffFilled
-
+    get() = dev.tireless.icons.carbon.actions.toggle.ViewOffFilled
+  override val ViewTable: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.ViewTable
+  override val VintageMac: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.VintageMac
   override val VirtualColumn: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualColumn
-
-  override val VirtualDesktop: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualDesktop
-
-  override val VirtualMachine: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualMachine
-
-  override val VirtualPrivateCloud: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualPrivateCloud
-
+    get() = dev.tireless.icons.carbon.organization.data.VirtualColumn
   override val VirtualColumnKey: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualColumnKey
-
-  override val VirtualPrivateCloudAlt: ImageVector
-    get() = dev.tireless.icons.carbon.VirtualPrivateCloudAlt
-
+    get() = dev.tireless.icons.carbon.organization.data.VirtualColumnKey
+  override val VirtualDesktop: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.VirtualDesktop
+  override val VirtualMachine: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.VirtualMachine
+  override val VirtualPrivateCloud: ImageVector
+    get() = dev.tireless.icons.carbon.organization.data.VirtualPrivateCloud
+  override val VisualInspection: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.VisualInspection
   override val VisualRecognition: ImageVector
-    get() = dev.tireless.icons.carbon.VisualRecognition
-
+    get() = dev.tireless.icons.carbon.organization.data.VisualRecognition
   override val Vlan: ImageVector
-    get() = dev.tireless.icons.carbon.Vlan
-
-  override val VlanIbm: ImageVector
-    get() = dev.tireless.icons.carbon.VlanIbm
-
+    get() = dev.tireless.icons.carbon.organization.systems.Vlan
   override val VmdkDisk: ImageVector
-    get() = dev.tireless.icons.carbon.VmdkDisk
-
+    get() = dev.tireless.icons.carbon.organization.data.VmdkDisk
   override val VoiceActivate: ImageVector
-    get() = dev.tireless.icons.carbon.VoiceActivate
-
+    get() = dev.tireless.icons.carbon.person.user.VoiceActivate
+  override val VoiceMode: ImageVector
+    get() = dev.tireless.icons.carbon.enterprise.ai.VoiceMode
   override val Voicemail: ImageVector
-    get() = dev.tireless.icons.carbon.Voicemail
-
+    get() = dev.tireless.icons.carbon.tools.technology.Voicemail
   override val VolumeBlockStorage: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeBlockStorage
-
+    get() = dev.tireless.icons.carbon.organization.systems.VolumeBlockStorage
   override val VolumeDown: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeDown
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeDown
   override val VolumeDownAlt: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeDownAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeDownAlt
   override val VolumeDownFilled: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeDownFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeDownFilled
   override val VolumeDownFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeDownFilledAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeDownFilledAlt
   override val VolumeFileStorage: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeFileStorage
-
+    get() = dev.tireless.icons.carbon.organization.systems.VolumeFileStorage
   override val VolumeMute: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeMute
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeMute
   override val VolumeMuteFilled: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeMuteFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeMuteFilled
   override val VolumeObjectStorage: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeObjectStorage
-
+    get() = dev.tireless.icons.carbon.organization.systems.VolumeObjectStorage
   override val VolumeUp: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeUp
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeUp
   override val VolumeUpAlt: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeUpAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeUpAlt
   override val VolumeUpFilled: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeUpFilled
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeUpFilled
   override val VolumeUpFilledAlt: ImageVector
-    get() = dev.tireless.icons.carbon.VolumeUpFilledAlt
-
+    get() = dev.tireless.icons.carbon.actions.controls.VolumeUpFilledAlt
   override val VpnConnection: ImageVector
-    get() = dev.tireless.icons.carbon.VpnConnection
-
+    get() = dev.tireless.icons.carbon.organization.systems.VpnConnection
   override val VpnPolicy: ImageVector
-    get() = dev.tireless.icons.carbon.VpnPolicy
-
+    get() = dev.tireless.icons.carbon.organization.systems.VpnPolicy
   override val WMV: ImageVector
-    get() = dev.tireless.icons.carbon.WMV
-
+    get() = dev.tireless.icons.carbon.organization.file.WMV
   override val Wallet: ImageVector
-    get() = dev.tireless.icons.carbon.Wallet
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Wallet
   override val Warning: ImageVector
-    get() = dev.tireless.icons.carbon.Warning
-
+    get() = dev.tireless.icons.carbon.organization.status.Warning
   override val WarningAlt: ImageVector
-    get() = dev.tireless.icons.carbon.WarningAlt
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningAlt
   override val WarningAltFilled: ImageVector
-    get() = dev.tireless.icons.carbon.WarningAltFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningAltFilled
   override val WarningAltInverted: ImageVector
-    get() = dev.tireless.icons.carbon.WarningAltInverted
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningAltInverted
   override val WarningAltInvertedFilled: ImageVector
-    get() = dev.tireless.icons.carbon.WarningAltInvertedFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningAltInvertedFilled
   override val WarningDiamond: ImageVector
-    get() = dev.tireless.icons.carbon.WarningDiamond
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningDiamond
+  override val WarningDiamondFill: ImageVector
+    get() = dev.tireless.icons.carbon.organization.status.WarningDiamondFill
   override val WarningFilled: ImageVector
-    get() = dev.tireless.icons.carbon.WarningFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningFilled
   override val WarningHex: ImageVector
-    get() = dev.tireless.icons.carbon.WarningHex
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningHex
   override val WarningHexFilled: ImageVector
-    get() = dev.tireless.icons.carbon.WarningHexFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningHexFilled
   override val WarningMultiple: ImageVector
-    get() = dev.tireless.icons.carbon.WarningMultiple
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningMultiple
   override val WarningOther: ImageVector
-    get() = dev.tireless.icons.carbon.WarningOther
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningOther
   override val WarningSquare: ImageVector
-    get() = dev.tireless.icons.carbon.WarningSquare
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningSquare
   override val WarningSquareFilled: ImageVector
-    get() = dev.tireless.icons.carbon.WarningSquareFilled
-
+    get() = dev.tireless.icons.carbon.organization.status.WarningSquareFilled
   override val Watch: ImageVector
-    get() = dev.tireless.icons.carbon.Watch
-
-  override val Watson: ImageVector
-    get() = dev.tireless.icons.carbon.Watson
-
-  override val WatsonMachineLearning: ImageVector
-    get() = dev.tireless.icons.carbon.WatsonMachineLearning
-
-  override val Watsonx: ImageVector
-    get() = dev.tireless.icons.carbon.Watsonx
-
-  override val WatsonxAi: ImageVector
-    get() = dev.tireless.icons.carbon.WatsonxAi
-
-  override val WatsonxData: ImageVector
-    get() = dev.tireless.icons.carbon.WatsonxData
-
-  override val WatsonxGovernance: ImageVector
-    get() = dev.tireless.icons.carbon.WatsonxGovernance
-
+    get() = dev.tireless.icons.carbon.tools.technology.Watch
   override val WaveDirection: ImageVector
-    get() = dev.tireless.icons.carbon.WaveDirection
-
+    get() = dev.tireless.icons.carbon.planning.weather.WaveDirection
   override val WaveHeight: ImageVector
-    get() = dev.tireless.icons.carbon.WaveHeight
-
+    get() = dev.tireless.icons.carbon.planning.weather.WaveHeight
   override val WavePeriod: ImageVector
-    get() = dev.tireless.icons.carbon.WavePeriod
-
+    get() = dev.tireless.icons.carbon.planning.weather.WavePeriod
   override val Waveform: ImageVector
-    get() = dev.tireless.icons.carbon.Waveform
-
-  override val WeatherStation: ImageVector
-    get() = dev.tireless.icons.carbon.WeatherStation
-
+    get() = dev.tireless.icons.carbon.tools.technology.Waveform
   override val WeatherFrontCold: ImageVector
-    get() = dev.tireless.icons.carbon.WeatherFrontCold
-
+    get() = dev.tireless.icons.carbon.planning.weather.WeatherFrontCold
   override val WeatherFrontStationary: ImageVector
-    get() = dev.tireless.icons.carbon.WeatherFrontStationary
-
+    get() = dev.tireless.icons.carbon.planning.weather.WeatherFrontStationary
   override val WeatherFrontWarm: ImageVector
-    get() = dev.tireless.icons.carbon.WeatherFrontWarm
-
-  override val Webhook: ImageVector
-    get() = dev.tireless.icons.carbon.Webhook
-
+    get() = dev.tireless.icons.carbon.planning.weather.WeatherFrontWarm
+  override val WeatherStation: ImageVector
+    get() = dev.tireless.icons.carbon.planning.weather.WeatherStation
   override val WebServicesCluster: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesCluster
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesCluster
   override val WebServicesContainer: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesContainer
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesContainer
   override val WebServicesDefinition: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesDefinition
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesDefinition
   override val WebServicesService: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesService
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesService
   override val WebServicesTask: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesTask
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesTask
   override val WebServicesTaskDefinitionVersion: ImageVector
-    get() = dev.tireless.icons.carbon.WebServicesTaskDefinitionVersion
-
+    get() = dev.tireless.icons.carbon.tools.technology.WebServicesTaskDefinitionVersion
+  override val Webhook: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.Webhook
   override val Websheet: ImageVector
-    get() = dev.tireless.icons.carbon.Websheet
-
+    get() = dev.tireless.icons.carbon.organization.file.Websheet
   override val Wheat: ImageVector
-    get() = dev.tireless.icons.carbon.Wheat
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.Wheat
   override val WhileLoop: ImageVector
-    get() = dev.tireless.icons.carbon.WhileLoop
-
+    get() = dev.tireless.icons.carbon.organization.systems.WhileLoop
   override val WhitePaper: ImageVector
-    get() = dev.tireless.icons.carbon.WhitePaper
-
+    get() = dev.tireless.icons.carbon.organization.file.WhitePaper
   override val Wifi: ImageVector
-    get() = dev.tireless.icons.carbon.Wifi
-
+    get() = dev.tireless.icons.carbon.tools.technology.Wifi
   override val WifiBridge: ImageVector
-    get() = dev.tireless.icons.carbon.WifiBridge
-
-  override val WifiController: ImageVector
-    get() = dev.tireless.icons.carbon.WifiController
-
-  override val WifiNotSecure: ImageVector
-    get() = dev.tireless.icons.carbon.WifiNotSecure
-
-  override val WifiOff: ImageVector
-    get() = dev.tireless.icons.carbon.WifiOff
-
-  override val WifiSecure: ImageVector
-    get() = dev.tireless.icons.carbon.WifiSecure
-
+    get() = dev.tireless.icons.carbon.organization.systems.WifiBridge
   override val WifiBridgeAlt: ImageVector
-    get() = dev.tireless.icons.carbon.WifiBridgeAlt
-
+    get() = dev.tireless.icons.carbon.organization.systems.WifiBridgeAlt
+  override val WifiController: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.WifiController
+  override val WifiNotSecure: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.WifiNotSecure
+  override val WifiOff: ImageVector
+    get() = dev.tireless.icons.carbon.tools.technology.WifiOff
+  override val WifiSecure: ImageVector
+    get() = dev.tireless.icons.carbon.organization.systems.WifiSecure
   override val Wikis: ImageVector
-    get() = dev.tireless.icons.carbon.Wikis
-
+    get() = dev.tireless.icons.carbon.tools.technology.Wikis
   override val WindGusts: ImageVector
-    get() = dev.tireless.icons.carbon.WindGusts
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindGusts
   override val WindPower: ImageVector
-    get() = dev.tireless.icons.carbon.WindPower
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindPower
   override val WindStream: ImageVector
-    get() = dev.tireless.icons.carbon.WindStream
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindStream
   override val Windy: ImageVector
-    get() = dev.tireless.icons.carbon.Windy
-
+    get() = dev.tireless.icons.carbon.planning.weather.Windy
   override val WindyDust: ImageVector
-    get() = dev.tireless.icons.carbon.WindyDust
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindyDust
   override val WindySnow: ImageVector
-    get() = dev.tireless.icons.carbon.WindySnow
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindySnow
   override val WindyStrong: ImageVector
-    get() = dev.tireless.icons.carbon.WindyStrong
-
+    get() = dev.tireless.icons.carbon.planning.weather.WindyStrong
   override val WinterWarning: ImageVector
-    get() = dev.tireless.icons.carbon.WinterWarning
-
+    get() = dev.tireless.icons.carbon.planning.weather.WinterWarning
   override val WintryMix: ImageVector
-    get() = dev.tireless.icons.carbon.WintryMix
-
+    get() = dev.tireless.icons.carbon.planning.weather.WintryMix
   override val WirelessCheckout: ImageVector
-    get() = dev.tireless.icons.carbon.WirelessCheckout
-
+    get() = dev.tireless.icons.carbon.enterprise.commerce.WirelessCheckout
   override val WordCloud: ImageVector
-    get() = dev.tireless.icons.carbon.WordCloud
-
+    get() = dev.tireless.icons.carbon.organization.data.WordCloud
   override val WorkflowAutomation: ImageVector
-    get() = dev.tireless.icons.carbon.WorkflowAutomation
-
+    get() = dev.tireless.icons.carbon.organization.systems.WorkflowAutomation
   override val Workspace: ImageVector
-    get() = dev.tireless.icons.carbon.Workspace
-
+    get() = dev.tireless.icons.carbon.organization.file.Workspace
   override val WorkspaceImport: ImageVector
-    get() = dev.tireless.icons.carbon.WorkspaceImport
-
+    get() = dev.tireless.icons.carbon.actions.operations.WorkspaceImport
   override val Worship: ImageVector
-    get() = dev.tireless.icons.carbon.Worship
-
+    get() = dev.tireless.icons.carbon.planning.travel.Worship
   override val WorshipChristian: ImageVector
-    get() = dev.tireless.icons.carbon.WorshipChristian
-
+    get() = dev.tireless.icons.carbon.planning.travel.WorshipChristian
   override val WorshipJewish: ImageVector
-    get() = dev.tireless.icons.carbon.WorshipJewish
-
+    get() = dev.tireless.icons.carbon.planning.travel.WorshipJewish
   override val WorshipMuslim: ImageVector
-    get() = dev.tireless.icons.carbon.WorshipMuslim
-
+    get() = dev.tireless.icons.carbon.planning.travel.WorshipMuslim
   override val XAxis: ImageVector
-    get() = dev.tireless.icons.carbon.XAxis
-
+    get() = dev.tireless.icons.carbon.actions.operations.XAxis
   override val XLS: ImageVector
-    get() = dev.tireless.icons.carbon.XLS
-
+    get() = dev.tireless.icons.carbon.organization.file.XLS
   override val XML: ImageVector
-    get() = dev.tireless.icons.carbon.XML
-
+    get() = dev.tireless.icons.carbon.organization.file.XML
   override val YAxis: ImageVector
-    get() = dev.tireless.icons.carbon.YAxis
-
+    get() = dev.tireless.icons.carbon.actions.operations.YAxis
   override val ZAxis: ImageVector
-    get() = dev.tireless.icons.carbon.ZAxis
-
-  override val ZHyperLink: ImageVector
-    get() = dev.tireless.icons.carbon.ZHyperLink
-
+    get() = dev.tireless.icons.carbon.actions.operations.ZAxis
   override val ZIP: ImageVector
-    get() = dev.tireless.icons.carbon.ZIP
-
-  override val ZLpar: ImageVector
-    get() = dev.tireless.icons.carbon.ZLpar
-
-  override val ZSystems: ImageVector
-    get() = dev.tireless.icons.carbon.ZSystems
-
+    get() = dev.tireless.icons.carbon.organization.file.ZIP
   override val ZIPReference: ImageVector
-    get() = dev.tireless.icons.carbon.ZIPReference
-
+    get() = dev.tireless.icons.carbon.organization.file.ZIPReference
   override val ZoomArea: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomArea
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomArea
   override val ZoomFit: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomFit
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomFit
   override val ZoomIn: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomIn
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomIn
   override val ZoomInArea: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomInArea
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomInArea
   override val ZoomOut: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomOut
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomOut
   override val ZoomOutArea: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomOutArea
-
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomOutArea
   override val ZoomReset: ImageVector
-    get() = dev.tireless.icons.carbon.ZoomReset
-
-  override val Zos: ImageVector
-    get() = dev.tireless.icons.carbon.Zos
-
-  override val ZosSysplex: ImageVector
-    get() = dev.tireless.icons.carbon.ZosSysplex
+    get() = dev.tireless.icons.carbon.actions.navigation.ZoomReset
 
   override val entries: Map<String, ImageVector> by lazy {
     mapOf(
-      "FourK" to FourK,
-      "FourKFilled" to FourKFilled,
-      "AI" to AI,
+      "API1" to API1,
       "AcceptActionUsage" to AcceptActionUsage,
       "Accessibility" to Accessibility,
       "AccessibilityAlt" to AccessibilityAlt,
@@ -8908,6 +7145,8 @@ internal object DefaultIconPack : IconPack {
       "ActionDefinition" to ActionDefinition,
       "ActionUsage" to ActionUsage,
       "Activity" to Activity,
+      "ActivityTask" to ActivityTask,
+      "AdapterNotification" to AdapterNotification,
       "Add" to Add,
       "AddAlt" to AddAlt,
       "AddChildNode" to AddChildNode,
@@ -8915,18 +7154,21 @@ internal object DefaultIconPack : IconPack {
       "AddFilled" to AddFilled,
       "AddLarge" to AddLarge,
       "AddParentNode" to AddParentNode,
+      "AddServer" to AddServer,
       "AggregatorCountRows" to AggregatorCountRows,
       "AggregatorRecalculation" to AggregatorRecalculation,
       "AgricultureAnalytics" to AgricultureAnalytics,
+      "AiAgent" to AiAgent,
+      "AiAgentDetached" to AiAgentDetached,
       "AiBusinessImpactAssessment" to AiBusinessImpactAssessment,
-      "AiFinancialSustainabilityCheck" to AiFinancialSustainabilityCheck,
       "AiGenerate" to AiGenerate,
-      "AiLabel" to AiLabel,
-      "AiLaunch" to AiLaunch,
-      "AiRecommend" to AiRecommend,
       "AiGovernanceLifecycle" to AiGovernanceLifecycle,
       "AiGovernanceTracked" to AiGovernanceTracked,
       "AiGovernanceUntracked" to AiGovernanceUntracked,
+      "AiLabel" to AiLabel,
+      "AiLaunch" to AiLaunch,
+      "AiObservability" to AiObservability,
+      "AiRecommend" to AiRecommend,
       "AirlineDigitalGate" to AirlineDigitalGate,
       "AirlineManageGates" to AirlineManageGates,
       "AirlinePassengerCare" to AirlinePassengerCare,
@@ -8939,12 +7181,6 @@ internal object DefaultIconPack : IconPack {
       "Alarm" to Alarm,
       "AlarmAdd" to AlarmAdd,
       "AlarmSubtract" to AlarmSubtract,
-      "AlignHorizontalCenter" to AlignHorizontalCenter,
-      "AlignHorizontalLeft" to AlignHorizontalLeft,
-      "AlignHorizontalRight" to AlignHorizontalRight,
-      "AlignVerticalBottom" to AlignVerticalBottom,
-      "AlignVerticalCenter" to AlignVerticalCenter,
-      "AlignVerticalTop" to AlignVerticalTop,
       "AlignBoxBottomCenter" to AlignBoxBottomCenter,
       "AlignBoxBottomLeft" to AlignBoxBottomLeft,
       "AlignBoxBottomRight" to AlignBoxBottomRight,
@@ -8954,13 +7190,18 @@ internal object DefaultIconPack : IconPack {
       "AlignBoxTopCenter" to AlignBoxTopCenter,
       "AlignBoxTopLeft" to AlignBoxTopLeft,
       "AlignBoxTopRight" to AlignBoxTopRight,
+      "AlignHorizontalCenter" to AlignHorizontalCenter,
+      "AlignHorizontalLeft" to AlignHorizontalLeft,
+      "AlignHorizontalRight" to AlignHorizontalRight,
+      "AlignVerticalBottom" to AlignVerticalBottom,
+      "AlignVerticalCenter" to AlignVerticalCenter,
+      "AlignVerticalTop" to AlignVerticalTop,
       "Analytics" to Analytics,
       "AnalyticsCustom" to AnalyticsCustom,
       "AnalyticsReference" to AnalyticsReference,
       "Anchor" to Anchor,
       "Aperture" to Aperture,
       "Api" to Api,
-      "API1" to API1,
       "ApiKey" to ApiKey,
       "App" to App,
       "AppConnectivity" to AppConnectivity,
@@ -8974,6 +7215,8 @@ internal object DefaultIconPack : IconPack {
       "Archive" to Archive,
       "Area" to Area,
       "AreaCustom" to AreaCustom,
+      "AreaRangeDashed" to AreaRangeDashed,
+      "AreaRangeSolid" to AreaRangeSolid,
       "ArithmeticMean" to ArithmeticMean,
       "ArithmeticMedian" to ArithmeticMedian,
       "Arrange" to Arrange,
@@ -8981,10 +7224,15 @@ internal object DefaultIconPack : IconPack {
       "ArrangeVertical" to ArrangeVertical,
       "Array" to Array,
       "ArrayBooleans" to ArrayBooleans,
+      "ArrayDateTime" to ArrayDateTime,
       "ArrayDates" to ArrayDates,
+      "ArrayDecimal" to ArrayDecimal,
+      "ArrayFiles" to ArrayFiles,
       "ArrayNumbers" to ArrayNumbers,
       "ArrayObjects" to ArrayObjects,
       "ArrayStrings" to ArrayStrings,
+      "ArrayTime" to ArrayTime,
+      "ArrayUsers" to ArrayUsers,
       "Arrival" to Arrival,
       "ArrowDown" to ArrowDown,
       "ArrowDownLeft" to ArrowDownLeft,
@@ -8999,12 +7247,14 @@ internal object DefaultIconPack : IconPack {
       "ArrowsVertical" to ArrowsVertical,
       "Asleep" to Asleep,
       "AsleepFilled" to AsleepFilled,
+      "Asm" to Asm,
       "Assembly" to Assembly,
       "AssemblyCluster" to AssemblyCluster,
       "AssemblyReference" to AssemblyReference,
       "Asset" to Asset,
       "AssetConfirm" to AssetConfirm,
       "AssetDigitalTwin" to AssetDigitalTwin,
+      "AssetEdit" to AssetEdit,
       "AssetMovement" to AssetMovement,
       "AssetView" to AssetView,
       "AssignmentActionUsage" to AssignmentActionUsage,
@@ -9022,6 +7272,7 @@ internal object DefaultIconPack : IconPack {
       "Awake" to Awake,
       "Badge" to Badge,
       "BaggageClaim" to BaggageClaim,
+      "BankVault" to BankVault,
       "Bar" to Bar,
       "Barcode" to Barcode,
       "BareMetalServer" to BareMetalServer,
@@ -9041,17 +7292,17 @@ internal object DefaultIconPack : IconPack {
       "BatteryLow" to BatteryLow,
       "BatteryQuarter" to BatteryQuarter,
       "BatteryWarning" to BatteryWarning,
-      "Bee" to Bee,
-      "BeeBat" to BeeBat,
+      "Beacon" to Beacon,
       "Beta" to Beta,
       "Bicycle" to Bicycle,
       "Binding01" to Binding01,
       "Binding02" to Binding02,
+      "BindingConnector" to BindingConnector,
       "Binoculars" to Binoculars,
       "BlandAltmanPlot" to BlandAltmanPlot,
       "BlockStorage" to BlockStorage,
-      "Blockchain" to Blockchain,
       "BlockStorageAlt" to BlockStorageAlt,
+      "Blockchain" to Blockchain,
       "Blog" to Blog,
       "Bluetooth" to Bluetooth,
       "BluetoothOff" to BluetoothOff,
@@ -9085,16 +7336,28 @@ internal object DefaultIconPack : IconPack {
       "BoxMedium" to BoxMedium,
       "BoxPlot" to BoxPlot,
       "BoxSmall" to BoxSmall,
+      "BpmnCompensationFill" to BpmnCompensationFill,
+      "BpmnCompensationOutline" to BpmnCompensationOutline,
+      "BpmnConditionalFill" to BpmnConditionalFill,
+      "BpmnConditionalOutline" to BpmnConditionalOutline,
+      "BpmnErrorFill" to BpmnErrorFill,
+      "BpmnErrorOutline" to BpmnErrorOutline,
+      "BpmnEscalationFill" to BpmnEscalationFill,
+      "BpmnEscalationOutline" to BpmnEscalationOutline,
+      "BpmnLinkFill" to BpmnLinkFill,
+      "BpmnLinkOutline" to BpmnLinkOutline,
+      "Brainstorm" to Brainstorm,
+      "BrainstormFilled" to BrainstormFilled,
       "Branch" to Branch,
       "BreakingChange" to BreakingChange,
       "BrightnessContrast" to BrightnessContrast,
       "BringForward" to BringForward,
       "BringToFront" to BringToFront,
-      "BsamQsamZedc" to BsamQsamZedc,
       "BuildImage" to BuildImage,
       "BuildRun" to BuildRun,
       "BuildTool" to BuildTool,
       "Building" to Building,
+      "BuildingElectrical" to BuildingElectrical,
       "BuildingInsights1" to BuildingInsights1,
       "BuildingInsights2" to BuildingInsights2,
       "BuildingInsights3" to BuildingInsights3,
@@ -9105,13 +7368,16 @@ internal object DefaultIconPack : IconPack {
       "BusinessProcesses" to BusinessProcesses,
       "ButtonCentered" to ButtonCentered,
       "ButtonFlushLeft" to ButtonFlushLeft,
+      "C" to C,
       "CAD" to CAD,
       "CDA" to CDA,
+      "CPlusPlus" to CPlusPlus,
       "CSV" to CSV,
       "CabinCare" to CabinCare,
       "CabinCareAlert" to CabinCareAlert,
       "CabinCareAlt" to CabinCareAlt,
       "Cafe" to Cafe,
+      "CafeAlt" to CafeAlt,
       "Calculation" to Calculation,
       "CalculationAlt" to CalculationAlt,
       "Calculator" to Calculator,
@@ -9133,12 +7399,6 @@ internal object DefaultIconPack : IconPack {
       "CarFront" to CarFront,
       "Carbon" to Carbon,
       "CarbonAccounting" to CarbonAccounting,
-      "CarbonForAEM" to CarbonForAEM,
-      "CarbonForIbmDotcom" to CarbonForIbmDotcom,
-      "CarbonForIbmProduct" to CarbonForIbmProduct,
-      "CarbonForMobile" to CarbonForMobile,
-      "CarbonForSalesforce" to CarbonForSalesforce,
-      "CarbonUiBuilder" to CarbonUiBuilder,
       "CaretDown" to CaretDown,
       "CaretLeft" to CaretLeft,
       "CaretRight" to CaretRight,
@@ -9150,6 +7410,7 @@ internal object DefaultIconPack : IconPack {
       "CarouselVertical" to CarouselVertical,
       "Catalog" to Catalog,
       "CatalogPublish" to CatalogPublish,
+      "CategoricalPalette" to CategoricalPalette,
       "Categories" to Categories,
       "Category" to Category,
       "CategoryAdd" to CategoryAdd,
@@ -9158,6 +7419,7 @@ internal object DefaultIconPack : IconPack {
       "CategoryNewEach" to CategoryNewEach,
       "Caution" to Caution,
       "CautionInverted" to CautionInverted,
+      "Cbl" to Cbl,
       "CellTower" to CellTower,
       "CenterCircle" to CenterCircle,
       "CenterSquare" to CenterSquare,
@@ -9165,6 +7427,7 @@ internal object DefaultIconPack : IconPack {
       "Certificate" to Certificate,
       "CertificateCheck" to CertificateCheck,
       "ChangeCatalog" to ChangeCatalog,
+      "ChangeCircle" to ChangeCircle,
       "Channels" to Channels,
       "CharacterDecimal" to CharacterDecimal,
       "CharacterFraction" to CharacterFraction,
@@ -9198,6 +7461,7 @@ internal object DefaultIconPack : IconPack {
       "ChartCombo" to ChartCombo,
       "ChartComboStacked" to ChartComboStacked,
       "ChartCustom" to ChartCustom,
+      "ChartDonut" to ChartDonut,
       "ChartDualYAxis" to ChartDualYAxis,
       "ChartErrorBar" to ChartErrorBar,
       "ChartErrorBarAlt" to ChartErrorBarAlt,
@@ -9208,6 +7472,7 @@ internal object DefaultIconPack : IconPack {
       "ChartLineData" to ChartLineData,
       "ChartLineSmooth" to ChartLineSmooth,
       "ChartLogisticRegression" to ChartLogisticRegression,
+      "ChartLollipop" to ChartLollipop,
       "ChartMarimekko" to ChartMarimekko,
       "ChartMaximum" to ChartMaximum,
       "ChartMedian" to ChartMedian,
@@ -9216,6 +7481,7 @@ internal object DefaultIconPack : IconPack {
       "ChartMultitype" to ChartMultitype,
       "ChartNetwork" to ChartNetwork,
       "ChartParallel" to ChartParallel,
+      "ChartPerformance" to ChartPerformance,
       "ChartPie" to ChartPie,
       "ChartPlanningWaterfall" to ChartPlanningWaterfall,
       "ChartPoint" to ChartPoint,
@@ -9231,8 +7497,8 @@ internal object DefaultIconPack : IconPack {
       "ChartStacked" to ChartStacked,
       "ChartStepper" to ChartStepper,
       "ChartSunburst" to ChartSunburst,
-      "ChartTreemap" to ChartTreemap,
       "ChartTSne" to ChartTSne,
+      "ChartTreemap" to ChartTreemap,
       "ChartVennDiagram" to ChartVennDiagram,
       "ChartViolinPlot" to ChartViolinPlot,
       "ChartWaterfall" to ChartWaterfall,
@@ -9248,6 +7514,7 @@ internal object DefaultIconPack : IconPack {
       "CheckboxIndeterminate" to CheckboxIndeterminate,
       "CheckboxIndeterminateFilled" to CheckboxIndeterminateFilled,
       "Checkmark" to Checkmark,
+      "CheckmarkDouble" to CheckmarkDouble,
       "CheckmarkFilled" to CheckmarkFilled,
       "CheckmarkFilledError" to CheckmarkFilledError,
       "CheckmarkFilledWarning" to CheckmarkFilledWarning,
@@ -9271,20 +7538,6 @@ internal object DefaultIconPack : IconPack {
       "Choices" to Choices,
       "ChooseItem" to ChooseItem,
       "ChoroplethMap" to ChoroplethMap,
-      "CicsCmas" to CicsCmas,
-      "CicsDb2Connection" to CicsDb2Connection,
-      "CicsExplorer" to CicsExplorer,
-      "CicsProgram" to CicsProgram,
-      "CicsRegion" to CicsRegion,
-      "CicsSit" to CicsSit,
-      "CicsSitOverrides" to CicsSitOverrides,
-      "CicsSystemGroup" to CicsSystemGroup,
-      "CicsTransactionServerZos" to CicsTransactionServerZos,
-      "CicsWuiRegion" to CicsWuiRegion,
-      "Cicsplex" to Cicsplex,
-      "CicsRegionAlt" to CicsRegionAlt,
-      "CicsRegionRouting" to CicsRegionRouting,
-      "CicsRegionTarget" to CicsRegionTarget,
       "CircleDash" to CircleDash,
       "CircleFill" to CircleFill,
       "CircleFilled" to CircleFilled,
@@ -9294,6 +7547,7 @@ internal object DefaultIconPack : IconPack {
       "CircleStroke" to CircleStroke,
       "ClassicBatch" to ClassicBatch,
       "Classification" to Classification,
+      "ClassificationGroups" to ClassificationGroups,
       "ClassifierLanguage" to ClassifierLanguage,
       "Clean" to Clean,
       "Close" to Close,
@@ -9305,24 +7559,20 @@ internal object DefaultIconPack : IconPack {
       "ClosedCaptionFilled" to ClosedCaptionFilled,
       "Cloud" to Cloud,
       "CloudAlerting" to CloudAlerting,
-      "CloudApp" to CloudApp,
       "CloudAuditing" to CloudAuditing,
       "CloudCeiling" to CloudCeiling,
       "CloudDataOps" to CloudDataOps,
       "CloudDownload" to CloudDownload,
+      "CloudFoundry1" to CloudFoundry1,
+      "CloudFoundry2" to CloudFoundry2,
+      "CloudInfraMigration" to CloudInfraMigration,
       "CloudLogging" to CloudLogging,
       "CloudMonitoring" to CloudMonitoring,
       "CloudOffline" to CloudOffline,
       "CloudRegistry" to CloudRegistry,
-      "CloudSatellite" to CloudSatellite,
       "CloudServiceManagement" to CloudServiceManagement,
       "CloudServices" to CloudServices,
       "CloudUpload" to CloudUpload,
-      "CloudFoundry1" to CloudFoundry1,
-      "CloudFoundry2" to CloudFoundry2,
-      "CloudSatelliteConfig" to CloudSatelliteConfig,
-      "CloudSatelliteLink" to CloudSatelliteLink,
-      "CloudSatelliteServices" to CloudSatelliteServices,
       "Cloudy" to Cloudy,
       "Code" to Code,
       "CodeBlock" to CodeBlock,
@@ -9333,7 +7583,11 @@ internal object DefaultIconPack : IconPack {
       "Collaborate" to Collaborate,
       "CollapseAll" to CollapseAll,
       "CollapseCategories" to CollapseCategories,
+      "CollapseStripe" to CollapseStripe,
+      "CollapseTitle" to CollapseTitle,
+      "CollapseTitle2" to CollapseTitle2,
       "ColorPalette" to ColorPalette,
+      "ColorPicker" to ColorPicker,
       "ColorSwitch" to ColorSwitch,
       "Column" to Column,
       "ColumnDelete" to ColumnDelete,
@@ -9353,25 +7607,27 @@ internal object DefaultIconPack : IconPack {
       "ConnectReference" to ConnectReference,
       "ConnectSource" to ConnectSource,
       "ConnectTarget" to ConnectTarget,
+      "Connection" to Connection,
+      "ConnectionFlowUsage" to ConnectionFlowUsage,
       "ConnectionReceive" to ConnectionReceive,
       "ConnectionSend" to ConnectionSend,
       "ConnectionSignal" to ConnectionSignal,
+      "ConnectionSignalAlt" to ConnectionSignalAlt,
+      "ConnectionSignalOff" to ConnectionSignalOff,
       "ConnectionTwoWay" to ConnectionTwoWay,
       "ConnectionUsage" to ConnectionUsage,
-      "ConnectionFlowUsage" to ConnectionFlowUsage,
-      "ConnectionSignalOff" to ConnectionSignalOff,
       "Constraint" to Constraint,
       "Construction" to Construction,
       "ContainerEngine" to ContainerEngine,
       "ContainerImage" to ContainerImage,
+      "ContainerImagePull" to ContainerImagePull,
+      "ContainerImagePush" to ContainerImagePush,
+      "ContainerImagePushPull" to ContainerImagePushPull,
       "ContainerRegistry" to ContainerRegistry,
       "ContainerRuntime" to ContainerRuntime,
       "ContainerRuntimeMonitor" to ContainerRuntimeMonitor,
       "ContainerServices" to ContainerServices,
       "ContainerSoftware" to ContainerSoftware,
-      "ContainerImagePull" to ContainerImagePull,
-      "ContainerImagePush" to ContainerImagePush,
-      "ContainerImagePushPull" to ContainerImagePushPull,
       "ContentDeliveryNetwork" to ContentDeliveryNetwork,
       "ContentView" to ContentView,
       "Continue" to Continue,
@@ -9391,7 +7647,6 @@ internal object DefaultIconPack : IconPack {
       "Cost" to Cost,
       "CostTotal" to CostTotal,
       "Cough" to Cough,
-      "CouplingFacilityEncryption" to CouplingFacilityEncryption,
       "Course" to Course,
       "Covariate" to Covariate,
       "CreateLink" to CreateLink,
@@ -9420,8 +7675,11 @@ internal object DefaultIconPack : IconPack {
       "CurrencyYen" to CurrencyYen,
       "Cursor1" to Cursor1,
       "Cursor2" to Cursor2,
+      "CurvedLineDashed" to CurvedLineDashed,
+      "CurvedLineSolid" to CurvedLineSolid,
       "Customer" to Customer,
       "CustomerService" to CustomerService,
+      "CustomerServiceFilled" to CustomerServiceFilled,
       "Cut" to Cut,
       "CutOut" to CutOut,
       "Cyclist" to Cyclist,
@@ -9432,6 +7690,8 @@ internal object DefaultIconPack : IconPack {
       "Data1" to Data1,
       "Data2" to Data2,
       "DataAccessor" to DataAccessor,
+      "DataAdd" to DataAdd,
+      "DataAlert" to DataAlert,
       "DataAnalytics" to DataAnalytics,
       "DataBackup" to DataBackup,
       "DataBase" to DataBase,
@@ -9445,55 +7705,57 @@ internal object DefaultIconPack : IconPack {
       "DataCollection" to DataCollection,
       "DataConnected" to DataConnected,
       "DataDefinition" to DataDefinition,
+      "DataDictionary" to DataDictionary,
       "DataDiode" to DataDiode,
       "DataEnrichment" to DataEnrichment,
+      "DataEnrichmentAdd" to DataEnrichmentAdd,
       "DataError" to DataError,
       "DataFormat" to DataFormat,
+      "DataGlossary" to DataGlossary,
       "DataPlayer" to DataPlayer,
       "DataQualityDefinition" to DataQualityDefinition,
       "DataReference" to DataReference,
       "DataRefinery" to DataRefinery,
+      "DataRefineryReference" to DataRefineryReference,
       "DataRegular" to DataRegular,
       "DataSet" to DataSet,
       "DataSetEncryption" to DataSetEncryption,
       "DataShare" to DataShare,
       "DataStructured" to DataStructured,
       "DataTable" to DataTable,
+      "DataTableReference" to DataTableReference,
       "DataUnreal" to DataUnreal,
       "DataUnstructured" to DataUnstructured,
       "DataView" to DataView,
       "DataViewAlt" to DataViewAlt,
+      "DataVis1" to DataVis1,
+      "DataVis2" to DataVis2,
+      "DataVis3" to DataVis3,
+      "DataVis4" to DataVis4,
       "DataVolume" to DataVolume,
+      "DataVolumeAlt" to DataVolumeAlt,
+      "DatabaseBackups" to DatabaseBackups,
       "DatabaseDatastax" to DatabaseDatastax,
       "DatabaseElastic" to DatabaseElastic,
       "DatabaseEnterprisedb" to DatabaseEnterprisedb,
-      "DatabaseEnterpriseDb2" to DatabaseEnterpriseDb2,
       "DatabaseEtcd" to DatabaseEtcd,
       "DatabaseMessaging" to DatabaseMessaging,
       "DatabaseMongodb" to DatabaseMongodb,
       "DatabasePostgreSQL" to DatabasePostgreSQL,
       "DatabaseRabbit" to DatabaseRabbit,
       "DatabaseRedis" to DatabaseRedis,
-      "DataEnrichmentAdd" to DataEnrichmentAdd,
-      "DataRefineryReference" to DataRefineryReference,
       "Datastore" to Datastore,
-      "DataTableReference" to DataTableReference,
-      "DataVis1" to DataVis1,
-      "DataVis2" to DataVis2,
-      "DataVis3" to DataVis3,
-      "DataVis4" to DataVis4,
-      "DataVolumeAlt" to DataVolumeAlt,
-      "Db2BufferPool" to Db2BufferPool,
-      "Db2Database" to Db2Database,
-      "Db2DataSharingGroup" to Db2DataSharingGroup,
       "Debug" to Debug,
       "DecisionNode" to DecisionNode,
       "DecisionTree" to DecisionTree,
+      "Decline" to Decline,
+      "Delay" to Delay,
       "Delete" to Delete,
       "Delivery" to Delivery,
       "DeliveryAdd" to DeliveryAdd,
       "DeliveryParcel" to DeliveryParcel,
       "DeliverySettings" to DeliverySettings,
+      "DeliveryTime" to DeliveryTime,
       "DeliveryTruck" to DeliveryTruck,
       "Demo" to Demo,
       "Departure" to Departure,
@@ -9517,14 +7779,12 @@ internal object DefaultIconPack : IconPack {
       "DevicesApps" to DevicesApps,
       "DewPoint" to DewPoint,
       "DewPointFilled" to DewPointFilled,
-      "DfsortIbmZSort" to DfsortIbmZSort,
       "Diagram" to Diagram,
       "DiagramReference" to DiagramReference,
       "DiamondFill" to DiamondFill,
       "DiamondOutline" to DiamondOutline,
       "DiamondSolid" to DiamondSolid,
       "DigitalIdentity" to DigitalIdentity,
-      "DirectLink" to DirectLink,
       "DirectionBearRight01" to DirectionBearRight01,
       "DirectionBearRight01Filled" to DirectionBearRight01Filled,
       "DirectionBearRight02" to DirectionBearRight02,
@@ -9539,6 +7799,10 @@ internal object DefaultIconPack : IconPack {
       "DirectionLoopRightFilled" to DirectionLoopRightFilled,
       "DirectionMerge" to DirectionMerge,
       "DirectionMergeFilled" to DirectionMergeFilled,
+      "DirectionMergeLeft" to DirectionMergeLeft,
+      "DirectionMergeLeftFilled" to DirectionMergeLeftFilled,
+      "DirectionMergeRight" to DirectionMergeRight,
+      "DirectionMergeRightFilled" to DirectionMergeRightFilled,
       "DirectionRight01" to DirectionRight01,
       "DirectionRight01Filled" to DirectionRight01Filled,
       "DirectionRight02" to DirectionRight02,
@@ -9558,6 +7822,7 @@ internal object DefaultIconPack : IconPack {
       "DirectionUTurn" to DirectionUTurn,
       "DirectionUTurnFilled" to DirectionUTurnFilled,
       "DirectoryDomain" to DirectoryDomain,
+      "DisableStep" to DisableStep,
       "DistributeHorizontalCenter" to DistributeHorizontalCenter,
       "DistributeHorizontalLeft" to DistributeHorizontalLeft,
       "DistributeHorizontalRight" to DistributeHorizontalRight,
@@ -9602,9 +7867,11 @@ internal object DefaultIconPack : IconPack {
       "Documentation" to Documentation,
       "DogWalker" to DogWalker,
       "DotMark" to DotMark,
-      "DoubleInteger" to DoubleInteger,
       "DoubleAxisChartBar" to DoubleAxisChartBar,
       "DoubleAxisChartColumn" to DoubleAxisChartColumn,
+      "DoubleChevronLeft" to DoubleChevronLeft,
+      "DoubleChevronRight" to DoubleChevronRight,
+      "DoubleInteger" to DoubleInteger,
       "DownToBottom" to DownToBottom,
       "Download" to Download,
       "Downstream" to Downstream,
@@ -9637,18 +7904,23 @@ internal object DefaultIconPack : IconPack {
       "EdgeCluster" to EdgeCluster,
       "EdgeDevice" to EdgeDevice,
       "EdgeNode" to EdgeNode,
-      "EdgeService" to EdgeService,
       "EdgeNodeAlt" to EdgeNodeAlt,
+      "EdgeService" to EdgeService,
       "Edit" to Edit,
       "EditOff" to EditOff,
-      "EdtLoop" to EdtLoop,
       "Education" to Education,
       "ElementPicker" to ElementPicker,
       "Email" to Email,
       "EmailNew" to EmailNew,
+      "EmailUser" to EmailUser,
+      "Emissions" to Emissions,
       "EmissionsManagement" to EmissionsManagement,
+      "EnableStep" to EnableStep,
       "Encryption" to Encryption,
+      "EndToEndMonitoring" to EndToEndMonitoring,
       "EnergyRenewable" to EnergyRenewable,
+      "EnergyReport" to EnergyReport,
+      "EnergyWaste" to EnergyWaste,
       "Enterprise" to Enterprise,
       "EnumerationDefinition" to EnumerationDefinition,
       "EnumerationUsage" to EnumerationUsage,
@@ -9661,15 +7933,19 @@ internal object DefaultIconPack : IconPack {
       "Event" to Event,
       "EventChange" to EventChange,
       "EventIncident" to EventIncident,
+      "EventNumber" to EventNumber,
       "EventSchedule" to EventSchedule,
       "EventWarning" to EventWarning,
       "Events" to Events,
       "EventsAlt" to EventsAlt,
       "ExamMode" to ExamMode,
       "ExecutableProgram" to ExecutableProgram,
+      "ExecutionHistory" to ExecutionHistory,
       "Exit" to Exit,
       "ExpandAll" to ExpandAll,
       "ExpandCategories" to ExpandCategories,
+      "ExpandScreen" to ExpandScreen,
+      "ExpandScreenFilled" to ExpandScreenFilled,
       "Explore" to Explore,
       "Export" to Export,
       "Extensions" to Extensions,
@@ -9692,20 +7968,28 @@ internal object DefaultIconPack : IconPack {
       "FaceSatisfiedFilled" to FaceSatisfiedFilled,
       "FaceWink" to FaceWink,
       "FaceWinkFilled" to FaceWinkFilled,
+      "FacilityGroup" to FacilityGroup,
+      "FacilityGroupAlternate" to FacilityGroupAlternate,
+      "FacilityGroups" to FacilityGroups,
       "Factor" to Factor,
       "Fade" to Fade,
       "Favorite" to Favorite,
       "FavoriteFilled" to FavoriteFilled,
       "FavoriteHalf" to FavoriteHalf,
       "FeatureMembership" to FeatureMembership,
+      "FeatureMembershipFilled" to FeatureMembershipFilled,
       "FeaturePicker" to FeaturePicker,
       "FeatureTyping" to FeatureTyping,
-      "FeatureMembershipFilled" to FeatureMembershipFilled,
+      "FeedbackDocumentation" to FeedbackDocumentation,
       "FetchUpload" to FetchUpload,
       "FetchUploadCloud" to FetchUploadCloud,
+      "FileChange" to FileChange,
+      "FileDiff" to FileDiff,
       "FileStorage" to FileStorage,
+      "FileX" to FileX,
       "Filter" to Filter,
       "FilterEdit" to FilterEdit,
+      "FilterFilled" to FilterFilled,
       "FilterRemove" to FilterRemove,
       "FilterReset" to FilterReset,
       "Finance" to Finance,
@@ -9735,11 +8019,15 @@ internal object DefaultIconPack : IconPack {
       "FloodWarning" to FloodWarning,
       "Floorplan" to Floorplan,
       "Flow" to Flow,
+      "FlowBranch" to FlowBranch,
+      "FlowConditional" to FlowConditional,
       "FlowConnection" to FlowConnection,
       "FlowData" to FlowData,
       "FlowLogsVpc" to FlowLogsVpc,
+      "FlowMerge" to FlowMerge,
       "FlowModeler" to FlowModeler,
       "FlowModelerReference" to FlowModelerReference,
+      "FlowSequence" to FlowSequence,
       "FlowStream" to FlowStream,
       "FlowStreamReference" to FlowStreamReference,
       "Fog" to Fog,
@@ -9766,10 +8054,13 @@ internal object DefaultIconPack : IconPack {
       "Forward10" to Forward10,
       "Forward30" to Forward30,
       "Forward5" to Forward5,
+      "FourK" to FourK,
+      "FourKFilled" to FourKFilled,
       "Fragile" to Fragile,
       "Fragments" to Fragments,
       "Friendship" to Friendship,
       "FruitBowl" to FruitBowl,
+      "FuelCan" to FuelCan,
       "Function" to Function,
       "Function2" to Function2,
       "FunctionMath" to FunctionMath,
@@ -9780,10 +8071,17 @@ internal object DefaultIconPack : IconPack {
       "GameWireless" to GameWireless,
       "Gamification" to Gamification,
       "GasStation" to GasStation,
+      "GasStationDiesel" to GasStationDiesel,
+      "GasStationEco" to GasStationEco,
       "GasStationFilled" to GasStationFilled,
       "Gateway" to Gateway,
       "GatewayApi" to GatewayApi,
+      "GatewayExclusive" to GatewayExclusive,
+      "GatewayInclusive" to GatewayInclusive,
+      "GatewayInclusiveAlt" to GatewayInclusiveAlt,
       "GatewayMail" to GatewayMail,
+      "GatewayParallel" to GatewayParallel,
+      "GatewayParallelAlt" to GatewayParallelAlt,
       "GatewayPublic" to GatewayPublic,
       "GatewaySecurity" to GatewaySecurity,
       "GatewayUserAccess" to GatewayUserAccess,
@@ -9795,9 +8093,11 @@ internal object DefaultIconPack : IconPack {
       "GenderMale" to GenderMale,
       "GeneratePdf" to GeneratePdf,
       "Gift" to Gift,
+      "GitRepo" to GitRepo,
       "GlobalFilters" to GlobalFilters,
       "GlobalLoanAndTrial" to GlobalLoanAndTrial,
       "Globe" to Globe,
+      "GlobePrivate" to GlobePrivate,
       "Gradient" to Gradient,
       "GraphAggregator" to GraphAggregator,
       "GraphicalDataFlow" to GraphicalDataFlow,
@@ -9806,17 +8106,19 @@ internal object DefaultIconPack : IconPack {
       "GroupAccess" to GroupAccess,
       "GroupAccount" to GroupAccount,
       "GroupObjects" to GroupObjects,
+      "GroupObjectsNew" to GroupObjectsNew,
+      "GroupObjectsSave" to GroupObjectsSave,
       "GroupPresentation" to GroupPresentation,
       "GroupResource" to GroupResource,
       "GroupSecurity" to GroupSecurity,
-      "GroupObjectsNew" to GroupObjectsNew,
-      "GroupObjectsSave" to GroupObjectsSave,
       "Growth" to Growth,
       "Gui" to Gui,
       "GuiManagement" to GuiManagement,
       "HD" to HD,
+      "HDFilled" to HDFilled,
       "HDR" to HDR,
       "HTML" to HTML,
+      "HTMLReference" to HTMLReference,
       "HTTP" to HTTP,
       "Hail" to Hail,
       "Harbor" to Harbor,
@@ -9824,7 +8126,6 @@ internal object DefaultIconPack : IconPack {
       "Hashtag" to Hashtag,
       "Haze" to Haze,
       "HazeNight" to HazeNight,
-      "HDFilled" to HDFilled,
       "Heading" to Heading,
       "Headphones" to Headphones,
       "Headset" to Headset,
@@ -9835,6 +8136,7 @@ internal object DefaultIconPack : IconPack {
       "HeatMap03" to HeatMap03,
       "HeatMapStocks" to HeatMapStocks,
       "Helicopter" to Helicopter,
+      "Helmet" to Helmet,
       "Help" to Help,
       "HelpDesk" to HelpDesk,
       "HelpFilled" to HelpFilled,
@@ -9842,13 +8144,15 @@ internal object DefaultIconPack : IconPack {
       "HexagonSolid" to HexagonSolid,
       "HexagonVerticalOutline" to HexagonVerticalOutline,
       "HexagonVerticalSolid" to HexagonVerticalSolid,
+      "History" to History,
       "Home" to Home,
+      "HorizontalLineDashed" to HorizontalLineDashed,
+      "HorizontalLineSolid" to HorizontalLineSolid,
       "HorizontalView" to HorizontalView,
       "Hospital" to Hospital,
       "HospitalBed" to HospitalBed,
       "Hotel" to Hotel,
       "Hourglass" to Hourglass,
-      "HTMLReference" to HTMLReference,
       "Humidity" to Humidity,
       "HumidityAlt" to HumidityAlt,
       "Hurricane" to Hurricane,
@@ -9856,12 +8160,15 @@ internal object DefaultIconPack : IconPack {
       "HybridNetworkingAlt" to HybridNetworkingAlt,
       "IP" to IP,
       "ISO" to ISO,
+      "ISOFilled" to ISOFilled,
+      "ISOOutline" to ISOOutline,
       "IceAccretion" to IceAccretion,
       "IceVision" to IceVision,
       "IdManagement" to IdManagement,
       "Idea" to Idea,
       "Identification" to Identification,
       "IfAction" to IfAction,
+      "IfElse" to IfElse,
       "Image" to Image,
       "ImageCopy" to ImageCopy,
       "ImageMedical" to ImageMedical,
@@ -9874,6 +8181,8 @@ internal object DefaultIconPack : IconPack {
       "Important" to Important,
       "ImproveRelevance" to ImproveRelevance,
       "InProgress" to InProgress,
+      "InProgressError" to InProgressError,
+      "InProgressWarning" to InProgressWarning,
       "IncidentReporter" to IncidentReporter,
       "Incomplete" to Incomplete,
       "IncompleteCancel" to IncompleteCancel,
@@ -9888,8 +8197,6 @@ internal object DefaultIconPack : IconPack {
       "InformationSquare" to InformationSquare,
       "InformationSquareFilled" to InformationSquareFilled,
       "InfrastructureClassic" to InfrastructureClassic,
-      "InProgressError" to InProgressError,
-      "InProgressWarning" to InProgressWarning,
       "Insert" to Insert,
       "InsertPage" to InsertPage,
       "InsertSyntax" to InsertSyntax,
@@ -9919,12 +8226,13 @@ internal object DefaultIconPack : IconPack {
       "InventoryManagement" to InventoryManagement,
       "IotConnect" to IotConnect,
       "IotPlatform" to IotPlatform,
-      "ISOFilled" to ISOFilled,
-      "ISOOutline" to ISOOutline,
       "ItemDefinition" to ItemDefinition,
       "ItemUsage" to ItemUsage,
       "JPG" to JPG,
       "JSON" to JSON,
+      "JSONReference" to JSONReference,
+      "Java" to Java,
+      "Jcl" to Jcl,
       "JobDaemon" to JobDaemon,
       "JobRun" to JobRun,
       "JoinFull" to JoinFull,
@@ -9937,15 +8245,15 @@ internal object DefaultIconPack : IconPack {
       "JoinRight" to JoinRight,
       "JoinRightOuter" to JoinRightOuter,
       "JsError" to JsError,
-      "JSONReference" to JSONReference,
       "JumpLink" to JumpLink,
       "KEY" to KEY,
       "KeepDry" to KeepDry,
+      "KeyValues" to KeyValues,
       "Keyboard" to Keyboard,
       "KeyboardOff" to KeyboardOff,
+      "Keychain" to Keychain,
       "KioskDevice" to KioskDevice,
       "Kubelet" to Kubelet,
-      "Kubernetes" to Kubernetes,
       "KubernetesControlPlaneNode" to KubernetesControlPlaneNode,
       "KubernetesIpAddress" to KubernetesIpAddress,
       "KubernetesOperator" to KubernetesOperator,
@@ -9997,6 +8305,8 @@ internal object DefaultIconPack : IconPack {
       "Light" to Light,
       "LightFilled" to LightFilled,
       "Lightning" to Lightning,
+      "LineThick" to LineThick,
+      "LineThin" to LineThin,
       "Link" to Link,
       "Linux" to Linux,
       "LinuxAlt" to LinuxAlt,
@@ -10023,6 +8333,7 @@ internal object DefaultIconPack : IconPack {
       "LocationCompanyFilled" to LocationCompanyFilled,
       "LocationCurrent" to LocationCurrent,
       "LocationFilled" to LocationFilled,
+      "LocationGroup" to LocationGroup,
       "LocationHazard" to LocationHazard,
       "LocationHazardFilled" to LocationHazardFilled,
       "LocationHeart" to LocationHeart,
@@ -10034,12 +8345,16 @@ internal object DefaultIconPack : IconPack {
       "LocationSave" to LocationSave,
       "LocationStar" to LocationStar,
       "LocationStarFilled" to LocationStarFilled,
+      "LocationSupplier" to LocationSupplier,
+      "LocationSwitch" to LocationSwitch,
       "Locked" to Locked,
       "LockedAndBlocked" to LockedAndBlocked,
+      "LockedFilled" to LockedFilled,
       "LogicalPartition" to LogicalPartition,
       "Login" to Login,
       "LogoAngular" to LogoAngular,
       "LogoAnsibleCommunity" to LogoAnsibleCommunity,
+      "LogoAstradb" to LogoAstradb,
       "LogoBluesky" to LogoBluesky,
       "LogoDigg" to LogoDigg,
       "LogoDiscord" to LogoDiscord,
@@ -10059,22 +8374,23 @@ internal object DefaultIconPack : IconPack {
       "LogoLivestream" to LogoLivestream,
       "LogoMastodon" to LogoMastodon,
       "LogoMedium" to LogoMedium,
+      "LogoMilvus" to LogoMilvus,
+      "LogoModelContextProtocol" to LogoModelContextProtocol,
       "LogoNpm" to LogoNpm,
+      "LogoOpensearch" to LogoOpensearch,
       "LogoOpenshift" to LogoOpenshift,
       "LogoPinterest" to LogoPinterest,
       "LogoPython" to LogoPython,
       "LogoQuora" to LogoQuora,
-      "LogoReact" to LogoReact,
-      "LogoRedHatAiInstructlabOnIbmCloud" to LogoRedHatAiInstructlabOnIbmCloud,
-      "LogoRedHatAnsible" to LogoRedHatAnsible,
       "LogoRScript" to LogoRScript,
+      "LogoReact" to LogoReact,
+      "LogoRedHatAnsible" to LogoRedHatAnsible,
       "LogoSketch" to LogoSketch,
       "LogoSkype" to LogoSkype,
       "LogoSlack" to LogoSlack,
       "LogoSnapchat" to LogoSnapchat,
       "LogoSvelte" to LogoSvelte,
       "LogoTumblr" to LogoTumblr,
-      "LogoTwitter" to LogoTwitter,
       "LogoVmware" to LogoVmware,
       "LogoVmwareAlt" to LogoVmwareAlt,
       "LogoVue" to LogoVue,
@@ -10096,7 +8412,6 @@ internal object DefaultIconPack : IconPack {
       "MacCommand" to MacCommand,
       "MacOption" to MacOption,
       "MacShift" to MacShift,
-      "MachineLearning" to MachineLearning,
       "MachineLearningModel" to MachineLearningModel,
       "MagicWand" to MagicWand,
       "MagicWandFilled" to MagicWandFilled,
@@ -10106,11 +8421,16 @@ internal object DefaultIconPack : IconPack {
       "ManagedSolutions" to ManagedSolutions,
       "Map" to Map,
       "MapBoundary" to MapBoundary,
+      "MapBoundaryVegetation" to MapBoundaryVegetation,
       "MapCenter" to MapCenter,
       "MapIdentify" to MapIdentify,
-      "MapBoundaryVegetation" to MapBoundaryVegetation,
+      "MappingClear" to MappingClear,
+      "MappingHide" to MappingHide,
+      "MappingShow" to MappingShow,
       "Marginal" to Marginal,
       "MarineWarning" to MarineWarning,
+      "Markdown" to Markdown,
+      "MaterialRequest" to MaterialRequest,
       "MathCurve" to MathCurve,
       "Maximize" to Maximize,
       "MediaCast" to MediaCast,
@@ -10123,6 +8443,9 @@ internal object DefaultIconPack : IconPack {
       "Merge" to Merge,
       "MergeNode" to MergeNode,
       "MessageQueue" to MessageQueue,
+      "MetadataDefinition" to MetadataDefinition,
+      "MetadataDefinitionSemantic" to MetadataDefinitionSemantic,
+      "MetadataUsage" to MetadataUsage,
       "Meter" to Meter,
       "MeterAlt" to MeterAlt,
       "Microphone" to Microphone,
@@ -10136,7 +8459,11 @@ internal object DefaultIconPack : IconPack {
       "MigrateAlt" to MigrateAlt,
       "Milestone" to Milestone,
       "MilitaryCamp" to MilitaryCamp,
+      "MinimapOff" to MinimapOff,
+      "MinimapOn" to MinimapOn,
       "Minimize" to Minimize,
+      "MinusPlus" to MinusPlus,
+      "MissingDataWarning" to MissingDataWarning,
       "Misuse" to Misuse,
       "MisuseOutline" to MisuseOutline,
       "MixedRainHail" to MixedRainHail,
@@ -10157,10 +8484,11 @@ internal object DefaultIconPack : IconPack {
       "Model" to Model,
       "ModelAlt" to ModelAlt,
       "ModelBuilder" to ModelBuilder,
+      "ModelBuilderReference" to ModelBuilderReference,
+      "ModelContentDoc" to ModelContentDoc,
       "ModelFoundation" to ModelFoundation,
       "ModelReference" to ModelReference,
       "ModelTuned" to ModelTuned,
-      "ModelBuilderReference" to ModelBuilderReference,
       "ModifiedNewest" to ModifiedNewest,
       "ModifiedOldest" to ModifiedOldest,
       "Money" to Money,
@@ -10180,6 +8508,7 @@ internal object DefaultIconPack : IconPack {
       "MusicRemove" to MusicRemove,
       "Mysql" to Mysql,
       "NameSpace" to NameSpace,
+      "NamingConventions" to NamingConventions,
       "NavaidCivil" to NavaidCivil,
       "NavaidDme" to NavaidDme,
       "NavaidHelipad" to NavaidHelipad,
@@ -10217,6 +8546,7 @@ internal object DefaultIconPack : IconPack {
       "NoodleBowl" to NoodleBowl,
       "NotAvailable" to NotAvailable,
       "NotSent" to NotSent,
+      "NotSentFilled" to NotSentFilled,
       "Notebook" to Notebook,
       "NotebookReference" to NotebookReference,
       "Notification" to Notification,
@@ -10226,7 +8556,6 @@ internal object DefaultIconPack : IconPack {
       "NotificationOff" to NotificationOff,
       "NotificationOffFilled" to NotificationOffFilled,
       "NotificationsPaused" to NotificationsPaused,
-      "NotSentFilled" to NotSentFilled,
       "NullSign" to NullSign,
       "Number0" to Number0,
       "Number1" to Number1,
@@ -10253,6 +8582,7 @@ internal object DefaultIconPack : IconPack {
       "ObjectStorageAlt" to ObjectStorageAlt,
       "ObservedHail" to ObservedHail,
       "ObservedLightning" to ObservedLightning,
+      "OffsetEnvironmental" to OffsetEnvironmental,
       "Omega" to Omega,
       "Opacity" to Opacity,
       "OpenPanelBottom" to OpenPanelBottom,
@@ -10263,10 +8593,14 @@ internal object DefaultIconPack : IconPack {
       "OpenPanelLeft" to OpenPanelLeft,
       "OpenPanelRight" to OpenPanelRight,
       "OpenPanelTop" to OpenPanelTop,
+      "OpenStripe" to OpenStripe,
       "OperationsField" to OperationsField,
       "OperationsRecord" to OperationsRecord,
       "Orchestrate" to Orchestrate,
       "OrderDetails" to OrderDetails,
+      "OrderServer" to OrderServer,
+      "OrderStorm" to OrderStorm,
+      "OrderStratus" to OrderStratus,
       "Ordinal" to Ordinal,
       "Outage" to Outage,
       "OutlookSevere" to OutlookSevere,
@@ -10274,9 +8608,11 @@ internal object DefaultIconPack : IconPack {
       "OverflowMenuVertical" to OverflowMenuVertical,
       "Overlay" to Overlay,
       "PDF" to PDF,
+      "PDFReference" to PDFReference,
       "PNG" to PNG,
       "PPT" to PPT,
       "Package" to Package,
+      "PackageLibrary" to PackageLibrary,
       "PackageNode" to PackageNode,
       "PackageTextAnalysis" to PackageTextAnalysis,
       "PageBreak" to PageBreak,
@@ -10290,7 +8626,10 @@ internal object DefaultIconPack : IconPack {
       "PanVertical" to PanVertical,
       "PanelExpansion" to PanelExpansion,
       "Paragraph" to Paragraph,
+      "ParallelogramOutline" to ParallelogramOutline,
+      "ParallelogramSolid" to ParallelogramSolid,
       "Parameter" to Parameter,
+      "ParameterAction" to ParameterAction,
       "ParentChild" to ParentChild,
       "ParentNode" to ParentNode,
       "PartDefinition" to PartDefinition,
@@ -10303,6 +8642,7 @@ internal object DefaultIconPack : IconPack {
       "PartlyCloudy" to PartlyCloudy,
       "PartlyCloudyNight" to PartlyCloudyNight,
       "Partnership" to Partnership,
+      "PartyPopper" to PartyPopper,
       "PassengerDrinks" to PassengerDrinks,
       "PassengerPlus" to PassengerPlus,
       "Password" to Password,
@@ -10313,11 +8653,11 @@ internal object DefaultIconPack : IconPack {
       "PauseOutline" to PauseOutline,
       "PauseOutlineFilled" to PauseOutlineFilled,
       "PausePast" to PausePast,
+      "PaymentMethods" to PaymentMethods,
       "PcnENode" to PcnENode,
       "PcnMilitary" to PcnMilitary,
       "PcnPNode" to PcnPNode,
       "PcnZNode" to PcnZNode,
-      "PDFReference" to PDFReference,
       "Pedestrian" to Pedestrian,
       "PedestrianChild" to PedestrianChild,
       "PedestrianFamily" to PedestrianFamily,
@@ -10378,6 +8718,7 @@ internal object DefaultIconPack : IconPack {
       "PlayOutline" to PlayOutline,
       "PlayOutlineFilled" to PlayOutlineFilled,
       "Playlist" to Playlist,
+      "Pli" to Pli,
       "Plug" to Plug,
       "PlugFilled" to PlugFilled,
       "Point" to Point,
@@ -10391,9 +8732,10 @@ internal object DefaultIconPack : IconPack {
       "PortOutput" to PortOutput,
       "PortUsage" to PortUsage,
       "Portfolio" to Portfolio,
+      "PortfolioGroups" to PortfolioGroups,
+      "PortfolioManagement" to PortfolioManagement,
       "Power" to Power,
-      "PowerEnterprisePoolsMeteredCapacityIntegration" to PowerEnterprisePoolsMeteredCapacityIntegration,
-      "PowerVirtualServerDisasterRecoveryAutomation" to PowerVirtualServerDisasterRecoveryAutomation,
+      "PreProdEnvironment" to PreProdEnvironment,
       "PresentationFile" to PresentationFile,
       "Pressure" to Pressure,
       "PressureFilled" to PressureFilled,
@@ -10405,9 +8747,17 @@ internal object DefaultIconPack : IconPack {
       "PricingTailored" to PricingTailored,
       "PricingTraditional" to PricingTraditional,
       "Printer" to Printer,
+      "PriorityHigh" to PriorityHigh,
+      "PriorityLow" to PriorityLow,
+      "PrivateNetwork" to PrivateNetwork,
       "Process" to Process,
       "ProcessAutomate" to ProcessAutomate,
       "Product" to Product,
+      "ProductCategories" to ProductCategories,
+      "ProductionEnvironment" to ProductionEnvironment,
+      "ProductionService" to ProductionService,
+      "Program" to Program,
+      "ProgramAction" to ProgramAction,
       "ProgressBar" to ProgressBar,
       "ProgressBarRound" to ProgressBarRound,
       "Promote" to Promote,
@@ -10417,7 +8767,7 @@ internal object DefaultIconPack : IconPack {
       "PullRequest" to PullRequest,
       "PunctuationCheck" to PunctuationCheck,
       "Purchase" to Purchase,
-      "Qiskit" to Qiskit,
+      "PurchasingOrganizations" to PurchasingOrganizations,
       "QqPlot" to QqPlot,
       "QrCode" to QrCode,
       "QuadrantPlot" to QuadrantPlot,
@@ -10445,6 +8795,7 @@ internal object DefaultIconPack : IconPack {
       "ReadMe" to ReadMe,
       "ReadingGlasses" to ReadingGlasses,
       "Receipt" to Receipt,
+      "ReceiptVerification" to ReceiptVerification,
       "RecentlyViewed" to RecentlyViewed,
       "Recommend" to Recommend,
       "Recording" to Recording,
@@ -10457,10 +8808,12 @@ internal object DefaultIconPack : IconPack {
       "ReferenceArchitecture" to ReferenceArchitecture,
       "ReflectHorizontal" to ReflectHorizontal,
       "ReflectVertical" to ReflectVertical,
+      "Refrigerant" to Refrigerant,
       "Reminder" to Reminder,
       "ReminderMedical" to ReminderMedical,
       "RemoteConnection" to RemoteConnection,
       "Renew" to Renew,
+      "RenewAlt" to RenewAlt,
       "Repeat" to Repeat,
       "RepeatOne" to RepeatOne,
       "Replicate" to Replicate,
@@ -10469,7 +8822,10 @@ internal object DefaultIconPack : IconPack {
       "RepoArtifact" to RepoArtifact,
       "RepoSourceCode" to RepoSourceCode,
       "Report" to Report,
+      "ReportChart" to ReportChart,
       "ReportData" to ReportData,
+      "ReportGrowth" to ReportGrowth,
+      "RepresentationTextual" to RepresentationTextual,
       "RequestQuote" to RequestQuote,
       "RequirementDefinition" to RequirementDefinition,
       "RequirementUsage" to RequirementUsage,
@@ -10488,6 +8844,7 @@ internal object DefaultIconPack : IconPack {
       "Rewind10" to Rewind10,
       "Rewind30" to Rewind30,
       "Rewind5" to Rewind5,
+      "Rexx" to Rexx,
       "RightPanelClose" to RightPanelClose,
       "RightPanelCloseFilled" to RightPanelCloseFilled,
       "RightPanelOpen" to RightPanelOpen,
@@ -10519,6 +8876,7 @@ internal object DefaultIconPack : IconPack {
       "RuleDataQuality" to RuleDataQuality,
       "RuleDraft" to RuleDraft,
       "RuleFilled" to RuleFilled,
+      "RuleGroupingDataQuality" to RuleGroupingDataQuality,
       "RuleLocked" to RuleLocked,
       "RulePartial" to RulePartial,
       "RuleTest" to RuleTest,
@@ -10554,14 +8912,12 @@ internal object DefaultIconPack : IconPack {
       "ScanDisabled" to ScanDisabled,
       "ScatterMatrix" to ScatterMatrix,
       "Schematics" to Schematics,
-      "ScisControlTower" to ScisControlTower,
-      "ScisTransparentSupply" to ScisTransparentSupply,
       "Scooter" to Scooter,
       "ScooterFront" to ScooterFront,
       "Screen" to Screen,
       "ScreenMap" to ScreenMap,
-      "ScreenOff" to ScreenOff,
       "ScreenMapSet" to ScreenMapSet,
+      "ScreenOff" to ScreenOff,
       "Script" to Script,
       "ScriptReference" to ScriptReference,
       "Search" to Search,
@@ -10574,15 +8930,18 @@ internal object DefaultIconPack : IconPack {
       "Select02" to Select02,
       "SelectWindow" to SelectWindow,
       "Send" to Send,
+      "SendActionUsage" to SendActionUsage,
       "SendAlt" to SendAlt,
       "SendAltFilled" to SendAltFilled,
       "SendBackward" to SendBackward,
       "SendFilled" to SendFilled,
       "SendToBack" to SendToBack,
-      "SendActionUsage" to SendActionUsage,
+      "Sensor" to Sensor,
+      "SequentialPalette" to SequentialPalette,
       "ServerDns" to ServerDns,
       "ServerProxy" to ServerProxy,
       "ServerTime" to ServerTime,
+      "ServerTimeUsage" to ServerTimeUsage,
       "ServerlessFleet" to ServerlessFleet,
       "ServiceDesk" to ServiceDesk,
       "ServiceId" to ServiceId,
@@ -10594,6 +8953,7 @@ internal object DefaultIconPack : IconPack {
       "SettingsEdit" to SettingsEdit,
       "SettingsServices" to SettingsServices,
       "SettingsView" to SettingsView,
+      "Shadow" to Shadow,
       "ShapeExcept" to ShapeExcept,
       "ShapeExclude" to ShapeExclude,
       "ShapeIntersect" to ShapeIntersect,
@@ -10602,6 +8962,9 @@ internal object DefaultIconPack : IconPack {
       "Shapes" to Shapes,
       "Share" to Share,
       "ShareKnowledge" to ShareKnowledge,
+      "ShieldAlert" to ShieldAlert,
+      "ShieldInfinity" to ShieldInfinity,
+      "ShipmentDelivery" to ShipmentDelivery,
       "ShoppingBag" to ShoppingBag,
       "ShoppingCart" to ShoppingCart,
       "ShoppingCartArrowDown" to ShoppingCartArrowDown,
@@ -10653,13 +9016,14 @@ internal object DefaultIconPack : IconPack {
       "SnowScatteredNight" to SnowScatteredNight,
       "Snowflake" to Snowflake,
       "Soccer" to Soccer,
+      "Socket" to Socket,
       "SoftwareResource" to SoftwareResource,
       "SoftwareResourceCluster" to SoftwareResourceCluster,
-      "SoftwareResourceResource" to SoftwareResourceResource,
+      "SoftwareResourceReference" to SoftwareResourceReference,
       "SoilMoisture" to SoilMoisture,
-      "SoilTemperature" to SoilTemperature,
       "SoilMoistureField" to SoilMoistureField,
       "SoilMoistureGlobal" to SoilMoistureGlobal,
+      "SoilTemperature" to SoilTemperature,
       "SoilTemperatureField" to SoilTemperatureField,
       "SoilTemperatureGlobal" to SoilTemperatureGlobal,
       "SolarPanel" to SolarPanel,
@@ -10679,6 +9043,7 @@ internal object DefaultIconPack : IconPack {
       "SpyreAccelerator" to SpyreAccelerator,
       "SquareFill" to SquareFill,
       "SquareOutline" to SquareOutline,
+      "SquareSlash" to SquareSlash,
       "SquareSolid" to SquareSolid,
       "StackLimitation" to StackLimitation,
       "Stamp" to Stamp,
@@ -10686,6 +9051,8 @@ internal object DefaultIconPack : IconPack {
       "StarFilled" to StarFilled,
       "StarHalf" to StarHalf,
       "StarReview" to StarReview,
+      "StateDefinition" to StateDefinition,
+      "StateExhibit" to StateExhibit,
       "StayInside" to StayInside,
       "StemLeafPlot" to StemLeafPlot,
       "Stethoscope" to Stethoscope,
@@ -10700,9 +9067,12 @@ internal object DefaultIconPack : IconPack {
       "StoragePool" to StoragePool,
       "StorageRequest" to StorageRequest,
       "Store" to Store,
+      "Storm" to Storm,
       "StormTracker" to StormTracker,
       "StrategyPlay" to StrategyPlay,
+      "Stratus" to Stratus,
       "Strawberry" to Strawberry,
+      "StreamingEmbedded" to StreamingEmbedded,
       "StringInteger" to StringInteger,
       "StringText" to StringText,
       "Subclassification" to Subclassification,
@@ -10712,6 +9082,7 @@ internal object DefaultIconPack : IconPack {
       "SubjectDefinition" to SubjectDefinition,
       "SubjectUsage" to SubjectUsage,
       "SubnetAclRules" to SubnetAclRules,
+      "Subprocess" to Subprocess,
       "Subsetting" to Subsetting,
       "Subtract" to Subtract,
       "SubtractAlt" to SubtractAlt,
@@ -10730,16 +9101,20 @@ internal object DefaultIconPack : IconPack {
       "Sustainability" to Sustainability,
       "Swim" to Swim,
       "SwimlaneDVertical" to SwimlaneDVertical,
+      "Switch" to Switch,
       "SwitchLayer2" to SwitchLayer2,
       "SwitchLayer3" to SwitchLayer3,
       "Switcher" to Switcher,
+      "Swot" to Swot,
+      "SwotFilled" to SwotFilled,
       "SyncSettings" to SyncSettings,
       "SysProvision" to SysProvision,
-      "SysplexDistributor" to SysplexDistributor,
       "TIF" to TIF,
       "TSV" to TSV,
       "TXT" to TXT,
+      "TXTReference" to TXTReference,
       "Table" to Table,
+      "TableAdd" to TableAdd,
       "TableAlias" to TableAlias,
       "TableBuilt" to TableBuilt,
       "TableOfContents" to TableOfContents,
@@ -10754,16 +9129,22 @@ internal object DefaultIconPack : IconPack {
       "TagImport" to TagImport,
       "TagNone" to TagNone,
       "Tank" to Tank,
+      "Target" to Target,
       "Task" to Task,
       "TaskAdd" to TaskAdd,
       "TaskApproved" to TaskApproved,
       "TaskAssetView" to TaskAssetView,
+      "TaskBlank" to TaskBlank,
       "TaskComplete" to TaskComplete,
+      "TaskEdit" to TaskEdit,
+      "TaskHold" to TaskHold,
       "TaskLocation" to TaskLocation,
+      "TaskProgress" to TaskProgress,
       "TaskRemove" to TaskRemove,
       "TaskSettings" to TaskSettings,
       "TaskStar" to TaskStar,
       "TaskTools" to TaskTools,
+      "TaskUser" to TaskUser,
       "TaskView" to TaskView,
       "Taste" to Taste,
       "Taxi" to Taxi,
@@ -10810,8 +9191,10 @@ internal object DefaultIconPack : IconPack {
       "TextLeading" to TextLeading,
       "TextLineSpacing" to TextLineSpacing,
       "TextLink" to TextLink,
+      "TextLinkAnalysis" to TextLinkAnalysis,
       "TextLongParagraph" to TextLongParagraph,
       "TextMining" to TextMining,
+      "TextMiningApplier" to TextMiningApplier,
       "TextNewLine" to TextNewLine,
       "TextScale" to TextScale,
       "TextSelection" to TextSelection,
@@ -10824,18 +9207,16 @@ internal object DefaultIconPack : IconPack {
       "TextUnderline" to TextUnderline,
       "TextVerticalAlignment" to TextVerticalAlignment,
       "TextWrap" to TextWrap,
-      "TextLinkAnalysis" to TextLinkAnalysis,
-      "TextMiningApplier" to TextMiningApplier,
       "Theater" to Theater,
       "ThisSideUp" to ThisSideUp,
       "Thumbnail1" to Thumbnail1,
       "Thumbnail2" to Thumbnail2,
       "ThumbsDown" to ThumbsDown,
+      "ThumbsDownFilled" to ThumbsDownFilled,
       "ThumbsUp" to ThumbsUp,
       "ThumbsUpDouble" to ThumbsUpDouble,
-      "ThumbsDownFilled" to ThumbsDownFilled,
-      "ThumbsUpFilled" to ThumbsUpFilled,
       "ThumbsUpDoubleFilled" to ThumbsUpDoubleFilled,
+      "ThumbsUpFilled" to ThumbsUpFilled,
       "Thunderstorm" to Thunderstorm,
       "ThunderstormScattered" to ThunderstormScattered,
       "ThunderstormScatteredNight" to ThunderstormScatteredNight,
@@ -10843,11 +9224,18 @@ internal object DefaultIconPack : IconPack {
       "ThunderstormStrong" to ThunderstormStrong,
       "Ticket" to Ticket,
       "Tides" to Tides,
+      "Tilde" to Tilde,
+      "TildeLarge" to TildeLarge,
       "Time" to Time,
       "TimeFilled" to TimeFilled,
       "TimePlot" to TimePlot,
+      "Timeline" to Timeline,
       "Timer" to Timer,
       "TimingBelt" to TimingBelt,
+      "ToggleOff" to ToggleOff,
+      "ToggleOffFill" to ToggleOffFill,
+      "ToggleOn" to ToggleOn,
+      "ToggleOnFill" to ToggleOnFill,
       "ToolBox" to ToolBox,
       "ToolKit" to ToolKit,
       "Tools" to Tools,
@@ -10857,13 +9245,14 @@ internal object DefaultIconPack : IconPack {
       "Tornado" to Tornado,
       "TornadoWarning" to TornadoWarning,
       "Touch1" to Touch1,
-      "Touch1Filled" to Touch1Filled,
       "Touch1Down" to Touch1Down,
       "Touch1DownFilled" to Touch1DownFilled,
+      "Touch1Filled" to Touch1Filled,
       "Touch2" to Touch2,
       "Touch2Filled" to Touch2Filled,
       "TouchInteraction" to TouchInteraction,
       "Tour" to Tour,
+      "Trace" to Trace,
       "TrafficCone" to TrafficCone,
       "TrafficEvent" to TrafficEvent,
       "TrafficFlow" to TrafficFlow,
@@ -10881,6 +9270,7 @@ internal object DefaultIconPack : IconPack {
       "TransformCode" to TransformCode,
       "TransformInstructions" to TransformInstructions,
       "TransformLanguage" to TransformLanguage,
+      "TransformPipeline" to TransformPipeline,
       "Transgender" to Transgender,
       "Translate" to Translate,
       "TransmissionLte" to TransmissionLte,
@@ -10902,28 +9292,32 @@ internal object DefaultIconPack : IconPack {
       "Trophy" to Trophy,
       "TrophyFilled" to TrophyFilled,
       "TropicalStorm" to TropicalStorm,
-      "TropicalWarning" to TropicalWarning,
       "TropicalStormModelTracks" to TropicalStormModelTracks,
       "TropicalStormTracks" to TropicalStormTracks,
+      "TropicalWarning" to TropicalWarning,
+      "TryCatch" to TryCatch,
       "Tsq" to Tsq,
       "Tsunami" to Tsunami,
       "Tuning" to Tuning,
       "TwoFactorAuthentication" to TwoFactorAuthentication,
       "TwoPersonLift" to TwoPersonLift,
-      "TXTReference" to TXTReference,
       "TypePattern" to TypePattern,
       "Types" to Types,
       "URL" to URL,
       "USB" to USB,
       "Umbrella" to Umbrella,
+      "UnassignedWorkOrder" to UnassignedWorkOrder,
       "Undefined" to Undefined,
       "UndefinedFilled" to UndefinedFilled,
       "Undo" to Undo,
+      "UnfoldOpen" to UnfoldOpen,
       "UngroupObjects" to UngroupObjects,
       "Unknown" to Unknown,
       "UnknownFilled" to UnknownFilled,
       "Unlink" to Unlink,
       "Unlocked" to Unlocked,
+      "UnlockedFilled" to UnlockedFilled,
+      "Unplug" to Unplug,
       "Unsaved" to Unsaved,
       "UpToTop" to UpToTop,
       "UpdateComplete" to UpdateComplete,
@@ -10933,6 +9327,7 @@ internal object DefaultIconPack : IconPack {
       "Upstream" to Upstream,
       "UsageIncludedUseCase" to UsageIncludedUseCase,
       "UseCaseDefinition" to UseCaseDefinition,
+      "UseCaseInclude" to UseCaseInclude,
       "UseCaseUsage" to UseCaseUsage,
       "User" to User,
       "UserAccess" to UserAccess,
@@ -10953,9 +9348,11 @@ internal object DefaultIconPack : IconPack {
       "UserFollow" to UserFollow,
       "UserIdentification" to UserIdentification,
       "UserMilitary" to UserMilitary,
+      "UserMinus" to UserMinus,
       "UserMultiple" to UserMultiple,
       "UserOnline" to UserOnline,
       "UserProfile" to UserProfile,
+      "UserProfileAlt" to UserProfileAlt,
       "UserRole" to UserRole,
       "UserService" to UserService,
       "UserServiceDesk" to UserServiceDesk,
@@ -10964,7 +9361,7 @@ internal object DefaultIconPack : IconPack {
       "UserSpeaker" to UserSpeaker,
       "UserSponsor" to UserSponsor,
       "UserXRay" to UserXRay,
-      "UserProfileAlt" to UserProfileAlt,
+      "UtilityExpense" to UtilityExpense,
       "UvIndex" to UvIndex,
       "UvIndexAlt" to UvIndexAlt,
       "UvIndexFilled" to UvIndexFilled,
@@ -10993,23 +9390,27 @@ internal object DefaultIconPack : IconPack {
       "VideoOffFilled" to VideoOffFilled,
       "VideoPlayer" to VideoPlayer,
       "View" to View,
+      "ViewDefinition" to ViewDefinition,
       "ViewFilled" to ViewFilled,
+      "ViewMatrix" to ViewMatrix,
       "ViewMode1" to ViewMode1,
       "ViewMode2" to ViewMode2,
       "ViewNext" to ViewNext,
       "ViewOff" to ViewOff,
       "ViewOffFilled" to ViewOffFilled,
+      "ViewTable" to ViewTable,
+      "VintageMac" to VintageMac,
       "VirtualColumn" to VirtualColumn,
+      "VirtualColumnKey" to VirtualColumnKey,
       "VirtualDesktop" to VirtualDesktop,
       "VirtualMachine" to VirtualMachine,
       "VirtualPrivateCloud" to VirtualPrivateCloud,
-      "VirtualColumnKey" to VirtualColumnKey,
-      "VirtualPrivateCloudAlt" to VirtualPrivateCloudAlt,
+      "VisualInspection" to VisualInspection,
       "VisualRecognition" to VisualRecognition,
       "Vlan" to Vlan,
-      "VlanIbm" to VlanIbm,
       "VmdkDisk" to VmdkDisk,
       "VoiceActivate" to VoiceActivate,
+      "VoiceMode" to VoiceMode,
       "Voicemail" to Voicemail,
       "VolumeBlockStorage" to VolumeBlockStorage,
       "VolumeDown" to VolumeDown,
@@ -11034,6 +9435,7 @@ internal object DefaultIconPack : IconPack {
       "WarningAltInverted" to WarningAltInverted,
       "WarningAltInvertedFilled" to WarningAltInvertedFilled,
       "WarningDiamond" to WarningDiamond,
+      "WarningDiamondFill" to WarningDiamondFill,
       "WarningFilled" to WarningFilled,
       "WarningHex" to WarningHex,
       "WarningHexFilled" to WarningHexFilled,
@@ -11042,38 +9444,32 @@ internal object DefaultIconPack : IconPack {
       "WarningSquare" to WarningSquare,
       "WarningSquareFilled" to WarningSquareFilled,
       "Watch" to Watch,
-      "Watson" to Watson,
-      "WatsonMachineLearning" to WatsonMachineLearning,
-      "Watsonx" to Watsonx,
-      "WatsonxAi" to WatsonxAi,
-      "WatsonxData" to WatsonxData,
-      "WatsonxGovernance" to WatsonxGovernance,
       "WaveDirection" to WaveDirection,
       "WaveHeight" to WaveHeight,
       "WavePeriod" to WavePeriod,
       "Waveform" to Waveform,
-      "WeatherStation" to WeatherStation,
       "WeatherFrontCold" to WeatherFrontCold,
       "WeatherFrontStationary" to WeatherFrontStationary,
       "WeatherFrontWarm" to WeatherFrontWarm,
-      "Webhook" to Webhook,
+      "WeatherStation" to WeatherStation,
       "WebServicesCluster" to WebServicesCluster,
       "WebServicesContainer" to WebServicesContainer,
       "WebServicesDefinition" to WebServicesDefinition,
       "WebServicesService" to WebServicesService,
       "WebServicesTask" to WebServicesTask,
       "WebServicesTaskDefinitionVersion" to WebServicesTaskDefinitionVersion,
+      "Webhook" to Webhook,
       "Websheet" to Websheet,
       "Wheat" to Wheat,
       "WhileLoop" to WhileLoop,
       "WhitePaper" to WhitePaper,
       "Wifi" to Wifi,
       "WifiBridge" to WifiBridge,
+      "WifiBridgeAlt" to WifiBridgeAlt,
       "WifiController" to WifiController,
       "WifiNotSecure" to WifiNotSecure,
       "WifiOff" to WifiOff,
       "WifiSecure" to WifiSecure,
-      "WifiBridgeAlt" to WifiBridgeAlt,
       "Wikis" to Wikis,
       "WindGusts" to WindGusts,
       "WindPower" to WindPower,
@@ -11098,10 +9494,7 @@ internal object DefaultIconPack : IconPack {
       "XML" to XML,
       "YAxis" to YAxis,
       "ZAxis" to ZAxis,
-      "ZHyperLink" to ZHyperLink,
       "ZIP" to ZIP,
-      "ZLpar" to ZLpar,
-      "ZSystems" to ZSystems,
       "ZIPReference" to ZIPReference,
       "ZoomArea" to ZoomArea,
       "ZoomFit" to ZoomFit,
@@ -11110,8 +9503,6 @@ internal object DefaultIconPack : IconPack {
       "ZoomOut" to ZoomOut,
       "ZoomOutArea" to ZoomOutArea,
       "ZoomReset" to ZoomReset,
-      "Zos" to Zos,
-      "ZosSysplex" to ZosSysplex,
     )
   }
 }

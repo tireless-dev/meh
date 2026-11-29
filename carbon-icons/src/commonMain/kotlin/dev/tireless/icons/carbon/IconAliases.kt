@@ -4,14 +4,8 @@ package dev.tireless.icons.carbon
 
 import androidx.compose.ui.graphics.vector.ImageVector
 
-val FourK: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.FourK
-
-val FourKFilled: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.FourKFilled
-
-val AI: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.AI
+val API1: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.API1
 
 val AcceptActionUsage: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.AcceptActionUsage
@@ -52,6 +46,12 @@ val ActionUsage: ImageVector
 val Activity: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Activity
 
+val ActivityTask: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.ActivityTask
+
+val AdapterNotification: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.AdapterNotification
+
 val Add: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.Add
 
@@ -73,6 +73,9 @@ val AddLarge: ImageVector
 val AddParentNode: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.AddParentNode
 
+val AddServer: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.AddServer
+
 val AggregatorCountRows: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.AggregatorCountRows
 
@@ -82,23 +85,17 @@ val AggregatorRecalculation: ImageVector
 val AgricultureAnalytics: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.AgricultureAnalytics
 
+val AiAgent: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiAgent
+
+val AiAgentDetached: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiAgentDetached
+
 val AiBusinessImpactAssessment: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.AiBusinessImpactAssessment
 
-val AiFinancialSustainabilityCheck: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.AiFinancialSustainabilityCheck
-
 val AiGenerate: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.AiGenerate
-
-val AiLabel: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.AiLabel
-
-val AiLaunch: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.AiLaunch
-
-val AiRecommend: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.AiRecommend
 
 val AiGovernanceLifecycle: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.AiGovernanceLifecycle
@@ -108,6 +105,18 @@ val AiGovernanceTracked: ImageVector
 
 val AiGovernanceUntracked: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.AiGovernanceUntracked
+
+val AiLabel: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiLabel
+
+val AiLaunch: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiLaunch
+
+val AiObservability: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiObservability
+
+val AiRecommend: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.AiRecommend
 
 val AirlineDigitalGate: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.AirlineDigitalGate
@@ -145,24 +154,6 @@ val AlarmAdd: ImageVector
 val AlarmSubtract: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.AlarmSubtract
 
-val AlignHorizontalCenter: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalCenter
-
-val AlignHorizontalLeft: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalLeft
-
-val AlignHorizontalRight: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalRight
-
-val AlignVerticalBottom: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalBottom
-
-val AlignVerticalCenter: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalCenter
-
-val AlignVerticalTop: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalTop
-
 val AlignBoxBottomCenter: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxBottomCenter
 
@@ -190,6 +181,24 @@ val AlignBoxTopLeft: ImageVector
 val AlignBoxTopRight: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.AlignBoxTopRight
 
+val AlignHorizontalCenter: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalCenter
+
+val AlignHorizontalLeft: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalLeft
+
+val AlignHorizontalRight: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignHorizontalRight
+
+val AlignVerticalBottom: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalBottom
+
+val AlignVerticalCenter: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalCenter
+
+val AlignVerticalTop: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.AlignVerticalTop
+
 val Analytics: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Analytics
 
@@ -207,9 +216,6 @@ val Aperture: ImageVector
 
 val Api: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Api
-
-val API1: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.API1
 
 val ApiKey: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.ApiKey
@@ -250,6 +256,12 @@ val Area: ImageVector
 val AreaCustom: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.AreaCustom
 
+val AreaRangeDashed: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.AreaRangeDashed
+
+val AreaRangeSolid: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.AreaRangeSolid
+
 val ArithmeticMean: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ArithmeticMean
 
@@ -271,8 +283,17 @@ val Array: ImageVector
 val ArrayBooleans: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ArrayBooleans
 
+val ArrayDateTime: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.ArrayDateTime
+
 val ArrayDates: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ArrayDates
+
+val ArrayDecimal: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.ArrayDecimal
+
+val ArrayFiles: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.ArrayFiles
 
 val ArrayNumbers: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ArrayNumbers
@@ -282,6 +303,12 @@ val ArrayObjects: ImageVector
 
 val ArrayStrings: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ArrayStrings
+
+val ArrayTime: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.ArrayTime
+
+val ArrayUsers: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.ArrayUsers
 
 val Arrival: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Arrival
@@ -325,6 +352,9 @@ val Asleep: ImageVector
 val AsleepFilled: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.AsleepFilled
 
+val Asm: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Asm
+
 val Assembly: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Assembly
 
@@ -342,6 +372,9 @@ val AssetConfirm: ImageVector
 
 val AssetDigitalTwin: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.AssetDigitalTwin
+
+val AssetEdit: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.AssetEdit
 
 val AssetMovement: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.AssetMovement
@@ -393,6 +426,9 @@ val Badge: ImageVector
 
 val BaggageClaim: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.BaggageClaim
+
+val BankVault: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.BankVault
 
 val Bar: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Bar
@@ -451,11 +487,8 @@ val BatteryQuarter: ImageVector
 val BatteryWarning: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.BatteryWarning
 
-val Bee: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.Bee
-
-val BeeBat: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.commerce.BeeBat
+val Beacon: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.Beacon
 
 val Beta: ImageVector
   get() = dev.tireless.icons.carbon.organization.alphanumeric.Beta
@@ -469,6 +502,9 @@ val Binding01: ImageVector
 val Binding02: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Binding02
 
+val BindingConnector: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.BindingConnector
+
 val Binoculars: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.Binoculars
 
@@ -478,11 +514,11 @@ val BlandAltmanPlot: ImageVector
 val BlockStorage: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.BlockStorage
 
-val Blockchain: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.Blockchain
-
 val BlockStorageAlt: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.BlockStorageAlt
+
+val Blockchain: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Blockchain
 
 val Blog: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Blog
@@ -583,6 +619,42 @@ val BoxPlot: ImageVector
 val BoxSmall: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.BoxSmall
 
+val BpmnCompensationFill: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.BpmnCompensationFill
+
+val BpmnCompensationOutline: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.BpmnCompensationOutline
+
+val BpmnConditionalFill: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.BpmnConditionalFill
+
+val BpmnConditionalOutline: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.BpmnConditionalOutline
+
+val BpmnErrorFill: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.BpmnErrorFill
+
+val BpmnErrorOutline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.BpmnErrorOutline
+
+val BpmnEscalationFill: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.BpmnEscalationFill
+
+val BpmnEscalationOutline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.BpmnEscalationOutline
+
+val BpmnLinkFill: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.BpmnLinkFill
+
+val BpmnLinkOutline: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.BpmnLinkOutline
+
+val Brainstorm: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.Brainstorm
+
+val BrainstormFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.BrainstormFilled
+
 val Branch: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Branch
 
@@ -598,9 +670,6 @@ val BringForward: ImageVector
 val BringToFront: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.BringToFront
 
-val BsamQsamZedc: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.BsamQsamZedc
-
 val BuildImage: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.BuildImage
 
@@ -612,6 +681,9 @@ val BuildTool: ImageVector
 
 val Building: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Building
+
+val BuildingElectrical: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.BuildingElectrical
 
 val BuildingInsights1: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.BuildingInsights1
@@ -643,11 +715,17 @@ val ButtonCentered: ImageVector
 val ButtonFlushLeft: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.ButtonFlushLeft
 
+val C: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.C
+
 val CAD: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.CAD
 
 val CDA: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.CDA
+
+val CPlusPlus: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.CPlusPlus
 
 val CSV: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.CSV
@@ -663,6 +741,9 @@ val CabinCareAlt: ImageVector
 
 val Cafe: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Cafe
+
+val CafeAlt: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.CafeAlt
 
 val Calculation: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Calculation
@@ -727,24 +808,6 @@ val Carbon: ImageVector
 val CarbonAccounting: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.CarbonAccounting
 
-val CarbonForAEM: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonForAEM
-
-val CarbonForIbmDotcom: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonForIbmDotcom
-
-val CarbonForIbmProduct: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonForIbmProduct
-
-val CarbonForMobile: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonForMobile
-
-val CarbonForSalesforce: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonForSalesforce
-
-val CarbonUiBuilder: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CarbonUiBuilder
-
 val CaretDown: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.CaretDown
 
@@ -778,6 +841,9 @@ val Catalog: ImageVector
 val CatalogPublish: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.CatalogPublish
 
+val CategoricalPalette: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.CategoricalPalette
+
 val Categories: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Categories
 
@@ -802,6 +868,9 @@ val Caution: ImageVector
 val CautionInverted: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.CautionInverted
 
+val Cbl: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Cbl
+
 val CellTower: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.CellTower
 
@@ -822,6 +891,9 @@ val CertificateCheck: ImageVector
 
 val ChangeCatalog: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ChangeCatalog
+
+val ChangeCircle: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.ChangeCircle
 
 val Channels: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Channels
@@ -922,6 +994,9 @@ val ChartComboStacked: ImageVector
 val ChartCustom: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartCustom
 
+val ChartDonut: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ChartDonut
+
 val ChartDualYAxis: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartDualYAxis
 
@@ -952,6 +1027,9 @@ val ChartLineSmooth: ImageVector
 val ChartLogisticRegression: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartLogisticRegression
 
+val ChartLollipop: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ChartLollipop
+
 val ChartMarimekko: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartMarimekko
 
@@ -975,6 +1053,9 @@ val ChartNetwork: ImageVector
 
 val ChartParallel: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartParallel
+
+val ChartPerformance: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ChartPerformance
 
 val ChartPie: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartPie
@@ -1021,11 +1102,11 @@ val ChartStepper: ImageVector
 val ChartSunburst: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartSunburst
 
-val ChartTreemap: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.ChartTreemap
-
 val ChartTSne: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartTSne
+
+val ChartTreemap: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ChartTreemap
 
 val ChartVennDiagram: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChartVennDiagram
@@ -1071,6 +1152,9 @@ val CheckboxIndeterminateFilled: ImageVector
 
 val Checkmark: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.Checkmark
+
+val CheckmarkDouble: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.CheckmarkDouble
 
 val CheckmarkFilled: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.CheckmarkFilled
@@ -1141,48 +1225,6 @@ val ChooseItem: ImageVector
 val ChoroplethMap: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ChoroplethMap
 
-val CicsCmas: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsCmas
-
-val CicsDb2Connection: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsDb2Connection
-
-val CicsExplorer: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CicsExplorer
-
-val CicsProgram: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsProgram
-
-val CicsRegion: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsRegion
-
-val CicsSit: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsSit
-
-val CicsSitOverrides: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsSitOverrides
-
-val CicsSystemGroup: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsSystemGroup
-
-val CicsTransactionServerZos: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CicsTransactionServerZos
-
-val CicsWuiRegion: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsWuiRegion
-
-val Cicsplex: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Cicsplex
-
-val CicsRegionAlt: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsRegionAlt
-
-val CicsRegionRouting: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsRegionRouting
-
-val CicsRegionTarget: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CicsRegionTarget
-
 val CircleDash: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.CircleDash
 
@@ -1209,6 +1251,9 @@ val ClassicBatch: ImageVector
 
 val Classification: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Classification
+
+val ClassificationGroups: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.ClassificationGroups
 
 val ClassifierLanguage: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ClassifierLanguage
@@ -1243,9 +1288,6 @@ val Cloud: ImageVector
 val CloudAlerting: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.CloudAlerting
 
-val CloudApp: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.CloudApp
-
 val CloudAuditing: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudAuditing
 
@@ -1257,6 +1299,15 @@ val CloudDataOps: ImageVector
 
 val CloudDownload: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.CloudDownload
+
+val CloudFoundry1: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry1
+
+val CloudFoundry2: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry2
+
+val CloudInfraMigration: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.CloudInfraMigration
 
 val CloudLogging: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudLogging
@@ -1270,9 +1321,6 @@ val CloudOffline: ImageVector
 val CloudRegistry: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudRegistry
 
-val CloudSatellite: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudSatellite
-
 val CloudServiceManagement: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.CloudServiceManagement
 
@@ -1281,21 +1329,6 @@ val CloudServices: ImageVector
 
 val CloudUpload: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.CloudUpload
-
-val CloudFoundry1: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry1
-
-val CloudFoundry2: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudFoundry2
-
-val CloudSatelliteConfig: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudSatelliteConfig
-
-val CloudSatelliteLink: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudSatelliteLink
-
-val CloudSatelliteServices: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.CloudSatelliteServices
 
 val Cloudy: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.Cloudy
@@ -1327,8 +1360,20 @@ val CollapseAll: ImageVector
 val CollapseCategories: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.CollapseCategories
 
+val CollapseStripe: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.CollapseStripe
+
+val CollapseTitle: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.CollapseTitle
+
+val CollapseTitle2: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.CollapseTitle2
+
 val ColorPalette: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.ColorPalette
+
+val ColorPicker: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ColorPicker
 
 val ColorSwitch: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.ColorSwitch
@@ -1387,6 +1432,12 @@ val ConnectSource: ImageVector
 val ConnectTarget: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ConnectTarget
 
+val Connection: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Connection
+
+val ConnectionFlowUsage: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ConnectionFlowUsage
+
 val ConnectionReceive: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ConnectionReceive
 
@@ -1396,17 +1447,17 @@ val ConnectionSend: ImageVector
 val ConnectionSignal: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignal
 
+val ConnectionSignalAlt: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignalAlt
+
+val ConnectionSignalOff: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignalOff
+
 val ConnectionTwoWay: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ConnectionTwoWay
 
 val ConnectionUsage: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ConnectionUsage
-
-val ConnectionFlowUsage: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ConnectionFlowUsage
-
-val ConnectionSignalOff: ImageVector
-  get() = dev.tireless.icons.carbon.tools.technology.ConnectionSignalOff
 
 val Constraint: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Constraint
@@ -1419,6 +1470,15 @@ val ContainerEngine: ImageVector
 
 val ContainerImage: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ContainerImage
+
+val ContainerImagePull: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePull
+
+val ContainerImagePush: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePush
+
+val ContainerImagePushPull: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePushPull
 
 val ContainerRegistry: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ContainerRegistry
@@ -1434,15 +1494,6 @@ val ContainerServices: ImageVector
 
 val ContainerSoftware: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ContainerSoftware
-
-val ContainerImagePull: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePull
-
-val ContainerImagePush: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePush
-
-val ContainerImagePushPull: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ContainerImagePushPull
 
 val ContentDeliveryNetwork: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ContentDeliveryNetwork
@@ -1500,9 +1551,6 @@ val CostTotal: ImageVector
 
 val Cough: ImageVector
   get() = dev.tireless.icons.carbon.person.user.Cough
-
-val CouplingFacilityEncryption: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.CouplingFacilityEncryption
 
 val Course: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Course
@@ -1588,11 +1636,20 @@ val Cursor1: ImageVector
 val Cursor2: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.Cursor2
 
+val CurvedLineDashed: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.CurvedLineDashed
+
+val CurvedLineSolid: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.CurvedLineSolid
+
 val Customer: ImageVector
   get() = dev.tireless.icons.carbon.person.user.Customer
 
 val CustomerService: ImageVector
   get() = dev.tireless.icons.carbon.person.user.CustomerService
+
+val CustomerServiceFilled: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.CustomerServiceFilled
 
 val Cut: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Cut
@@ -1623,6 +1680,12 @@ val Data2: ImageVector
 
 val DataAccessor: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.DataAccessor
+
+val DataAdd: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataAdd
+
+val DataAlert: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataAlert
 
 val DataAnalytics: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataAnalytics
@@ -1663,17 +1726,26 @@ val DataConnected: ImageVector
 val DataDefinition: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataDefinition
 
+val DataDictionary: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataDictionary
+
 val DataDiode: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.DataDiode
 
 val DataEnrichment: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataEnrichment
 
+val DataEnrichmentAdd: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataEnrichmentAdd
+
 val DataError: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataError
 
 val DataFormat: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataFormat
+
+val DataGlossary: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataGlossary
 
 val DataPlayer: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataPlayer
@@ -1686,6 +1758,9 @@ val DataReference: ImageVector
 
 val DataRefinery: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataRefinery
+
+val DataRefineryReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataRefineryReference
 
 val DataRegular: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataRegular
@@ -1705,6 +1780,9 @@ val DataStructured: ImageVector
 val DataTable: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataTable
 
+val DataTableReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataTableReference
+
 val DataUnreal: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataUnreal
 
@@ -1717,8 +1795,26 @@ val DataView: ImageVector
 val DataViewAlt: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataViewAlt
 
+val DataVis1: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataVis1
+
+val DataVis2: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataVis2
+
+val DataVis3: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataVis3
+
+val DataVis4: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataVis4
+
 val DataVolume: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DataVolume
+
+val DataVolumeAlt: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DataVolumeAlt
+
+val DatabaseBackups: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseBackups
 
 val DatabaseDatastax: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseDatastax
@@ -1728,9 +1824,6 @@ val DatabaseElastic: ImageVector
 
 val DatabaseEnterprisedb: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseEnterprisedb
-
-val DatabaseEnterpriseDb2: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseEnterpriseDb2
 
 val DatabaseEtcd: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseEtcd
@@ -1750,41 +1843,8 @@ val DatabaseRabbit: ImageVector
 val DatabaseRedis: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DatabaseRedis
 
-val DataEnrichmentAdd: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataEnrichmentAdd
-
-val DataRefineryReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataRefineryReference
-
 val Datastore: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Datastore
-
-val DataTableReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataTableReference
-
-val DataVis1: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataVis1
-
-val DataVis2: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataVis2
-
-val DataVis3: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataVis3
-
-val DataVis4: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataVis4
-
-val DataVolumeAlt: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DataVolumeAlt
-
-val Db2BufferPool: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Db2BufferPool
-
-val Db2Database: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Db2Database
-
-val Db2DataSharingGroup: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Db2DataSharingGroup
 
 val Debug: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Debug
@@ -1794,6 +1854,12 @@ val DecisionNode: ImageVector
 
 val DecisionTree: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DecisionTree
+
+val Decline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.Decline
+
+val Delay: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.Delay
 
 val Delete: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Delete
@@ -1809,6 +1875,9 @@ val DeliveryParcel: ImageVector
 
 val DeliverySettings: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.DeliverySettings
+
+val DeliveryTime: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.DeliveryTime
 
 val DeliveryTruck: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.DeliveryTruck
@@ -1879,9 +1948,6 @@ val DewPoint: ImageVector
 val DewPointFilled: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.DewPointFilled
 
-val DfsortIbmZSort: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.DfsortIbmZSort
-
 val Diagram: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Diagram
 
@@ -1899,9 +1965,6 @@ val DiamondSolid: ImageVector
 
 val DigitalIdentity: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.DigitalIdentity
-
-val DirectLink: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.DirectLink
 
 val DirectionBearRight01: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.DirectionBearRight01
@@ -1944,6 +2007,18 @@ val DirectionMerge: ImageVector
 
 val DirectionMergeFilled: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeFilled
+
+val DirectionMergeLeft: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeLeft
+
+val DirectionMergeLeftFilled: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeLeftFilled
+
+val DirectionMergeRight: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeRight
+
+val DirectionMergeRightFilled: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.DirectionMergeRightFilled
 
 val DirectionRight01: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.DirectionRight01
@@ -2001,6 +2076,9 @@ val DirectionUTurnFilled: ImageVector
 
 val DirectoryDomain: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.DirectoryDomain
+
+val DisableStep: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DisableStep
 
 val DistributeHorizontalCenter: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.DistributeHorizontalCenter
@@ -2134,14 +2212,20 @@ val DogWalker: ImageVector
 val DotMark: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.DotMark
 
-val DoubleInteger: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.DoubleInteger
-
 val DoubleAxisChartBar: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DoubleAxisChartBar
 
 val DoubleAxisChartColumn: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.DoubleAxisChartColumn
+
+val DoubleChevronLeft: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.DoubleChevronLeft
+
+val DoubleChevronRight: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.DoubleChevronRight
+
+val DoubleInteger: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.DoubleInteger
 
 val DownToBottom: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.DownToBottom
@@ -2239,20 +2323,17 @@ val EdgeDevice: ImageVector
 val EdgeNode: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.EdgeNode
 
-val EdgeService: ImageVector
-  get() = dev.tireless.icons.carbon.tools.technology.EdgeService
-
 val EdgeNodeAlt: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.EdgeNodeAlt
+
+val EdgeService: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.EdgeService
 
 val Edit: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Edit
 
 val EditOff: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.EditOff
-
-val EdtLoop: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.EdtLoop
 
 val Education: ImageVector
   get() = dev.tireless.icons.carbon.person.user.Education
@@ -2266,14 +2347,32 @@ val Email: ImageVector
 val EmailNew: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.EmailNew
 
+val EmailUser: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.EmailUser
+
+val Emissions: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.Emissions
+
 val EmissionsManagement: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.EmissionsManagement
+
+val EnableStep: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.EnableStep
 
 val Encryption: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Encryption
 
+val EndToEndMonitoring: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.EndToEndMonitoring
+
 val EnergyRenewable: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.EnergyRenewable
+
+val EnergyReport: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.EnergyReport
+
+val EnergyWaste: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.EnergyWaste
 
 val Enterprise: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Enterprise
@@ -2311,6 +2410,9 @@ val EventChange: ImageVector
 val EventIncident: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.EventIncident
 
+val EventNumber: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.EventNumber
+
 val EventSchedule: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.EventSchedule
 
@@ -2329,6 +2431,9 @@ val ExamMode: ImageVector
 val ExecutableProgram: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ExecutableProgram
 
+val ExecutionHistory: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ExecutionHistory
+
 val Exit: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Exit
 
@@ -2337,6 +2442,12 @@ val ExpandAll: ImageVector
 
 val ExpandCategories: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ExpandCategories
+
+val ExpandScreen: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.ExpandScreen
+
+val ExpandScreenFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.ExpandScreenFilled
 
 val Explore: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Explore
@@ -2404,6 +2515,15 @@ val FaceWink: ImageVector
 val FaceWinkFilled: ImageVector
   get() = dev.tireless.icons.carbon.person.user.FaceWinkFilled
 
+val FacilityGroup: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.FacilityGroup
+
+val FacilityGroupAlternate: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.FacilityGroupAlternate
+
+val FacilityGroups: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FacilityGroups
+
 val Factor: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Factor
 
@@ -2422,14 +2542,17 @@ val FavoriteHalf: ImageVector
 val FeatureMembership: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.FeatureMembership
 
+val FeatureMembershipFilled: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.FeatureMembershipFilled
+
 val FeaturePicker: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.FeaturePicker
 
 val FeatureTyping: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.FeatureTyping
 
-val FeatureMembershipFilled: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.FeatureMembershipFilled
+val FeedbackDocumentation: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FeedbackDocumentation
 
 val FetchUpload: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.FetchUpload
@@ -2437,14 +2560,26 @@ val FetchUpload: ImageVector
 val FetchUploadCloud: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.FetchUploadCloud
 
+val FileChange: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FileChange
+
+val FileDiff: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FileDiff
+
 val FileStorage: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.FileStorage
+
+val FileX: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FileX
 
 val Filter: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Filter
 
 val FilterEdit: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.FilterEdit
+
+val FilterFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.FilterFilled
 
 val FilterRemove: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.FilterRemove
@@ -2533,6 +2668,12 @@ val Floorplan: ImageVector
 val Flow: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Flow
 
+val FlowBranch: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.FlowBranch
+
+val FlowConditional: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.FlowConditional
+
 val FlowConnection: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.FlowConnection
 
@@ -2542,11 +2683,17 @@ val FlowData: ImageVector
 val FlowLogsVpc: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.FlowLogsVpc
 
+val FlowMerge: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.FlowMerge
+
 val FlowModeler: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.FlowModeler
 
 val FlowModelerReference: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.FlowModelerReference
+
+val FlowSequence: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.FlowSequence
 
 val FlowStream: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.FlowStream
@@ -2626,6 +2773,12 @@ val Forward30: ImageVector
 val Forward5: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.Forward5
 
+val FourK: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FourK
+
+val FourKFilled: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.FourKFilled
+
 val Fragile: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Fragile
 
@@ -2637,6 +2790,9 @@ val Friendship: ImageVector
 
 val FruitBowl: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.FruitBowl
+
+val FuelCan: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.FuelCan
 
 val Function: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Function
@@ -2668,6 +2824,12 @@ val Gamification: ImageVector
 val GasStation: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.GasStation
 
+val GasStationDiesel: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.GasStationDiesel
+
+val GasStationEco: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.GasStationEco
+
 val GasStationFilled: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.GasStationFilled
 
@@ -2677,8 +2839,23 @@ val Gateway: ImageVector
 val GatewayApi: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.GatewayApi
 
+val GatewayExclusive: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.GatewayExclusive
+
+val GatewayInclusive: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.GatewayInclusive
+
+val GatewayInclusiveAlt: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.GatewayInclusiveAlt
+
 val GatewayMail: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.GatewayMail
+
+val GatewayParallel: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.GatewayParallel
+
+val GatewayParallelAlt: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.GatewayParallelAlt
 
 val GatewayPublic: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.GatewayPublic
@@ -2713,6 +2890,9 @@ val GeneratePdf: ImageVector
 val Gift: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Gift
 
+val GitRepo: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.GitRepo
+
 val GlobalFilters: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.GlobalFilters
 
@@ -2721,6 +2901,9 @@ val GlobalLoanAndTrial: ImageVector
 
 val Globe: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Globe
+
+val GlobePrivate: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.GlobePrivate
 
 val Gradient: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Gradient
@@ -2746,6 +2929,12 @@ val GroupAccount: ImageVector
 val GroupObjects: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.GroupObjects
 
+val GroupObjectsNew: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsNew
+
+val GroupObjectsSave: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsSave
+
 val GroupPresentation: ImageVector
   get() = dev.tireless.icons.carbon.person.user.GroupPresentation
 
@@ -2754,12 +2943,6 @@ val GroupResource: ImageVector
 
 val GroupSecurity: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.GroupSecurity
-
-val GroupObjectsNew: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsNew
-
-val GroupObjectsSave: ImageVector
-  get() = dev.tireless.icons.carbon.actions.formatting.GroupObjectsSave
 
 val Growth: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Growth
@@ -2773,11 +2956,17 @@ val GuiManagement: ImageVector
 val HD: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.HD
 
+val HDFilled: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.HDFilled
+
 val HDR: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.HDR
 
 val HTML: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.HTML
+
+val HTMLReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.HTMLReference
 
 val HTTP: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.HTTP
@@ -2799,9 +2988,6 @@ val Haze: ImageVector
 
 val HazeNight: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.HazeNight
-
-val HDFilled: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.HDFilled
 
 val Heading: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Heading
@@ -2833,6 +3019,9 @@ val HeatMapStocks: ImageVector
 val Helicopter: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Helicopter
 
+val Helmet: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.Helmet
+
 val Help: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.Help
 
@@ -2854,8 +3043,17 @@ val HexagonVerticalOutline: ImageVector
 val HexagonVerticalSolid: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.HexagonVerticalSolid
 
+val History: ImageVector
+  get() = dev.tireless.icons.carbon.planning.time.History
+
 val Home: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.Home
+
+val HorizontalLineDashed: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.HorizontalLineDashed
+
+val HorizontalLineSolid: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.HorizontalLineSolid
 
 val HorizontalView: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.HorizontalView
@@ -2871,9 +3069,6 @@ val Hotel: ImageVector
 
 val Hourglass: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.Hourglass
-
-val HTMLReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.HTMLReference
 
 val Humidity: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.Humidity
@@ -2896,6 +3091,12 @@ val IP: ImageVector
 val ISO: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.ISO
 
+val ISOFilled: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.ISOFilled
+
+val ISOOutline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.ISOOutline
+
 val IceAccretion: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.IceAccretion
 
@@ -2913,6 +3114,9 @@ val Identification: ImageVector
 
 val IfAction: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.IfAction
+
+val IfElse: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.IfElse
 
 val Image: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Image
@@ -2949,6 +3153,12 @@ val ImproveRelevance: ImageVector
 
 val InProgress: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.InProgress
+
+val InProgressError: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.InProgressError
+
+val InProgressWarning: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.InProgressWarning
 
 val IncidentReporter: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.IncidentReporter
@@ -2991,12 +3201,6 @@ val InformationSquareFilled: ImageVector
 
 val InfrastructureClassic: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.appcatalogue.InfrastructureClassic
-
-val InProgressError: ImageVector
-  get() = dev.tireless.icons.carbon.organization.status.InProgressError
-
-val InProgressWarning: ImageVector
-  get() = dev.tireless.icons.carbon.organization.status.InProgressWarning
 
 val Insert: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Insert
@@ -3085,12 +3289,6 @@ val IotConnect: ImageVector
 val IotPlatform: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.IotPlatform
 
-val ISOFilled: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.ISOFilled
-
-val ISOOutline: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.ISOOutline
-
 val ItemDefinition: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ItemDefinition
 
@@ -3102,6 +3300,15 @@ val JPG: ImageVector
 
 val JSON: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.JSON
+
+val JSONReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.JSONReference
+
+val Java: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Java
+
+val Jcl: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Jcl
 
 val JobDaemon: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.JobDaemon
@@ -3139,9 +3346,6 @@ val JoinRightOuter: ImageVector
 val JsError: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.JsError
 
-val JSONReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.JSONReference
-
 val JumpLink: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.JumpLink
 
@@ -3151,20 +3355,23 @@ val KEY: ImageVector
 val KeepDry: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.KeepDry
 
+val KeyValues: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.KeyValues
+
 val Keyboard: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Keyboard
 
 val KeyboardOff: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.KeyboardOff
 
+val Keychain: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Keychain
+
 val KioskDevice: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.KioskDevice
 
 val Kubelet: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Kubelet
-
-val Kubernetes: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Kubernetes
 
 val KubernetesControlPlaneNode: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.KubernetesControlPlaneNode
@@ -3319,6 +3526,12 @@ val LightFilled: ImageVector
 val Lightning: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.Lightning
 
+val LineThick: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.LineThick
+
+val LineThin: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.LineThin
+
 val Link: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Link
 
@@ -3397,6 +3610,9 @@ val LocationCurrent: ImageVector
 val LocationFilled: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.LocationFilled
 
+val LocationGroup: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.LocationGroup
+
 val LocationHazard: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.LocationHazard
 
@@ -3430,11 +3646,20 @@ val LocationStar: ImageVector
 val LocationStarFilled: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.LocationStarFilled
 
+val LocationSupplier: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.LocationSupplier
+
+val LocationSwitch: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.LocationSwitch
+
 val Locked: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.Locked
 
 val LockedAndBlocked: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.LockedAndBlocked
+
+val LockedFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.LockedFilled
 
 val LogicalPartition: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.LogicalPartition
@@ -3447,6 +3672,9 @@ val LogoAngular: ImageVector
 
 val LogoAnsibleCommunity: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoAnsibleCommunity
+
+val LogoAstradb: ImageVector
+  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoAstradb
 
 val LogoBluesky: ImageVector
   get() = dev.tireless.icons.carbon.brand.social.LogoBluesky
@@ -3505,8 +3733,17 @@ val LogoMastodon: ImageVector
 val LogoMedium: ImageVector
   get() = dev.tireless.icons.carbon.brand.social.LogoMedium
 
+val LogoMilvus: ImageVector
+  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoMilvus
+
+val LogoModelContextProtocol: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.LogoModelContextProtocol
+
 val LogoNpm: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoNpm
+
+val LogoOpensearch: ImageVector
+  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoOpensearch
 
 val LogoOpenshift: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoOpenshift
@@ -3520,17 +3757,14 @@ val LogoPython: ImageVector
 val LogoQuora: ImageVector
   get() = dev.tireless.icons.carbon.brand.social.LogoQuora
 
+val LogoRScript: ImageVector
+  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRScript
+
 val LogoReact: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoReact
 
-val LogoRedHatAiInstructlabOnIbmCloud: ImageVector
-  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRedHatAiInstructlabOnIbmCloud
-
 val LogoRedHatAnsible: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRedHatAnsible
-
-val LogoRScript: ImageVector
-  get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoRScript
 
 val LogoSketch: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoSketch
@@ -3549,9 +3783,6 @@ val LogoSvelte: ImageVector
 
 val LogoTumblr: ImageVector
   get() = dev.tireless.icons.carbon.brand.social.LogoTumblr
-
-val LogoTwitter: ImageVector
-  get() = dev.tireless.icons.carbon.brand.social.LogoTwitter
 
 val LogoVmware: ImageVector
   get() = dev.tireless.icons.carbon.brand.designanddevelopment.LogoVmware
@@ -3616,9 +3847,6 @@ val MacOption: ImageVector
 val MacShift: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.MacShift
 
-val MachineLearning: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.MachineLearning
-
 val MachineLearningModel: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.MachineLearningModel
 
@@ -3646,20 +3874,35 @@ val Map: ImageVector
 val MapBoundary: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.MapBoundary
 
+val MapBoundaryVegetation: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.MapBoundaryVegetation
+
 val MapCenter: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.MapCenter
 
 val MapIdentify: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.MapIdentify
 
-val MapBoundaryVegetation: ImageVector
-  get() = dev.tireless.icons.carbon.planning.weather.MapBoundaryVegetation
+val MappingClear: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.MappingClear
+
+val MappingHide: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.MappingHide
+
+val MappingShow: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.MappingShow
 
 val Marginal: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Marginal
 
 val MarineWarning: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.MarineWarning
+
+val Markdown: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Markdown
+
+val MaterialRequest: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.MaterialRequest
 
 val MathCurve: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.MathCurve
@@ -3696,6 +3939,15 @@ val MergeNode: ImageVector
 
 val MessageQueue: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.MessageQueue
+
+val MetadataDefinition: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataDefinition
+
+val MetadataDefinitionSemantic: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataDefinitionSemantic
+
+val MetadataUsage: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.MetadataUsage
 
 val Meter: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.Meter
@@ -3736,8 +3988,20 @@ val Milestone: ImageVector
 val MilitaryCamp: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.MilitaryCamp
 
+val MinimapOff: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.MinimapOff
+
+val MinimapOn: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.MinimapOn
+
 val Minimize: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Minimize
+
+val MinusPlus: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.MinusPlus
+
+val MissingDataWarning: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.MissingDataWarning
 
 val Misuse: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.Misuse
@@ -3799,6 +4063,12 @@ val ModelAlt: ImageVector
 val ModelBuilder: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ModelBuilder
 
+val ModelBuilderReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ModelBuilderReference
+
+val ModelContentDoc: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ModelContentDoc
+
 val ModelFoundation: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.ModelFoundation
 
@@ -3807,9 +4077,6 @@ val ModelReference: ImageVector
 
 val ModelTuned: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.ai.ModelTuned
-
-val ModelBuilderReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.ModelBuilderReference
 
 val ModifiedNewest: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ModifiedNewest
@@ -3867,6 +4134,9 @@ val Mysql: ImageVector
 
 val NameSpace: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.NameSpace
+
+val NamingConventions: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.NamingConventions
 
 val NavaidCivil: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.NavaidCivil
@@ -3979,6 +4249,9 @@ val NotAvailable: ImageVector
 val NotSent: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.NotSent
 
+val NotSentFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.NotSentFilled
+
 val Notebook: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Notebook
 
@@ -4005,9 +4278,6 @@ val NotificationOffFilled: ImageVector
 
 val NotificationsPaused: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.NotificationsPaused
-
-val NotSentFilled: ImageVector
-  get() = dev.tireless.icons.carbon.actions.operations.NotSentFilled
 
 val NullSign: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.NullSign
@@ -4087,6 +4357,9 @@ val ObservedHail: ImageVector
 val ObservedLightning: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.ObservedLightning
 
+val OffsetEnvironmental: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.OffsetEnvironmental
+
 val Omega: ImageVector
   get() = dev.tireless.icons.carbon.organization.alphanumeric.Omega
 
@@ -4117,6 +4390,9 @@ val OpenPanelRight: ImageVector
 val OpenPanelTop: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.OpenPanelTop
 
+val OpenStripe: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.OpenStripe
+
 val OperationsField: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.OperationsField
 
@@ -4128,6 +4404,15 @@ val Orchestrate: ImageVector
 
 val OrderDetails: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.OrderDetails
+
+val OrderServer: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.OrderServer
+
+val OrderStorm: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.OrderStorm
+
+val OrderStratus: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.OrderStratus
 
 val Ordinal: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Ordinal
@@ -4150,6 +4435,9 @@ val Overlay: ImageVector
 val PDF: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.PDF
 
+val PDFReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.PDFReference
+
 val PNG: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.PNG
 
@@ -4158,6 +4446,9 @@ val PPT: ImageVector
 
 val Package: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Package
+
+val PackageLibrary: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PackageLibrary
 
 val PackageNode: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.PackageNode
@@ -4198,8 +4489,17 @@ val PanelExpansion: ImageVector
 val Paragraph: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Paragraph
 
+val ParallelogramOutline: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.ParallelogramOutline
+
+val ParallelogramSolid: ImageVector
+  get() = dev.tireless.icons.carbon.actions.formatting.ParallelogramSolid
+
 val Parameter: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Parameter
+
+val ParameterAction: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ParameterAction
 
 val ParentChild: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ParentChild
@@ -4237,6 +4537,9 @@ val PartlyCloudyNight: ImageVector
 val Partnership: ImageVector
   get() = dev.tireless.icons.carbon.person.user.Partnership
 
+val PartyPopper: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.PartyPopper
+
 val PassengerDrinks: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.PassengerDrinks
 
@@ -4267,6 +4570,9 @@ val PauseOutlineFilled: ImageVector
 val PausePast: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.PausePast
 
+val PaymentMethods: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.PaymentMethods
+
 val PcnENode: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.PcnENode
 
@@ -4278,9 +4584,6 @@ val PcnPNode: ImageVector
 
 val PcnZNode: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.PcnZNode
-
-val PDFReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.PDFReference
 
 val Pedestrian: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Pedestrian
@@ -4462,6 +4765,9 @@ val PlayOutlineFilled: ImageVector
 val Playlist: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Playlist
 
+val Pli: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Pli
+
 val Plug: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Plug
 
@@ -4501,14 +4807,17 @@ val PortUsage: ImageVector
 val Portfolio: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.Portfolio
 
+val PortfolioGroups: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.PortfolioGroups
+
+val PortfolioManagement: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PortfolioManagement
+
 val Power: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.Power
 
-val PowerEnterprisePoolsMeteredCapacityIntegration: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PowerEnterprisePoolsMeteredCapacityIntegration
-
-val PowerVirtualServerDisasterRecoveryAutomation: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.PowerVirtualServerDisasterRecoveryAutomation
+val PreProdEnvironment: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.PreProdEnvironment
 
 val PresentationFile: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.PresentationFile
@@ -4543,6 +4852,15 @@ val PricingTraditional: ImageVector
 val Printer: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Printer
 
+val PriorityHigh: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.PriorityHigh
+
+val PriorityLow: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.PriorityLow
+
+val PrivateNetwork: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.PrivateNetwork
+
 val Process: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Process
 
@@ -4551,6 +4869,21 @@ val ProcessAutomate: ImageVector
 
 val Product: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Product
+
+val ProductCategories: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.ProductCategories
+
+val ProductionEnvironment: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ProductionEnvironment
+
+val ProductionService: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ProductionService
+
+val Program: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Program
+
+val ProgramAction: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ProgramAction
 
 val ProgressBar: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ProgressBar
@@ -4579,8 +4912,8 @@ val PunctuationCheck: ImageVector
 val Purchase: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Purchase
 
-val Qiskit: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.research.Qiskit
+val PurchasingOrganizations: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.PurchasingOrganizations
 
 val QqPlot: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.QqPlot
@@ -4663,6 +4996,9 @@ val ReadingGlasses: ImageVector
 val Receipt: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Receipt
 
+val ReceiptVerification: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.ReceiptVerification
+
 val RecentlyViewed: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.RecentlyViewed
 
@@ -4699,6 +5035,9 @@ val ReflectHorizontal: ImageVector
 val ReflectVertical: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.ReflectVertical
 
+val Refrigerant: ImageVector
+  get() = dev.tireless.icons.carbon.planning.travel.Refrigerant
+
 val Reminder: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.Reminder
 
@@ -4710,6 +5049,9 @@ val RemoteConnection: ImageVector
 
 val Renew: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Renew
+
+val RenewAlt: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.RenewAlt
 
 val Repeat: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Repeat
@@ -4735,8 +5077,17 @@ val RepoSourceCode: ImageVector
 val Report: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Report
 
+val ReportChart: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ReportChart
+
 val ReportData: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ReportData
+
+val ReportGrowth: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ReportGrowth
+
+val RepresentationTextual: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.RepresentationTextual
 
 val RequestQuote: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.RequestQuote
@@ -4791,6 +5142,9 @@ val Rewind30: ImageVector
 
 val Rewind5: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.Rewind5
+
+val Rexx: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.Rexx
 
 val RightPanelClose: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.RightPanelClose
@@ -4884,6 +5238,9 @@ val RuleDraft: ImageVector
 
 val RuleFilled: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.RuleFilled
+
+val RuleGroupingDataQuality: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.RuleGroupingDataQuality
 
 val RuleLocked: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.RuleLocked
@@ -4990,12 +5347,6 @@ val ScatterMatrix: ImageVector
 val Schematics: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Schematics
 
-val ScisControlTower: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ScisControlTower
-
-val ScisTransparentSupply: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ScisTransparentSupply
-
 val Scooter: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Scooter
 
@@ -5008,11 +5359,11 @@ val Screen: ImageVector
 val ScreenMap: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ScreenMap
 
-val ScreenOff: ImageVector
-  get() = dev.tireless.icons.carbon.actions.toggle.ScreenOff
-
 val ScreenMapSet: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ScreenMapSet
+
+val ScreenOff: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ScreenOff
 
 val Script: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Script
@@ -5050,6 +5401,9 @@ val SelectWindow: ImageVector
 val Send: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Send
 
+val SendActionUsage: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.SendActionUsage
+
 val SendAlt: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.SendAlt
 
@@ -5065,8 +5419,11 @@ val SendFilled: ImageVector
 val SendToBack: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.SendToBack
 
-val SendActionUsage: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.SendActionUsage
+val Sensor: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.Sensor
+
+val SequentialPalette: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.SequentialPalette
 
 val ServerDns: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ServerDns
@@ -5076,6 +5433,9 @@ val ServerProxy: ImageVector
 
 val ServerTime: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.ServerTime
+
+val ServerTimeUsage: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.ServerTimeUsage
 
 val ServerlessFleet: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.ServerlessFleet
@@ -5110,6 +5470,9 @@ val SettingsServices: ImageVector
 val SettingsView: ImageVector
   get() = dev.tireless.icons.carbon.actions.controls.SettingsView
 
+val Shadow: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Shadow
+
 val ShapeExcept: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.ShapeExcept
 
@@ -5133,6 +5496,15 @@ val Share: ImageVector
 
 val ShareKnowledge: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.ShareKnowledge
+
+val ShieldAlert: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.ShieldAlert
+
+val ShieldInfinity: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.ShieldInfinity
+
+val ShipmentDelivery: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.ShipmentDelivery
 
 val ShoppingBag: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.ShoppingBag
@@ -5287,26 +5659,29 @@ val Snowflake: ImageVector
 val Soccer: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Soccer
 
+val Socket: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.Socket
+
 val SoftwareResource: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.SoftwareResource
 
 val SoftwareResourceCluster: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.SoftwareResourceCluster
 
-val SoftwareResourceResource: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.SoftwareResourceResource
+val SoftwareResourceReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.SoftwareResourceReference
 
 val SoilMoisture: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.SoilMoisture
-
-val SoilTemperature: ImageVector
-  get() = dev.tireless.icons.carbon.planning.weather.SoilTemperature
 
 val SoilMoistureField: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.SoilMoistureField
 
 val SoilMoistureGlobal: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.SoilMoistureGlobal
+
+val SoilTemperature: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.SoilTemperature
 
 val SoilTemperatureField: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.SoilTemperatureField
@@ -5365,6 +5740,9 @@ val SquareFill: ImageVector
 val SquareOutline: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.SquareOutline
 
+val SquareSlash: ImageVector
+  get() = dev.tireless.icons.carbon.actions.controls.SquareSlash
+
 val SquareSolid: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.SquareSolid
 
@@ -5385,6 +5763,12 @@ val StarHalf: ImageVector
 
 val StarReview: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.StarReview
+
+val StateDefinition: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StateDefinition
+
+val StateExhibit: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StateExhibit
 
 val StayInside: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.StayInside
@@ -5428,14 +5812,23 @@ val StorageRequest: ImageVector
 val Store: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Store
 
+val Storm: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.commerce.Storm
+
 val StormTracker: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.StormTracker
 
 val StrategyPlay: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.StrategyPlay
 
+val Stratus: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.Stratus
+
 val Strawberry: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.Strawberry
+
+val StreamingEmbedded: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.StreamingEmbedded
 
 val StringInteger: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.StringInteger
@@ -5463,6 +5856,9 @@ val SubjectUsage: ImageVector
 
 val SubnetAclRules: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.SubnetAclRules
+
+val Subprocess: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.Subprocess
 
 val Subsetting: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Subsetting
@@ -5518,6 +5914,9 @@ val Swim: ImageVector
 val SwimlaneDVertical: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.SwimlaneDVertical
 
+val Switch: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Switch
+
 val SwitchLayer2: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.SwitchLayer2
 
@@ -5527,14 +5926,17 @@ val SwitchLayer3: ImageVector
 val Switcher: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.Switcher
 
+val Swot: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Swot
+
+val SwotFilled: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.SwotFilled
+
 val SyncSettings: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.SyncSettings
 
 val SysProvision: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.SysProvision
-
-val SysplexDistributor: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.SysplexDistributor
 
 val TIF: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TIF
@@ -5545,8 +5947,14 @@ val TSV: ImageVector
 val TXT: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TXT
 
+val TXTReference: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TXTReference
+
 val Table: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.Table
+
+val TableAdd: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.TableAdd
 
 val TableAlias: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TableAlias
@@ -5590,6 +5998,9 @@ val TagNone: ImageVector
 val Tank: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Tank
 
+val Target: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Target
+
 val Task: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Task
 
@@ -5602,11 +6013,23 @@ val TaskApproved: ImageVector
 val TaskAssetView: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskAssetView
 
+val TaskBlank: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TaskBlank
+
 val TaskComplete: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskComplete
 
+val TaskEdit: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TaskEdit
+
+val TaskHold: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TaskHold
+
 val TaskLocation: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskLocation
+
+val TaskProgress: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TaskProgress
 
 val TaskRemove: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskRemove
@@ -5619,6 +6042,9 @@ val TaskStar: ImageVector
 
 val TaskTools: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskTools
+
+val TaskUser: ImageVector
+  get() = dev.tireless.icons.carbon.organization.file.TaskUser
 
 val TaskView: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.TaskView
@@ -5758,11 +6184,17 @@ val TextLineSpacing: ImageVector
 val TextLink: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TextLink
 
+val TextLinkAnalysis: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.TextLinkAnalysis
+
 val TextLongParagraph: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.TextLongParagraph
 
 val TextMining: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TextMining
+
+val TextMiningApplier: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.TextMiningApplier
 
 val TextNewLine: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.TextNewLine
@@ -5800,12 +6232,6 @@ val TextVerticalAlignment: ImageVector
 val TextWrap: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.TextWrap
 
-val TextLinkAnalysis: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.TextLinkAnalysis
-
-val TextMiningApplier: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.TextMiningApplier
-
 val Theater: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.Theater
 
@@ -5821,20 +6247,20 @@ val Thumbnail2: ImageVector
 val ThumbsDown: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ThumbsDown
 
+val ThumbsDownFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ThumbsDownFilled
+
 val ThumbsUp: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUp
 
 val ThumbsUpDouble: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpDouble
 
-val ThumbsDownFilled: ImageVector
-  get() = dev.tireless.icons.carbon.actions.toggle.ThumbsDownFilled
+val ThumbsUpDoubleFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpDoubleFilled
 
 val ThumbsUpFilled: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpFilled
-
-val ThumbsUpDoubleFilled: ImageVector
-  get() = dev.tireless.icons.carbon.actions.toggle.ThumbsUpDoubleFilled
 
 val Thunderstorm: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.Thunderstorm
@@ -5857,6 +6283,12 @@ val Ticket: ImageVector
 val Tides: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.Tides
 
+val Tilde: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.Tilde
+
+val TildeLarge: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.TildeLarge
+
 val Time: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.Time
 
@@ -5866,11 +6298,26 @@ val TimeFilled: ImageVector
 val TimePlot: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TimePlot
 
+val Timeline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Timeline
+
 val Timer: ImageVector
   get() = dev.tireless.icons.carbon.planning.time.Timer
 
 val TimingBelt: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.TimingBelt
+
+val ToggleOff: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ToggleOff
+
+val ToggleOffFill: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ToggleOffFill
+
+val ToggleOn: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ToggleOn
+
+val ToggleOnFill: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.ToggleOnFill
 
 val ToolBox: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.ToolBox
@@ -5899,14 +6346,14 @@ val TornadoWarning: ImageVector
 val Touch1: ImageVector
   get() = dev.tireless.icons.carbon.person.senses.Touch1
 
-val Touch1Filled: ImageVector
-  get() = dev.tireless.icons.carbon.person.senses.Touch1Filled
-
 val Touch1Down: ImageVector
   get() = dev.tireless.icons.carbon.person.senses.Touch1Down
 
 val Touch1DownFilled: ImageVector
   get() = dev.tireless.icons.carbon.person.senses.Touch1DownFilled
+
+val Touch1Filled: ImageVector
+  get() = dev.tireless.icons.carbon.person.senses.Touch1Filled
 
 val Touch2: ImageVector
   get() = dev.tireless.icons.carbon.person.senses.Touch2
@@ -5919,6 +6366,9 @@ val TouchInteraction: ImageVector
 
 val Tour: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Tour
+
+val Trace: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.Trace
 
 val TrafficCone: ImageVector
   get() = dev.tireless.icons.carbon.planning.travel.TrafficCone
@@ -5970,6 +6420,9 @@ val TransformInstructions: ImageVector
 
 val TransformLanguage: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TransformLanguage
+
+val TransformPipeline: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.TransformPipeline
 
 val Transgender: ImageVector
   get() = dev.tireless.icons.carbon.person.user.Transgender
@@ -6034,14 +6487,17 @@ val TrophyFilled: ImageVector
 val TropicalStorm: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.TropicalStorm
 
-val TropicalWarning: ImageVector
-  get() = dev.tireless.icons.carbon.planning.weather.TropicalWarning
-
 val TropicalStormModelTracks: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.TropicalStormModelTracks
 
 val TropicalStormTracks: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.TropicalStormTracks
+
+val TropicalWarning: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.TropicalWarning
+
+val TryCatch: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.TryCatch
 
 val Tsq: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Tsq
@@ -6058,9 +6514,6 @@ val TwoFactorAuthentication: ImageVector
 val TwoPersonLift: ImageVector
   get() = dev.tireless.icons.carbon.enterprise.commerce.TwoPersonLift
 
-val TXTReference: ImageVector
-  get() = dev.tireless.icons.carbon.organization.file.TXTReference
-
 val TypePattern: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.TypePattern
 
@@ -6076,6 +6529,9 @@ val USB: ImageVector
 val Umbrella: ImageVector
   get() = dev.tireless.icons.carbon.tools.instruments.Umbrella
 
+val UnassignedWorkOrder: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.UnassignedWorkOrder
+
 val Undefined: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.Undefined
 
@@ -6084,6 +6540,9 @@ val UndefinedFilled: ImageVector
 
 val Undo: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.Undo
+
+val UnfoldOpen: ImageVector
+  get() = dev.tireless.icons.carbon.actions.operations.UnfoldOpen
 
 val UngroupObjects: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.UngroupObjects
@@ -6099,6 +6558,12 @@ val Unlink: ImageVector
 
 val Unlocked: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.Unlocked
+
+val UnlockedFilled: ImageVector
+  get() = dev.tireless.icons.carbon.actions.toggle.UnlockedFilled
+
+val Unplug: ImageVector
+  get() = dev.tireless.icons.carbon.actions.navigation.Unplug
 
 val Unsaved: ImageVector
   get() = dev.tireless.icons.carbon.actions.formatting.Unsaved
@@ -6126,6 +6591,9 @@ val UsageIncludedUseCase: ImageVector
 
 val UseCaseDefinition: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.UseCaseDefinition
+
+val UseCaseInclude: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.UseCaseInclude
 
 val UseCaseUsage: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.UseCaseUsage
@@ -6187,6 +6655,9 @@ val UserIdentification: ImageVector
 val UserMilitary: ImageVector
   get() = dev.tireless.icons.carbon.person.user.UserMilitary
 
+val UserMinus: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.UserMinus
+
 val UserMultiple: ImageVector
   get() = dev.tireless.icons.carbon.person.user.UserMultiple
 
@@ -6195,6 +6666,9 @@ val UserOnline: ImageVector
 
 val UserProfile: ImageVector
   get() = dev.tireless.icons.carbon.person.user.UserProfile
+
+val UserProfileAlt: ImageVector
+  get() = dev.tireless.icons.carbon.person.user.UserProfileAlt
 
 val UserRole: ImageVector
   get() = dev.tireless.icons.carbon.person.user.UserRole
@@ -6220,8 +6694,8 @@ val UserSponsor: ImageVector
 val UserXRay: ImageVector
   get() = dev.tireless.icons.carbon.person.user.UserXRay
 
-val UserProfileAlt: ImageVector
-  get() = dev.tireless.icons.carbon.person.user.UserProfileAlt
+val UtilityExpense: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.UtilityExpense
 
 val UvIndex: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.UvIndex
@@ -6307,8 +6781,14 @@ val VideoPlayer: ImageVector
 val View: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.View
 
+val ViewDefinition: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.ViewDefinition
+
 val ViewFilled: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ViewFilled
+
+val ViewMatrix: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ViewMatrix
 
 val ViewMode1: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ViewMode1
@@ -6325,8 +6805,17 @@ val ViewOff: ImageVector
 val ViewOffFilled: ImageVector
   get() = dev.tireless.icons.carbon.actions.toggle.ViewOffFilled
 
+val ViewTable: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.ViewTable
+
+val VintageMac: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.VintageMac
+
 val VirtualColumn: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.VirtualColumn
+
+val VirtualColumnKey: ImageVector
+  get() = dev.tireless.icons.carbon.organization.data.VirtualColumnKey
 
 val VirtualDesktop: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.VirtualDesktop
@@ -6337,11 +6826,8 @@ val VirtualMachine: ImageVector
 val VirtualPrivateCloud: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.VirtualPrivateCloud
 
-val VirtualColumnKey: ImageVector
-  get() = dev.tireless.icons.carbon.organization.data.VirtualColumnKey
-
-val VirtualPrivateCloudAlt: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.VirtualPrivateCloudAlt
+val VisualInspection: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.VisualInspection
 
 val VisualRecognition: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.VisualRecognition
@@ -6349,14 +6835,14 @@ val VisualRecognition: ImageVector
 val Vlan: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.Vlan
 
-val VlanIbm: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.appcatalogue.VlanIbm
-
 val VmdkDisk: ImageVector
   get() = dev.tireless.icons.carbon.organization.data.VmdkDisk
 
 val VoiceActivate: ImageVector
   get() = dev.tireless.icons.carbon.person.user.VoiceActivate
+
+val VoiceMode: ImageVector
+  get() = dev.tireless.icons.carbon.enterprise.ai.VoiceMode
 
 val Voicemail: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Voicemail
@@ -6430,6 +6916,9 @@ val WarningAltInvertedFilled: ImageVector
 val WarningDiamond: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.WarningDiamond
 
+val WarningDiamondFill: ImageVector
+  get() = dev.tireless.icons.carbon.organization.status.WarningDiamondFill
+
 val WarningFilled: ImageVector
   get() = dev.tireless.icons.carbon.organization.status.WarningFilled
 
@@ -6454,24 +6943,6 @@ val WarningSquareFilled: ImageVector
 val Watch: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Watch
 
-val Watson: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.Watson
-
-val WatsonMachineLearning: ImageVector
-  get() = dev.tireless.icons.carbon.brand.ibm.WatsonMachineLearning
-
-val Watsonx: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.Watsonx
-
-val WatsonxAi: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.WatsonxAi
-
-val WatsonxData: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.WatsonxData
-
-val WatsonxGovernance: ImageVector
-  get() = dev.tireless.icons.carbon.enterprise.ai.WatsonxGovernance
-
 val WaveDirection: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.WaveDirection
 
@@ -6484,9 +6955,6 @@ val WavePeriod: ImageVector
 val Waveform: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Waveform
 
-val WeatherStation: ImageVector
-  get() = dev.tireless.icons.carbon.planning.weather.WeatherStation
-
 val WeatherFrontCold: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.WeatherFrontCold
 
@@ -6496,8 +6964,8 @@ val WeatherFrontStationary: ImageVector
 val WeatherFrontWarm: ImageVector
   get() = dev.tireless.icons.carbon.planning.weather.WeatherFrontWarm
 
-val Webhook: ImageVector
-  get() = dev.tireless.icons.carbon.tools.technology.Webhook
+val WeatherStation: ImageVector
+  get() = dev.tireless.icons.carbon.planning.weather.WeatherStation
 
 val WebServicesCluster: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.WebServicesCluster
@@ -6517,6 +6985,9 @@ val WebServicesTask: ImageVector
 val WebServicesTaskDefinitionVersion: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.WebServicesTaskDefinitionVersion
 
+val Webhook: ImageVector
+  get() = dev.tireless.icons.carbon.tools.technology.Webhook
+
 val Websheet: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.Websheet
 
@@ -6535,6 +7006,9 @@ val Wifi: ImageVector
 val WifiBridge: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.WifiBridge
 
+val WifiBridgeAlt: ImageVector
+  get() = dev.tireless.icons.carbon.organization.systems.WifiBridgeAlt
+
 val WifiController: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.WifiController
 
@@ -6546,9 +7020,6 @@ val WifiOff: ImageVector
 
 val WifiSecure: ImageVector
   get() = dev.tireless.icons.carbon.organization.systems.WifiSecure
-
-val WifiBridgeAlt: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.WifiBridgeAlt
 
 val Wikis: ImageVector
   get() = dev.tireless.icons.carbon.tools.technology.Wikis
@@ -6622,17 +7093,8 @@ val YAxis: ImageVector
 val ZAxis: ImageVector
   get() = dev.tireless.icons.carbon.actions.operations.ZAxis
 
-val ZHyperLink: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ZHyperLink
-
 val ZIP: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.ZIP
-
-val ZLpar: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ZLpar
-
-val ZSystems: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ZSystems
 
 val ZIPReference: ImageVector
   get() = dev.tireless.icons.carbon.organization.file.ZIPReference
@@ -6657,9 +7119,3 @@ val ZoomOutArea: ImageVector
 
 val ZoomReset: ImageVector
   get() = dev.tireless.icons.carbon.actions.navigation.ZoomReset
-
-val Zos: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.Zos
-
-val ZosSysplex: ImageVector
-  get() = dev.tireless.icons.carbon.organization.systems.ZosSysplex

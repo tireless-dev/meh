@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-> `dev.tireless:meh` includes a compact set of core UI icons (`Icons.*` / `MehTheme.icons.*`) used by components. Add `dev.tireless:carbon-icons` if you need the full Carbon Design System icon catalog (`CarbonIcons.*` or `dev.tireless.icons.carbon.*`); it has no dependency on `meh` and can also be used standalone in any Compose project.
+> `dev.tireless:meh` includes a compact set of core UI icons (`Icons.*` / `MehTheme.icons.*`) used by components. Add `dev.tireless:carbon-icons` if you need the full Carbon Design System icon catalog (`CarbonIcons.*` or `dev.tireless.icons.carbon.*`); it has no dependency on `meh` and can also be used standalone in any Compose project. See [carbon-icons/README.md](carbon-icons/README.md) and [carbon-icons/EXCLUDED_ICONS.md](carbon-icons/EXCLUDED_ICONS.md) for details.
 
 ## Usage
 

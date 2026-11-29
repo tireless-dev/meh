@@ -9,7 +9,6 @@ import dev.tireless.icons.carbon.preview.IconPackEnterpriseAiPreview
 import dev.tireless.icons.carbon.preview.IconPackEnterpriseAppCataloguePreview
 import dev.tireless.icons.carbon.preview.IconPackEnterpriseCommercePreview
 import dev.tireless.icons.carbon.preview.IconPackEnterpriseHealthPreview
-import dev.tireless.icons.carbon.preview.IconPackEnterpriseResearchPreview
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -38,6 +37,4 @@ class EnterpriseIconSnapshotTest {
   @Test fun commerce() = captureIconPreview { IconPackEnterpriseCommercePreview() }
 
   @Test fun health() = captureIconPreview { IconPackEnterpriseHealthPreview() }
-
-  @Test fun research() = captureIconPreview { IconPackEnterpriseResearchPreview() }
 }
