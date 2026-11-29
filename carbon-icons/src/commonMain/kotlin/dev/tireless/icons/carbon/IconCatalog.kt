@@ -2,17 +2,17 @@
 // Copyright 2026 tireless.dev
 package dev.tireless.icons.carbon
 
-internal data class IconSubcategory(
+data class IconSubcategory(
   val name: String,
   val iconNames: List<String>,
 )
 
-internal data class IconCategory(
+data class IconCategory(
   val name: String,
   val subcategories: List<IconSubcategory>,
 )
 
-internal val iconCatalog: List<IconCategory> =
+val iconCatalog: List<IconCategory> =
   listOf(
     IconCategory(
       name = "Actions",

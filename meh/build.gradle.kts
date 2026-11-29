@@ -11,11 +11,11 @@ plugins {
   alias(libs.plugins.kotlin.compose)
   alias(libs.plugins.compose.multiplatform)
   alias(libs.plugins.android.kotlin.multiplatform.library)
-  alias(libs.plugins.spotless)
   alias(libs.plugins.roborazzi)
   alias(libs.plugins.kover)
   alias(libs.plugins.vanniktech.maven.publish)
   id("dev.tireless.preview-strip-plugin")
+  id("dev.tireless.spotless")
 }
 
 kotlin {
@@ -208,29 +208,6 @@ kotlin.targets.withType<KotlinNativeTarget>().configureEach {
         }
       }
     }
-  }
-}
-
-spotless {
-  kotlin {
-    target("src/**/*.kt")
-    ktlint()
-      .editorConfigOverride(
-        mapOf(
-          "compose_allowed_composition_locals" to "LocalColors,LocalSpacing,LocalSizes,LocalFontFamily,LocalIcons,LocalTone",
-        ),
-      ).customRuleSets(listOf("io.nlopez.compose.rules:ktlint:0.6.8"))
-    licenseHeader(
-      """
-      // SPDX-License-Identifier: Apache-2.0
-      // Copyright 2026 tireless.dev
-
-      """.trimIndent(),
-    )
-  }
-  kotlinGradle {
-    target("*.kts")
-    ktlint()
   }
 }
 

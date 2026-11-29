@@ -21,3 +21,5 @@ rootProject.name = "meh"
 
 include(":meh")
 include(":carbon-icons")
+include(":sample:shared")
+include(":sample:androidApp")
