@@ -1,7 +1,10 @@
+import org.gradle.api.tasks.bundling.Zip
 import org.gradle.jvm.tasks.Jar
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.plugin.mpp.Framework
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
+import java.net.URI
+import java.util.zip.ZipInputStream
 
 plugins {
   alias(libs.plugins.kotlin.multiplatform)
@@ -11,7 +14,7 @@ plugins {
   alias(libs.plugins.spotless)
   alias(libs.plugins.roborazzi)
   alias(libs.plugins.kover)
-  id("maven-publish")
+  alias(libs.plugins.vanniktech.maven.publish)
   id("dev.tireless.preview-strip-plugin")
 }
 
@@ -81,10 +84,77 @@ previewResourceStripping {
   resourcePackage.set("dev.tireless.meh.generated.resources")
 }
 
-group = "dev.tireless"
-version = "0.2603.0-SNAPTHOT"
+val previewFontDir = layout.projectDirectory.dir("src/commonMain/composeResources/font")
+val downloadPreviewFonts =
+  tasks.register("downloadPreviewFonts") {
+    description = "Downloads IBM Plex Sans SC/TC preview fonts if not already present locally."
+    group = "build setup"
 
-// Ensure required license/notice files end up in every jar (desktop, metadata, Android classes.jar, etc.)
+    val fontArchives =
+      mapOf(
+        "https://github.com/IBM/plex/releases/download/%40ibm/plex-sans-sc%401.1.0/ibm-plex-sans-sc.zip" to
+          setOf(
+            "IBMPlexSansSC-Light.ttf",
+            "IBMPlexSansSC-Regular.ttf",
+            "IBMPlexSansSC-SemiBold.ttf",
+          ),
+        "https://github.com/IBM/plex/releases/download/%40ibm/plex-sans-tc%401.1.1/ibm-plex-sans-tc.zip" to
+          setOf(
+            "IBMPlexSansTC-Light.ttf",
+            "IBMPlexSansTC-Regular.ttf",
+            "IBMPlexSansTC-SemiBold.ttf",
+          ),
+      )
+    val targetDir = previewFontDir.asFile
+
+    outputs.files(fontArchives.values.flatten().map { targetDir.resolve(it) })
+    onlyIf {
+      fontArchives.values.flatten().any { !targetDir.resolve(it).exists() }
+    }
+
+    doLast {
+      targetDir.mkdirs()
+      for ((url, expectedFiles) in fontArchives) {
+        val missing = expectedFiles.filterNot { targetDir.resolve(it).exists() }.toSet()
+        if (missing.isEmpty()) continue
+        logger.lifecycle("Downloading preview fonts from $url ...")
+        URI(url).toURL().openStream().buffered().use { stream ->
+          ZipInputStream(stream).use { zis ->
+            generateSequence { zis.nextEntry }.forEach { entry ->
+              val fileName = entry.name.substringAfterLast('/')
+              if (!entry.isDirectory && fileName in missing) {
+                targetDir.resolve(fileName).outputStream().buffered().use { out ->
+                  zis.copyTo(out)
+                }
+              }
+              zis.closeEntry()
+            }
+          }
+        }
+        val stillMissing = missing.filterNot { targetDir.resolve(it).exists() }
+        check(stillMissing.isEmpty()) {
+          "Failed to extract required preview fonts from $url: $stillMissing"
+        }
+      }
+    }
+  }
+
+tasks
+  .matching {
+    it.name in
+      setOf(
+        "copyNonXmlValueResourcesForCommonMain",
+        "generateResourceAccessorsForCommonMain",
+        "prepareComposeResourcesTaskForCommonMain",
+      )
+  }.configureEach {
+    dependsOn(downloadPreviewFonts)
+  }
+
+group = "dev.tireless"
+version = "0.1.0"
+
+// Ensure required license/notice files end up in every jar (desktop, metadata, sources, etc.) and Android AAR
 val bundledLicenseFiles =
   files(
     "LICENSE",
@@ -100,6 +170,17 @@ tasks.withType<Jar>().configureEach {
   }
   if (thirdPartyLicenseDir.isDirectory) {
     from(thirdPartyLicenseDir) { into("META-INF/licenses") }
+  }
+}
+
+tasks.withType<Zip>().configureEach {
+  if (name == "bundleAndroidMainAar") {
+    if (hasBundledLicenseFiles) {
+      from(bundledLicenseFiles) { into("META-INF") }
+    }
+    if (thirdPartyLicenseDir.isDirectory) {
+      from(thirdPartyLicenseDir) { into("META-INF/licenses") }
+    }
   }
 }
 
@@ -166,31 +247,44 @@ kover {
     }
   }
 }
-publishing {
-  repositories {
-    mavenLocal()
+
+mavenPublishing {
+  publishToMavenCentral()
+
+  if (
+    providers.gradleProperty("signingInMemoryKey").isPresent ||
+    providers.environmentVariable("ORG_GRADLE_PROJECT_signingInMemoryKey").isPresent ||
+    providers.gradleProperty("signing.keyId").isPresent
+  ) {
+    signAllPublications()
   }
-  publications.withType<MavenPublication> {
-    pom {
-      name.set("meh")
-      description.set("A Compose Multiplatform UI library")
+
+  coordinates(group.toString(), "meh", version.toString())
+
+  pom {
+    name.set("meh")
+    description.set("A Compose Multiplatform UI library following Carbon Design System v11 guidelines")
+    inceptionYear.set("2025")
+    url.set("https://github.com/tireless-dev/meh")
+    licenses {
+      license {
+        name.set("The Apache License, Version 2.0")
+        url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
+        distribution.set("repo")
+      }
+    }
+    developers {
+      developer {
+        id.set("tireless-dev")
+        name.set("Jerry Shang")
+        email.set("jerryshang@gmail.com")
+        url.set("https://tireless.dev")
+      }
+    }
+    scm {
       url.set("https://github.com/tireless-dev/meh")
-      licenses {
-        license {
-          name.set("The Apache License, Version 2.0")
-          url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
-        }
-      }
-      developers {
-        developer {
-          name.set("Jerry Shang")
-          email.set("jerryshang@gmail.com")
-          url.set("https://tireless.dev")
-        }
-      }
-      scm {
-        url.set("https://github.com/tireless-dev/meh")
-      }
+      connection.set("scm:git:git://github.com/tireless-dev/meh.git")
+      developerConnection.set("scm:git:ssh://git@github.com/tireless-dev/meh.git")
     }
   }
 }
