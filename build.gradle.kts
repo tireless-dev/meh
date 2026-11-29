@@ -218,7 +218,7 @@ spotless {
         mapOf(
           "compose_allowed_composition_locals" to "LocalColors,LocalSpacing,LocalSizes,LocalFontFamily,LocalIcons,LocalTone",
         ),
-      ).customRuleSets(listOf("io.nlopez.compose.rules:ktlint:0.5.9"))
+      ).customRuleSets(listOf("io.nlopez.compose.rules:ktlint:0.6.8"))
     licenseHeader(
       """
       // SPDX-License-Identifier: Apache-2.0
