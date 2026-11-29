@@ -1,14 +1,11 @@
+import org.gradle.accessors.dm.LibrariesForLibs
+
 plugins {
   id("com.diffplug.spotless")
 }
 
-val composeRulesCoordinate =
-  versionCatalogs
-    .named("libs")
-    .findLibrary("ktlint-compose-rules")
-    .get()
-    .get()
-    .toString()
+val libs = the<LibrariesForLibs>()
+val composeRulesCoordinate = libs.ktlint.compose.rules.get().toString()
 
 spotless {
   if (project != rootProject) {

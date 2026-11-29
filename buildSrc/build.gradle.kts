@@ -10,4 +10,5 @@ repositories {
 
 dependencies {
   implementation(libs.spotless.gradle.plugin)
+  implementation(files(libs.javaClass.superclass.protectionDomain.codeSource.location))
 }
