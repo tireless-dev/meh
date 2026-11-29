@@ -1,66 +1,104 @@
 # meh
 
-A Compose Multiplatform UI library.
+A Compose Multiplatform UI library implementing [Carbon Design System v11](https://carbondesignsystem.com/) components using Compose Foundation APIs (no Material dependency required).
+
+See [components.md](components.md) for the full checklist of all 44 implemented components.
 
 ## Platforms
 
-- Android
-- iOS (arm64, x64, simulator)
-- Desktop (JVM)
+- Android (minSdk 24)
+- iOS (`iosArm64`, `iosSimulatorArm64`)
+- Desktop (JVM 17)
 
 ## Installation
 
-Add the dependency to your project:
+Add the dependency from Maven Central:
 
 ```kotlin
 // settings.gradle.kts
 repositories {
-    mavenLocal() // or mavenCentral() when published
+    mavenCentral()
 }
 
-// build.gradle.kts (KMP)
+// build.gradle.kts (Kotlin Multiplatform)
 commonMain.dependencies {
-    implementation("dev.tireless:meh:<version>")
+    implementation("dev.tireless:meh:0.1.0")
 }
 
 // build.gradle.kts (Android only)
 dependencies {
-    implementation("dev.tireless:meh:<version>")
+    implementation("dev.tireless:meh:0.1.0")
 }
 ```
 
 ## Usage
 
+Wrap your UI in `MehTheme` and use any component from `dev.tireless.meh.component`:
+
 ```kotlin
-import dev.tireless.meh.Meh
+import androidx.compose.runtime.Composable
+import dev.tireless.meh.component.Button
+import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.theme.MehTheme
 
 @Composable
-fun MyScreen() {
-    Meh(text = "Hello!")
+fun App() {
+    MehTheme {
+        Button(
+            text = "Get started",
+            onClick = { /* handle click */ },
+            kind = ButtonKind.Primary,
+        )
+    }
 }
 ```
 
-## Build
+## Build & Test
 
 ```bash
-./gradlew assembleRelease        # Android
-./gradlew compileKotlinDesktop   # Desktop
-./gradlew publishToMavenLocal    # Publish to ~/.m2
+./gradlew bundleAndroidMainAar             # Build Android AAR
+./gradlew compileKotlinDesktop             # Build Desktop JVM
+./gradlew compileKotlinIosArm64            # Build iOS ARM64
+./gradlew compileKotlinIosSimulatorArm64   # Build iOS Simulator
+./gradlew testAndroidHostTest              # Run unit & Roborazzi snapshot tests
+./gradlew koverVerify                      # Verify test coverage threshold
+./gradlew spotlessCheck                    # Check code formatting & license headers
+./gradlew spotlessApply                    # Auto-fix code formatting
+./gradlew publishToMavenLocal              # Publish all variants to ~/.m2
 ```
 
-## Development
+## Fonts
 
-```bash
-./gradlew spotlessCheck          # Check code formatting
-./gradlew spotlessApply          # Auto-fix formatting
-```
+`meh` does **not** bundle any `.ttf` font files in published artifacts (preview fonts are stripped automatically by `PreviewResourceStripPlugin`). By default, `MehTheme` uses the platform sans-serif font family, or you can pass your own `fontFamily` to `MehTheme(fontFamily = ...)`.
+
+For local `@Preview` rendering and Roborazzi snapshot tests, the `downloadPreviewFonts` Gradle task automatically downloads the required **IBM Plex Sans SC/TC** `.ttf` files (licensed under the [SIL Open Font License 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)) into `src/commonMain/composeResources/font/` if they are not already present locally.
 
 ## License
 
 ```
-Copyright 2025 tireless.dev
+Copyright 2025-2026 tireless.dev
 
 Licensed under the Apache License, Version 2.0
 ```
 
-See [LICENSE](LICENSE) for details.
+See [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details.
+
+## Acknowledgment & Copyright Notice (Carbon Design System)
+
+This project bundles vector icons derived from the Carbon Design System.
+The Carbon icons and design assets are licensed under the Apache License 2.0.
+All copyrights for Carbon assets are owned by IBM.
+
+- Carbon Icons Copyright © IBM Corp.
+- Licensed under: Apache License, Version 2.0 (see [third-party-licenses/carbon-icons-ibm-Apache-2.0.txt](third-party-licenses/carbon-icons-ibm-Apache-2.0.txt))
+- Official website: https://carbondesignsystem.com/
+
+Please make sure to comply with the terms of the Apache 2.0 License and retain this attribution in
+any distribution of this project.
+
+## Unofficial Implementation Disclaimer
+
+This project is an **independent**, **unofficial implementation** that provides Compose Multiplatform
+components following the Carbon Design System guidelines.
+It is **not affiliated with, endorsed by, or associated with IBM or the official Carbon Design
+System team**.
