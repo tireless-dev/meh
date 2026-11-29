@@ -46,6 +46,7 @@ import dev.tireless.meh.sample.screens.DataDisplayContent
 import dev.tireless.meh.sample.screens.FeedbackAndOverlaysContent
 import dev.tireless.meh.sample.screens.FoundationsContent
 import dev.tireless.meh.sample.screens.InputsAndControlsContent
+import dev.tireless.meh.sample.screens.MobileContent
 import dev.tireless.meh.theme.MehTheme
 import dev.tireless.meh.theme.Tone
 import dev.tireless.meh.theme.gray30
@@ -371,6 +372,12 @@ private fun SampleRouteContent(
     SampleRoute.PopoversAndTooltips,
     -> {
       FeedbackAndOverlaysContent(route = route)
+    }
+
+    SampleRoute.MobileNavigation,
+    SampleRoute.MobileSheetsAndActions,
+    -> {
+      MobileContent(route = route)
     }
 
     SampleRoute.CarbonIconsBrowser -> {

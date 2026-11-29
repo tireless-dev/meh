@@ -50,3 +50,15 @@ Done criteria for each component:
 | [UI shell header](https://carbondesignsystem.com/building-blocks/core/components/ui-shell-header) | [x] | [x] | [x] | Includes `Header`, `HeaderNavItem`, `HeaderGlobalAction` |
 | [UI shell left panel](https://carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel) | [x] | [x] | [x] | Includes `SideNav`, `SideNavItem`, `SideNavMenu`, `SideNavMenuItem`, `SideNavDivider` |
 | [UI shell right panel](https://carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel) | [x] | [x] | [x] | Includes `HeaderPanel`, `SwitcherItem`, `SwitcherDivider` |
+
+## Mobile Extensions
+
+Mobile-first components extending Carbon Design System v11 tokens, typography, and sharp `0.dp` geometry for Android and iOS scenarios.
+
+| Component | Carbon Tokens | Snapshots | Done | Remark |
+| :--- | :---: | :---: | :---: | :--- |
+| Badge | [x] | [x] | [x] | Includes `Badge` (dot, count, text) and `BadgedBox` |
+| Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
+| Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
+| Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |

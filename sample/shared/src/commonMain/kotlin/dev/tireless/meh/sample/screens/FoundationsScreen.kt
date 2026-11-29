@@ -157,6 +157,13 @@ private fun OverviewScreen(
           icon = CarbonIcons.TextSelection,
           onClick = { onNavigate(SampleRoute.TextInputs) },
         )
+        QuickLinkCard(
+          title = "Mobile Extensions",
+          description = "Top app bar, bottom navigation, bottom sheet, FAB, and pill badge.",
+          badge = "Mobile",
+          icon = CarbonIcons.ApplicationMobile,
+          onClick = { onNavigate(SampleRoute.MobileNavigation) },
+        )
       }
     }
 

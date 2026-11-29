@@ -15,6 +15,7 @@ enum class SampleGroup(
   DataDisplay("Data Display", CarbonIcons.TableSplit),
   FeedbackAndStatus("Feedback & Status", CarbonIcons.Notification),
   Overlays("Overlays", CarbonIcons.Popup),
+  Mobile("Mobile", CarbonIcons.ApplicationMobile),
 }
 
 enum class SampleRoute(
@@ -156,6 +157,18 @@ enum class SampleRoute(
     title = "Popover, Tooltip & Toggletip",
     subtitle = "Anchored popovers, hover tooltips, definition tooltips, and toggletips",
     group = SampleGroup.Overlays,
+  ),
+
+  // Mobile
+  MobileNavigation(
+    title = "Top App Bar & Bottom Nav",
+    subtitle = "Mobile top app bars across surfaces and bottom navigation bars with badges",
+    group = SampleGroup.Mobile,
+  ),
+  MobileSheetsAndActions(
+    title = "Bottom Sheet, FAB & Badge",
+    subtitle = "Modal bottom sheets, floating action buttons, and pill-shaped badges",
+    group = SampleGroup.Mobile,
   ),
 
   // Carbon Icons

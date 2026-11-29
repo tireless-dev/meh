@@ -1,0 +1,504 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2026 tireless.dev
+package dev.tireless.meh.sample.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import dev.tireless.meh.component.Badge
+import dev.tireless.meh.component.BadgeKind
+import dev.tireless.meh.component.BadgedBox
+import dev.tireless.meh.component.BottomNavigation
+import dev.tireless.meh.component.BottomNavigationItem
+import dev.tireless.meh.component.BottomSheet
+import dev.tireless.meh.component.BottomSheetSurface
+import dev.tireless.meh.component.Button
+import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.component.ExtendedFloatingActionButton
+import dev.tireless.meh.component.FabKind
+import dev.tireless.meh.component.FabSize
+import dev.tireless.meh.component.FloatingActionButton
+import dev.tireless.meh.component.Icon
+import dev.tireless.meh.component.Text
+import dev.tireless.meh.component.TextInput
+import dev.tireless.meh.component.Toggle
+import dev.tireless.meh.component.TopAppBar
+import dev.tireless.meh.component.TopAppBarAction
+import dev.tireless.meh.component.TopAppBarSurface
+import dev.tireless.meh.sample.SampleRoute
+import dev.tireless.meh.sample.ShowcasePage
+import dev.tireless.meh.sample.ShowcaseSection
+import dev.tireless.meh.theme.ControlSize
+import dev.tireless.meh.theme.IconSize
+import dev.tireless.meh.theme.MehTheme
+
+@Composable
+fun MobileContent(route: SampleRoute) {
+  when (route) {
+    SampleRoute.MobileNavigation -> MobileNavigationScreen()
+    SampleRoute.MobileSheetsAndActions -> MobileSheetsAndActionsScreen()
+    else -> Unit
+  }
+}
+
+@Composable
+private fun MobileNavigationScreen() {
+  var centerTitle by remember { mutableStateOf(false) }
+  var selectedTab by remember { mutableIntStateOf(0) }
+  var alwaysShowLabel by remember { mutableStateOf(true) }
+  var lastAction by remember { mutableStateOf("Tap any bar action or tab to test") }
+
+  val tabs = listOf("Overview", "Activity", "Files", "Settings")
+
+  ShowcasePage(
+    title = SampleRoute.MobileNavigation.title,
+    subtitle = SampleRoute.MobileNavigation.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Top App Bar",
+      description = "Mobile 56dp app bar supporting Background, Layer, and Inverse surfaces, subtitles, and badged actions.",
+    ) {
+      Toggle(
+        toggled = centerTitle,
+        onToggledChange = { centerTitle = it },
+        label = "Center title",
+      )
+
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        TopAppBar(
+          title = "Deployments",
+          subtitle = "us-east-1 • production",
+          navigationIcon = MehTheme.icons.ChevronLeft,
+          navigationContentDescription = "Back",
+          onNavigationClick = { lastAction = "Back tapped" },
+          centerTitle = centerTitle,
+          surface = TopAppBarSurface.Background,
+          actions = {
+            TopAppBarAction(
+              icon = MehTheme.icons.Search,
+              contentDescription = "Search",
+              onClick = { lastAction = "Search tapped" },
+            )
+            TopAppBarAction(
+              icon = MehTheme.icons.Notification,
+              contentDescription = "Notifications",
+              onClick = { lastAction = "Notifications tapped" },
+              badge = { Badge(count = 4) },
+            )
+          },
+        )
+
+        TopAppBar(
+          title = "Settings",
+          navigationIcon = MehTheme.icons.Close,
+          navigationContentDescription = "Close",
+          onNavigationClick = { lastAction = "Close tapped" },
+          centerTitle = centerTitle,
+          surface = TopAppBarSurface.Layer,
+          actions = {
+            TopAppBarAction(
+              icon = MehTheme.icons.OverflowMenuVertical,
+              contentDescription = "More options",
+              onClick = { lastAction = "More options tapped" },
+            )
+          },
+        )
+
+        TopAppBar(
+          title = "Cluster overview",
+          navigationIcon = MehTheme.icons.Menu,
+          navigationContentDescription = "Menu",
+          onNavigationClick = { lastAction = "Menu tapped" },
+          centerTitle = centerTitle,
+          surface = TopAppBarSurface.Inverse,
+          actions = {
+            TopAppBarAction(
+              icon = MehTheme.icons.Filter,
+              contentDescription = "Filter",
+              onClick = { lastAction = "Filter tapped" },
+            )
+            TopAppBarAction(
+              icon = MehTheme.icons.Settings,
+              contentDescription = "Settings",
+              onClick = { lastAction = "Settings tapped" },
+            )
+          },
+        )
+      }
+
+      Text(
+        text = lastAction,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "Bottom Navigation",
+      description = "56dp bottom tab bar with Carbon's 3dp top active indicator, badges, and optional active-only labels.",
+    ) {
+      Toggle(
+        toggled = alwaysShowLabel,
+        onToggledChange = { alwaysShowLabel = it },
+        label = "Always show labels",
+      )
+
+      Column(
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .fillMaxWidth()
+            .border(1.dp, MehTheme.colors.borderSubtle01)
+            .background(MehTheme.colors.background),
+      ) {
+        Box(
+          modifier = Modifier.fillMaxWidth().height(120.dp),
+          contentAlignment = Alignment.Center,
+        ) {
+          Text(
+            text = "Active destination: ${tabs[selectedTab]}",
+            style = MehTheme.typography.body01,
+            color = MehTheme.colors.textPrimary,
+          )
+        }
+
+        BottomNavigation {
+          BottomNavigationItem(
+            label = "Overview",
+            icon = MehTheme.icons.Dashboard,
+            selected = selectedTab == 0,
+            alwaysShowLabel = alwaysShowLabel,
+            onClick = {
+              selectedTab = 0
+              lastAction = "Switched to Overview"
+            },
+          )
+          BottomNavigationItem(
+            label = "Activity",
+            icon = MehTheme.icons.Activity,
+            selected = selectedTab == 1,
+            alwaysShowLabel = alwaysShowLabel,
+            onClick = {
+              selectedTab = 1
+              lastAction = "Switched to Activity"
+            },
+            badge = { Badge(count = 7) },
+          )
+          BottomNavigationItem(
+            label = "Files",
+            icon = MehTheme.icons.Folder,
+            selectedIcon = MehTheme.icons.FolderOpen,
+            selected = selectedTab == 2,
+            alwaysShowLabel = alwaysShowLabel,
+            onClick = {
+              selectedTab = 2
+              lastAction = "Switched to Files"
+            },
+          )
+          BottomNavigationItem(
+            label = "Settings",
+            icon = MehTheme.icons.Settings,
+            selected = selectedTab == 3,
+            alwaysShowLabel = alwaysShowLabel,
+            onClick = {
+              selectedTab = 3
+              lastAction = "Switched to Settings"
+            },
+            badge = { Badge(kind = BadgeKind.Primary) },
+          )
+        }
+      }
+    }
+  }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun MobileSheetsAndActionsScreen() {
+  var showFilterSheet by remember { mutableStateOf(false) }
+  var showDangerSheet by remember { mutableStateOf(false) }
+  var selectedRegion by remember { mutableStateOf("us-east-1") }
+  var fabExpanded by remember { mutableStateOf(true) }
+  var fabClicks by remember { mutableIntStateOf(0) }
+  var badgeCount by remember { mutableIntStateOf(5) }
+  var sheetStatus by remember { mutableStateOf("Tap a button to open a modal bottom sheet") }
+
+  ShowcasePage(
+    title = SampleRoute.MobileSheetsAndActions.title,
+    subtitle = SampleRoute.MobileSheetsAndActions.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Bottom Sheet",
+      description = "Modal bottom sheets with drag-to-dismiss, scrim dismissal, and flush Carbon footer actions.",
+    ) {
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Button(
+          text = "Open Filter Sheet",
+          onClick = { showFilterSheet = true },
+        )
+        Button(
+          text = "Open Danger Sheet",
+          kind = ButtonKind.Danger.Primary,
+          onClick = { showDangerSheet = true },
+        )
+      }
+
+      Text(
+        text = sheetStatus,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+
+      BottomSheetSurface(
+        label = "Inline preview",
+        title = "Deployment region",
+        onDismissRequest = { sheetStatus = "Inline close tapped" },
+        secondaryButtonText = "Reset",
+        onSecondaryButtonClick = {
+          selectedRegion = "us-east-1"
+          sheetStatus = "Region reset to us-east-1"
+        },
+        primaryButtonText = "Apply",
+        onPrimaryButtonClick = { sheetStatus = "Applied region: $selectedRegion" },
+        modifier = Modifier.border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        TextInput(
+          value = selectedRegion,
+          onValueChange = { selectedRegion = it },
+          label = "Region",
+        )
+      }
+    }
+
+    ShowcaseSection(
+      title = "Floating Action Button",
+      description = "Sharp 0dp Carbon FABs across Primary, Secondary, Tertiary, and Danger kinds, plus collapsible extended FAB.",
+    ) {
+      Toggle(
+        toggled = fabExpanded,
+        onToggledChange = { fabExpanded = it },
+        label = "Extended FAB expanded",
+      )
+
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        FloatingActionButton(
+          icon = MehTheme.icons.Add,
+          contentDescription = "Primary FAB",
+          kind = FabKind.Primary,
+          onClick = { fabClicks++ },
+        )
+        FloatingActionButton(
+          icon = MehTheme.icons.Filter,
+          contentDescription = "Secondary FAB",
+          kind = FabKind.Secondary,
+          onClick = { fabClicks++ },
+        )
+        FloatingActionButton(
+          icon = MehTheme.icons.Search,
+          contentDescription = "Tertiary FAB",
+          kind = FabKind.Tertiary,
+          onClick = { fabClicks++ },
+        )
+        FloatingActionButton(
+          icon = MehTheme.icons.TrashCan,
+          contentDescription = "Danger FAB",
+          kind = FabKind.Danger,
+          onClick = { fabClicks++ },
+        )
+        FloatingActionButton(
+          icon = MehTheme.icons.Add,
+          contentDescription = "Small FAB",
+          size = FabSize.Small,
+          onClick = { fabClicks++ },
+        )
+        FloatingActionButton(
+          icon = MehTheme.icons.Add,
+          contentDescription = "Large FAB",
+          size = FabSize.Large,
+          onClick = { fabClicks++ },
+        )
+      }
+
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        ExtendedFloatingActionButton(
+          text = "New deployment",
+          icon = MehTheme.icons.Add,
+          expanded = fabExpanded,
+          onClick = { fabClicks++ },
+        )
+        ExtendedFloatingActionButton(
+          text = "Export logs",
+          icon = MehTheme.icons.Download,
+          kind = FabKind.Secondary,
+          expanded = fabExpanded,
+          onClick = { fabClicks++ },
+        )
+      }
+
+      Text(
+        text = "FAB clicks: $fabClicks",
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "Badge & BadgedBox",
+      description = "Pill-rounded notification counters, custom text labels, circular status dots, and icon anchoring.",
+    ) {
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Button(
+          text = "+1",
+          size = ControlSize.Small,
+          onClick = { badgeCount++ },
+        )
+        Button(
+          text = "+25",
+          kind = ButtonKind.Secondary,
+          size = ControlSize.Small,
+          onClick = { badgeCount += 25 },
+        )
+        Button(
+          text = "Clear",
+          kind = ButtonKind.Tertiary,
+          size = ControlSize.Small,
+          onClick = { badgeCount = 0 },
+        )
+      }
+
+      Row(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing06),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier.padding(top = MehTheme.spacing.spacing02),
+      ) {
+        BadgedBox(badge = { Badge(count = badgeCount) }) {
+          Icon(
+            image = MehTheme.icons.Notification,
+            size = IconSize.Medium,
+            tint = MehTheme.colors.iconPrimary,
+          )
+        }
+        BadgedBox(badge = { Badge(count = badgeCount, kind = BadgeKind.Primary) }) {
+          Icon(
+            image = MehTheme.icons.Document,
+            size = IconSize.Medium,
+            tint = MehTheme.colors.iconPrimary,
+          )
+        }
+        BadgedBox(badge = { Badge(kind = BadgeKind.Success) }) {
+          Icon(
+            image = MehTheme.icons.UserAvatar,
+            size = IconSize.Medium,
+            tint = MehTheme.colors.iconPrimary,
+          )
+        }
+      }
+
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Badge(count = badgeCount, showZero = true, kind = BadgeKind.Danger)
+        Badge(count = 12, kind = BadgeKind.Primary)
+        Badge(count = 120, kind = BadgeKind.Neutral)
+        Badge(text = "NEW", kind = BadgeKind.Success)
+        Badge(text = "!", kind = BadgeKind.Warning)
+      }
+    }
+  }
+
+  if (showFilterSheet) {
+    BottomSheet(
+      label = "Filter results",
+      title = "Deployment region",
+      onDismissRequest = {
+        showFilterSheet = false
+        sheetStatus = "Filter sheet dismissed"
+      },
+      secondaryButtonText = "Cancel",
+      onSecondaryButtonClick = {
+        showFilterSheet = false
+        sheetStatus = "Filter sheet cancelled"
+      },
+      primaryButtonText = "Apply",
+      onPrimaryButtonClick = {
+        showFilterSheet = false
+        sheetStatus = "Applied region: $selectedRegion"
+      },
+    ) {
+      Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04)) {
+        Text(
+          text = "Swipe down or tap the backdrop to dismiss this sheet.",
+          style = MehTheme.typography.body01,
+          color = MehTheme.colors.textPrimary,
+        )
+        TextInput(
+          value = selectedRegion,
+          onValueChange = { selectedRegion = it },
+          label = "Region",
+        )
+      }
+    }
+  }
+
+  if (showDangerSheet) {
+    BottomSheet(
+      label = "Destructive action",
+      title = "Delete workspace?",
+      danger = true,
+      onDismissRequest = {
+        showDangerSheet = false
+        sheetStatus = "Danger sheet dismissed"
+      },
+      secondaryButtonText = "Cancel",
+      onSecondaryButtonClick = {
+        showDangerSheet = false
+        sheetStatus = "Deletion cancelled"
+      },
+      primaryButtonText = "Delete",
+      onPrimaryButtonClick = {
+        showDangerSheet = false
+        sheetStatus = "Workspace deletion confirmed"
+      },
+    ) {
+      Text(
+        text = "This permanently removes all clusters and audit logs in this workspace.",
+        style = MehTheme.typography.body01,
+        color = MehTheme.colors.textPrimary,
+      )
+    }
+  }
+}
