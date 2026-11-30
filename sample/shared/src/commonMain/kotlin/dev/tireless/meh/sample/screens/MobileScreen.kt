@@ -39,18 +39,26 @@ import dev.tireless.meh.component.BottomSheet
 import dev.tireless.meh.component.BottomSheetSurface
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.component.DividerEmphasis
 import dev.tireless.meh.component.EmptyState
 import dev.tireless.meh.component.ExtendedFloatingActionButton
 import dev.tireless.meh.component.FabKind
 import dev.tireless.meh.component.FabPosition
 import dev.tireless.meh.component.FabSize
 import dev.tireless.meh.component.FloatingActionButton
+import dev.tireless.meh.component.HorizontalDivider
 import dev.tireless.meh.component.Icon
+import dev.tireless.meh.component.PullToRefreshBox
 import dev.tireless.meh.component.Scaffold
+import dev.tireless.meh.component.SkeletonAvatar
+import dev.tireless.meh.component.SkeletonPlaceholder
+import dev.tireless.meh.component.SkeletonText
 import dev.tireless.meh.component.Snackbar
 import dev.tireless.meh.component.SnackbarHost
 import dev.tireless.meh.component.SnackbarHostState
-import dev.tireless.meh.component.SnackbarResult
+import dev.tireless.meh.component.SwipeAction
+import dev.tireless.meh.component.SwipeActionKind
+import dev.tireless.meh.component.SwipeToAction
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.TextInput
 import dev.tireless.meh.component.Tile
@@ -58,12 +66,14 @@ import dev.tireless.meh.component.Toggle
 import dev.tireless.meh.component.TopAppBar
 import dev.tireless.meh.component.TopAppBarAction
 import dev.tireless.meh.component.TopAppBarSurface
+import dev.tireless.meh.component.VerticalDivider
 import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
 import dev.tireless.meh.theme.ControlSize
 import dev.tireless.meh.theme.IconSize
 import dev.tireless.meh.theme.MehTheme
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 @Composable
@@ -73,6 +83,7 @@ fun MobileContent(route: SampleRoute) {
     SampleRoute.MobileSheetsAndActions -> MobileSheetsAndActionsScreen()
     SampleRoute.MobileScaffoldAndFeedback -> MobileScaffoldAndFeedbackScreen()
     SampleRoute.MobileActionSheetAndDisplay -> MobileActionSheetAndDisplayScreen()
+    SampleRoute.MobileGesturesAndSkeleton -> MobileGesturesAndSkeletonScreen()
     else -> Unit
   }
 }
@@ -795,5 +806,214 @@ private fun MobileActionSheetAndDisplayScreen() {
       actions = sheetActions,
       onDismissRequest = { showActionSheet = false },
     )
+  }
+}
+
+@Composable
+private fun MobileGesturesAndSkeletonScreen() {
+  val scope = rememberCoroutineScope()
+  var isRefreshing by remember { mutableStateOf(false) }
+  var refreshCount by remember { mutableIntStateOf(0) }
+  var swipeMessage by remember { mutableStateOf("Swipe rows horizontally to reveal Carbon actions") }
+  var loadingSkeleton by remember { mutableStateOf(true) }
+
+  ShowcasePage(
+    title = SampleRoute.MobileGesturesAndSkeleton.title,
+    subtitle = SampleRoute.MobileGesturesAndSkeleton.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Pull to Refresh",
+      description = "Nested-scroll pull-to-refresh container with Carbon loading indicator and progress hairline.",
+    ) {
+      Button(
+        text = if (isRefreshing) "Refreshing..." else "Trigger Refresh",
+        size = ControlSize.Small,
+        enabled = !isRefreshing,
+        onClick = {
+          scope.launch {
+            isRefreshing = true
+            delay(1_200L)
+            refreshCount++
+            isRefreshing = false
+          }
+        },
+      )
+
+      Box(
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .fillMaxWidth()
+            .height(160.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01)
+            .background(MehTheme.colors.background),
+      ) {
+        PullToRefreshBox(
+          isRefreshing = isRefreshing,
+          onRefresh = {
+            scope.launch {
+              isRefreshing = true
+              delay(1_200L)
+              refreshCount++
+              isRefreshing = false
+            }
+          },
+        ) {
+          Column(
+            modifier = Modifier.fillMaxWidth().padding(MehTheme.spacing.spacing05),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
+          ) {
+            Text(
+              text = "Completed refreshes: $refreshCount",
+              style = MehTheme.typography.headingCompact01,
+              color = MehTheme.colors.textPrimary,
+            )
+            Text(
+              text = "Pull down or tap the button above to trigger a refresh cycle.",
+              style = MehTheme.typography.body01,
+              color = MehTheme.colors.textSecondary,
+            )
+          }
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Swipe to Action",
+      description = "Drag rows left or right to reveal sharp Carbon action tiles.",
+    ) {
+      Text(
+        text = swipeMessage,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+
+      Column(
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .fillMaxWidth()
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        SwipeToAction(
+          startActions =
+            listOf(
+              SwipeAction(
+                label = "Export",
+                icon = MehTheme.icons.Download,
+                kind = SwipeActionKind.Primary,
+                onClick = { swipeMessage = "Exported prod-us-east-1" },
+              ),
+            ),
+          endActions =
+            listOf(
+              SwipeAction(
+                label = "Copy",
+                icon = MehTheme.icons.Copy,
+                kind = SwipeActionKind.Secondary,
+                onClick = { swipeMessage = "Copied prod-us-east-1 ID" },
+              ),
+              SwipeAction(
+                label = "Delete",
+                icon = MehTheme.icons.TrashCan,
+                kind = SwipeActionKind.Danger,
+                onClick = { swipeMessage = "Deleted prod-us-east-1" },
+              ),
+            ),
+        ) {
+          Column(
+            modifier =
+              Modifier
+                .fillMaxWidth()
+                .background(MehTheme.colors.background)
+                .padding(MehTheme.spacing.spacing05),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01),
+          ) {
+            Text(
+              text = "prod-us-east-1",
+              style = MehTheme.typography.headingCompact01,
+              color = MehTheme.colors.textPrimary,
+            )
+            Text(
+              text = "Swipe left for Copy/Delete or right for Export",
+              style = MehTheme.typography.label01,
+              color = MehTheme.colors.textSecondary,
+            )
+          }
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Skeleton",
+      description = "Pulsing Carbon skeleton placeholders backed by skeletonBackground and skeletonElement tokens.",
+    ) {
+      Toggle(
+        toggled = loadingSkeleton,
+        onToggledChange = { loadingSkeleton = it },
+        label = "Show skeleton loading state",
+      )
+
+      if (loadingSkeleton) {
+        Column(
+          modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+          verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        ) {
+          Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+            verticalAlignment = Alignment.CenterVertically,
+          ) {
+            SkeletonAvatar(size = AvatarSize.Large)
+            SkeletonText(lines = 2, modifier = Modifier.weight(1f))
+          }
+          SkeletonPlaceholder(modifier = Modifier.fillMaxWidth().height(64.dp))
+        }
+      } else {
+        Row(
+          modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+          horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Blue)
+          Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01)) {
+            Text(text = "Jerry Shang", style = MehTheme.typography.headingCompact01)
+            Text(
+              text = "Loaded profile content",
+              style = MehTheme.typography.label01,
+              color = MehTheme.colors.textSecondary,
+            )
+          }
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Divider",
+      description = "Horizontal and vertical 1dp Carbon hairline dividers across Subtle, Layer, and Strong emphases.",
+    ) {
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Text(text = "Subtle", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+        HorizontalDivider(emphasis = DividerEmphasis.Subtle)
+        Text(text = "Layer", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+        HorizontalDivider(emphasis = DividerEmphasis.Layer)
+        Text(text = "Strong (indented)", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+        HorizontalDivider(emphasis = DividerEmphasis.Strong, startIndent = 32.dp)
+        Row(
+          modifier = Modifier.height(28.dp).padding(top = MehTheme.spacing.spacing02),
+          horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          Text(text = "Overview", style = MehTheme.typography.label01)
+          VerticalDivider(emphasis = DividerEmphasis.Layer)
+          Text(text = "Metrics", style = MehTheme.typography.label01)
+          VerticalDivider(emphasis = DividerEmphasis.Strong)
+          Text(text = "Logs", style = MehTheme.typography.label01)
+        }
+      }
+    }
   }
 }

@@ -62,8 +62,12 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
+| Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| Pull to refresh | [x] | [x] | [x] | Includes `PullToRefreshBox` and `PullToRefreshIndicator` |
 | Scaffold | [x] | [x] | [x] | Coordinates `topBar`, `bottomBar`, `floatingActionButton`, `snackbarHost`, and content insets |
+| Skeleton | [x] | [x] | [x] | Includes `SkeletonPlaceholder`, `SkeletonText`, and `SkeletonAvatar` |
 | Snackbar | [x] | [x] | [x] | Includes `Snackbar`, `SnackbarHost`, and `SnackbarHostState` |
+| Swipe to action | [x] | [x] | [x] | Includes `SwipeToAction`, `SwipeAction`, and `SwipeActionKind` |
 | Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |

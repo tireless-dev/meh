@@ -180,6 +180,11 @@ enum class SampleRoute(
     subtitle = "Contextual action sheets, user avatars with presence dots, and empty states",
     group = SampleGroup.Mobile,
   ),
+  MobileGesturesAndSkeleton(
+    title = "Gestures, Skeleton & Divider",
+    subtitle = "Pull-to-refresh, swipe-to-action rows, skeleton loaders, and hairline dividers",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(

@@ -378,6 +378,7 @@ private fun SampleRouteContent(
     SampleRoute.MobileSheetsAndActions,
     SampleRoute.MobileScaffoldAndFeedback,
     SampleRoute.MobileActionSheetAndDisplay,
+    SampleRoute.MobileGesturesAndSkeleton,
     -> {
       MobileContent(route = route)
     }
