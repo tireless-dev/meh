@@ -185,6 +185,11 @@ enum class SampleRoute(
     subtitle = "Pull-to-refresh, swipe-to-action rows, skeleton loaders, and hairline dividers",
     group = SampleGroup.Mobile,
   ),
+  MobileChipsDrawerAndOtp(
+    title = "Chips, Drawer, OTP & Pager",
+    subtitle = "Filter chips, modal navigation drawer, OTP verification input, and page indicators",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(

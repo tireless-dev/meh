@@ -62,9 +62,13 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
+| Chip | [x] | [x] | [x] | Includes `FilterChip` and scrollable `ChipGroup` |
 | Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| Navigation drawer | [x] | [x] | [x] | Includes `NavigationDrawerSurface`, `ModalNavigationDrawer`, `NavigationDrawerItem`, `NavigationDrawerSectionHeader` |
+| OTP input | [x] | [x] | [x] | Includes `OtpInput` with discrete Carbon cells, masking, validation, and `onComplete` |
+| Page indicator | [x] | [x] | [x] | Includes `PageIndicator` across `Bars`, `Dots`, and `Counter` styles |
 | Pull to refresh | [x] | [x] | [x] | Includes `PullToRefreshBox` and `PullToRefreshIndicator` |
 | Scaffold | [x] | [x] | [x] | Coordinates `topBar`, `bottomBar`, `floatingActionButton`, `snackbarHost`, and content insets |
 | Skeleton | [x] | [x] | [x] | Includes `SkeletonPlaceholder`, `SkeletonText`, and `SkeletonAvatar` |

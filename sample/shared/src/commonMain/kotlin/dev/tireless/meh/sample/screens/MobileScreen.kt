@@ -39,15 +39,24 @@ import dev.tireless.meh.component.BottomSheet
 import dev.tireless.meh.component.BottomSheetSurface
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.component.ChipGroup
 import dev.tireless.meh.component.DividerEmphasis
 import dev.tireless.meh.component.EmptyState
 import dev.tireless.meh.component.ExtendedFloatingActionButton
 import dev.tireless.meh.component.FabKind
 import dev.tireless.meh.component.FabPosition
 import dev.tireless.meh.component.FabSize
+import dev.tireless.meh.component.FilterChip
 import dev.tireless.meh.component.FloatingActionButton
 import dev.tireless.meh.component.HorizontalDivider
 import dev.tireless.meh.component.Icon
+import dev.tireless.meh.component.ModalNavigationDrawer
+import dev.tireless.meh.component.NavigationDrawerItem
+import dev.tireless.meh.component.NavigationDrawerSectionHeader
+import dev.tireless.meh.component.NavigationDrawerSurface
+import dev.tireless.meh.component.OtpInput
+import dev.tireless.meh.component.PageIndicator
+import dev.tireless.meh.component.PageIndicatorStyle
 import dev.tireless.meh.component.PullToRefreshBox
 import dev.tireless.meh.component.Scaffold
 import dev.tireless.meh.component.SkeletonAvatar
@@ -84,6 +93,7 @@ fun MobileContent(route: SampleRoute) {
     SampleRoute.MobileScaffoldAndFeedback -> MobileScaffoldAndFeedbackScreen()
     SampleRoute.MobileActionSheetAndDisplay -> MobileActionSheetAndDisplayScreen()
     SampleRoute.MobileGesturesAndSkeleton -> MobileGesturesAndSkeletonScreen()
+    SampleRoute.MobileChipsDrawerAndOtp -> MobileChipsDrawerAndOtpScreen()
     else -> Unit
   }
 }
@@ -1012,6 +1022,212 @@ private fun MobileGesturesAndSkeletonScreen() {
           Text(text = "Metrics", style = MehTheme.typography.label01)
           VerticalDivider(emphasis = DividerEmphasis.Strong)
           Text(text = "Logs", style = MehTheme.typography.label01)
+        }
+      }
+    }
+  }
+}
+
+@Composable
+private fun MobileChipsDrawerAndOtpScreen() {
+  var selectedFilters by remember { mutableStateOf(setOf("All")) }
+  var currentPage by remember { mutableIntStateOf(1) }
+  var otpCode by remember { mutableStateOf("482") }
+  var maskedOtp by remember { mutableStateOf(false) }
+  var drawerOpen by remember { mutableStateOf(false) }
+  var drawerDestination by remember { mutableStateOf("Overview") }
+
+  val toggleFilter: (String) -> Unit = { filter ->
+    selectedFilters =
+      if (filter in selectedFilters) {
+        selectedFilters - filter
+      } else {
+        selectedFilters + filter
+      }
+  }
+
+  ShowcasePage(
+    title = SampleRoute.MobileChipsDrawerAndOtp.title,
+    subtitle = SampleRoute.MobileChipsDrawerAndOtp.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Filter Chips",
+      description = "Horizontally scrollable Carbon filter chips with inverse selected surface and optional counts.",
+    ) {
+      ChipGroup {
+        FilterChip(
+          label = "All",
+          selected = "All" in selectedFilters,
+          count = 24,
+          onClick = { toggleFilter("All") },
+        )
+        FilterChip(
+          label = "Healthy",
+          selected = "Healthy" in selectedFilters,
+          count = 18,
+          onClick = { toggleFilter("Healthy") },
+        )
+        FilterChip(
+          label = "Degraded",
+          selected = "Degraded" in selectedFilters,
+          count = 4,
+          onClick = { toggleFilter("Degraded") },
+        )
+        FilterChip(
+          label = "Alerts",
+          selected = "Alerts" in selectedFilters,
+          icon = MehTheme.icons.Notification,
+          onClick = { toggleFilter("Alerts") },
+        )
+      }
+      Text(
+        text = "Selected: ${if (selectedFilters.isEmpty()) "None" else selectedFilters.joinToString()}",
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "OTP Input",
+      description = "Discrete Carbon verification code cells supporting numeric input, masking, and error validation.",
+    ) {
+      Toggle(
+        toggled = maskedOtp,
+        onToggledChange = { maskedOtp = it },
+        label = "Mask digits",
+      )
+      OtpInput(
+        value = otpCode,
+        onValueChange = { otpCode = it },
+        length = 6,
+        masked = maskedOtp,
+        label = "Verification code",
+        helperText = "Entered: ${otpCode.ifEmpty { "(empty)" }}",
+      )
+    }
+
+    ShowcaseSection(
+      title = "Page Indicator",
+      description = "Bars, Dots, and Counter styles for onboarding and carousels.",
+    ) {
+      Row(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+        verticalAlignment = Alignment.CenterVertically,
+      ) {
+        Button(
+          text = "Prev",
+          kind = ButtonKind.Secondary,
+          size = ControlSize.Small,
+          enabled = currentPage > 0,
+          onClick = { currentPage = (currentPage - 1).coerceAtLeast(0) },
+        )
+        Button(
+          text = "Next",
+          size = ControlSize.Small,
+          enabled = currentPage < 4,
+          onClick = { currentPage = (currentPage + 1).coerceAtMost(4) },
+        )
+      }
+      Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04)) {
+        PageIndicator(
+          pageCount = 5,
+          currentPage = currentPage,
+          style = PageIndicatorStyle.Bars,
+          onPageClick = { currentPage = it },
+        )
+        PageIndicator(
+          pageCount = 5,
+          currentPage = currentPage,
+          style = PageIndicatorStyle.Dots,
+          onPageClick = { currentPage = it },
+        )
+        PageIndicator(
+          pageCount = 5,
+          currentPage = currentPage,
+          style = PageIndicatorStyle.Counter,
+        )
+      }
+    }
+
+    ShowcaseSection(
+      title = "Modal Navigation Drawer",
+      description = "Theme-aware Carbon mobile drawer with header, section labels, active indicator, and scrim dismissal.",
+    ) {
+      Box(
+        modifier =
+          Modifier
+            .widthIn(max = 420.dp)
+            .fillMaxWidth()
+            .height(360.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        ModalNavigationDrawer(
+          open = drawerOpen,
+          onDismissRequest = { drawerOpen = false },
+          drawerContent = {
+            NavigationDrawerSurface(
+              width = 240.dp,
+              header = {
+                Text(text = "Workspace", style = MehTheme.typography.headingCompact02)
+              },
+              footer = {
+                Text(
+                  text = "meh v0.2.0",
+                  style = MehTheme.typography.label01,
+                  color = MehTheme.colors.textHelper,
+                )
+              },
+            ) {
+              NavigationDrawerSectionHeader(title = "MENU")
+              NavigationDrawerItem(
+                label = "Overview",
+                icon = MehTheme.icons.Dashboard,
+                selected = drawerDestination == "Overview",
+                onClick = {
+                  drawerDestination = "Overview"
+                  drawerOpen = false
+                },
+              )
+              NavigationDrawerItem(
+                label = "Activity",
+                icon = MehTheme.icons.Activity,
+                selected = drawerDestination == "Activity",
+                badge = { Badge(count = 6) },
+                onClick = {
+                  drawerDestination = "Activity"
+                  drawerOpen = false
+                },
+              )
+              NavigationDrawerItem(
+                label = "Settings",
+                icon = MehTheme.icons.Settings,
+                selected = drawerDestination == "Settings",
+                onClick = {
+                  drawerDestination = "Settings"
+                  drawerOpen = false
+                },
+              )
+            }
+          },
+        ) {
+          Column(modifier = Modifier.fillMaxWidth()) {
+            TopAppBar(
+              title = drawerDestination,
+              navigationIcon = MehTheme.icons.Menu,
+              navigationContentDescription = "Open drawer",
+              onNavigationClick = { drawerOpen = true },
+            )
+            Column(
+              modifier = Modifier.padding(MehTheme.spacing.spacing05),
+              verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+            ) {
+              Text(
+                text = "Tap the menu icon to open the modal drawer.",
+                style = MehTheme.typography.body01,
+                color = MehTheme.colors.textSecondary,
+              )
+            }
+          }
         }
       }
     }
