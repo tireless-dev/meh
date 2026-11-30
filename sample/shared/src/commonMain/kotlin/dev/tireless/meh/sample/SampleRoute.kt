@@ -190,6 +190,11 @@ enum class SampleRoute(
     subtitle = "Filter chips, modal navigation drawer, OTP verification input, and page indicators",
     group = SampleGroup.Mobile,
   ),
+  MobileRailBannerListAndTimeline(
+    title = "Rail, Banner, List & Timeline",
+    subtitle = "Adaptive navigation rail, top status banners, mobile list rows, and activity timeline",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(

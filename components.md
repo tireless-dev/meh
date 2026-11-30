@@ -60,13 +60,16 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Action sheet | [x] | [x] | [x] | Includes `ActionSheetSurface`, modal `ActionSheet`, and `ActionSheetAction` |
 | Avatar | [x] | [x] | [x] | Includes `Avatar` (initials, icon, custom content, status badge), `AvatarSize`, `AvatarColor` |
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
+| Banner | [x] | [x] | [x] | Includes flush top-of-screen `Banner` across `Info`, `Success`, `Warning`, `Error`, and `Inverse` kinds |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
 | Chip | [x] | [x] | [x] | Includes `FilterChip` and scrollable `ChipGroup` |
 | Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| List item | [x] | [x] | [x] | Includes touch-friendly `ListItem` with overline, headline, supporting text, leading & trailing slots |
 | Navigation drawer | [x] | [x] | [x] | Includes `NavigationDrawerSurface`, `ModalNavigationDrawer`, `NavigationDrawerItem`, `NavigationDrawerSectionHeader` |
+| Navigation rail | [x] | [x] | [x] | Includes adaptive vertical `NavigationRail` and `NavigationRailItem` |
 | OTP input | [x] | [x] | [x] | Includes `OtpInput` with discrete Carbon cells, masking, validation, and `onComplete` |
 | Page indicator | [x] | [x] | [x] | Includes `PageIndicator` across `Bars`, `Dots`, and `Counter` styles |
 | Pull to refresh | [x] | [x] | [x] | Includes `PullToRefreshBox` and `PullToRefreshIndicator` |
@@ -74,4 +77,5 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Skeleton | [x] | [x] | [x] | Includes `SkeletonPlaceholder`, `SkeletonText`, and `SkeletonAvatar` |
 | Snackbar | [x] | [x] | [x] | Includes `Snackbar`, `SnackbarHost`, and `SnackbarHostState` |
 | Swipe to action | [x] | [x] | [x] | Includes `SwipeToAction`, `SwipeAction`, and `SwipeActionKind` |
+| Timeline | [x] | [x] | [x] | Includes vertical `Timeline`, `TimelineItem`, `TimelineEntry`, and `TimelineStatus` |
 | Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |

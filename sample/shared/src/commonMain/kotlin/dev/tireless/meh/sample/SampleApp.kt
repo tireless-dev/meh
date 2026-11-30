@@ -380,6 +380,7 @@ private fun SampleRouteContent(
     SampleRoute.MobileActionSheetAndDisplay,
     SampleRoute.MobileGesturesAndSkeleton,
     SampleRoute.MobileChipsDrawerAndOtp,
+    SampleRoute.MobileRailBannerListAndTimeline,
     -> {
       MobileContent(route = route)
     }

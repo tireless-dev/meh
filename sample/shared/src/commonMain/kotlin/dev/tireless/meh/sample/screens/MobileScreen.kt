@@ -33,6 +33,8 @@ import dev.tireless.meh.component.AvatarSize
 import dev.tireless.meh.component.Badge
 import dev.tireless.meh.component.BadgeKind
 import dev.tireless.meh.component.BadgedBox
+import dev.tireless.meh.component.Banner
+import dev.tireless.meh.component.BannerKind
 import dev.tireless.meh.component.BottomNavigation
 import dev.tireless.meh.component.BottomNavigationItem
 import dev.tireless.meh.component.BottomSheet
@@ -50,10 +52,13 @@ import dev.tireless.meh.component.FilterChip
 import dev.tireless.meh.component.FloatingActionButton
 import dev.tireless.meh.component.HorizontalDivider
 import dev.tireless.meh.component.Icon
+import dev.tireless.meh.component.ListItem
 import dev.tireless.meh.component.ModalNavigationDrawer
 import dev.tireless.meh.component.NavigationDrawerItem
 import dev.tireless.meh.component.NavigationDrawerSectionHeader
 import dev.tireless.meh.component.NavigationDrawerSurface
+import dev.tireless.meh.component.NavigationRail
+import dev.tireless.meh.component.NavigationRailItem
 import dev.tireless.meh.component.OtpInput
 import dev.tireless.meh.component.PageIndicator
 import dev.tireless.meh.component.PageIndicatorStyle
@@ -71,6 +76,9 @@ import dev.tireless.meh.component.SwipeToAction
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.TextInput
 import dev.tireless.meh.component.Tile
+import dev.tireless.meh.component.Timeline
+import dev.tireless.meh.component.TimelineEntry
+import dev.tireless.meh.component.TimelineStatus
 import dev.tireless.meh.component.Toggle
 import dev.tireless.meh.component.TopAppBar
 import dev.tireless.meh.component.TopAppBarAction
@@ -82,6 +90,7 @@ import dev.tireless.meh.sample.ShowcaseSection
 import dev.tireless.meh.theme.ControlSize
 import dev.tireless.meh.theme.IconSize
 import dev.tireless.meh.theme.MehTheme
+import dev.tireless.meh.theme.ToggleSize
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
@@ -94,6 +103,7 @@ fun MobileContent(route: SampleRoute) {
     SampleRoute.MobileActionSheetAndDisplay -> MobileActionSheetAndDisplayScreen()
     SampleRoute.MobileGesturesAndSkeleton -> MobileGesturesAndSkeletonScreen()
     SampleRoute.MobileChipsDrawerAndOtp -> MobileChipsDrawerAndOtpScreen()
+    SampleRoute.MobileRailBannerListAndTimeline -> MobileRailBannerListAndTimelineScreen()
     else -> Unit
   }
 }
@@ -1230,6 +1240,213 @@ private fun MobileChipsDrawerAndOtpScreen() {
           }
         }
       }
+    }
+  }
+}
+
+@Composable
+private fun MobileRailBannerListAndTimelineScreen() {
+  var railTab by remember { mutableIntStateOf(0) }
+  var showInfoBanner by remember { mutableStateOf(true) }
+  var offlineToggle by remember { mutableStateOf(true) }
+  var lastEvent by remember { mutableStateOf("Interact with the rail, banner, or list items") }
+  val railDestinations = listOf("Overview", "Activity", "Files")
+
+  ShowcasePage(
+    title = SampleRoute.MobileRailBannerListAndTimeline.title,
+    subtitle = SampleRoute.MobileRailBannerListAndTimeline.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Navigation Rail",
+      description = "Adaptive 72dp vertical rail for tablets, foldables, and landscape mobile screens.",
+    ) {
+      Row(
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .fillMaxWidth()
+            .height(300.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01)
+            .background(MehTheme.colors.background),
+      ) {
+        NavigationRail(
+          header = {
+            FloatingActionButton(
+              icon = MehTheme.icons.Add,
+              contentDescription = "New cluster",
+              size = FabSize.Small,
+              onClick = { lastEvent = "Rail FAB tapped" },
+            )
+          },
+          footer = {
+            Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Blue)
+          },
+        ) {
+          NavigationRailItem(
+            label = "Overview",
+            icon = MehTheme.icons.Dashboard,
+            selected = railTab == 0,
+            onClick = { railTab = 0 },
+          )
+          NavigationRailItem(
+            label = "Activity",
+            icon = MehTheme.icons.Activity,
+            selected = railTab == 1,
+            badge = { Badge(count = 5) },
+            onClick = { railTab = 1 },
+          )
+          NavigationRailItem(
+            label = "Files",
+            icon = MehTheme.icons.Folder,
+            selected = railTab == 2,
+            onClick = { railTab = 2 },
+          )
+        }
+
+        Box(
+          modifier = Modifier.weight(1f).padding(MehTheme.spacing.spacing05),
+          contentAlignment = Alignment.Center,
+        ) {
+          Text(
+            text = "Active rail destination: ${railDestinations[railTab]}",
+            style = MehTheme.typography.body01,
+            color = MehTheme.colors.textPrimary,
+          )
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Banner",
+      description = "Flush top-of-screen mobile status banners across Info, Success, Warning, Error, and Inverse kinds.",
+    ) {
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        if (showInfoBanner) {
+          Banner(
+            message = "A new app update is ready to install.",
+            kind = BannerKind.Info,
+            actionLabel = "Update",
+            onActionClick = { lastEvent = "Update tapped" },
+            onDismiss = { showInfoBanner = false },
+          )
+        } else {
+          Button(
+            text = "Restore Info Banner",
+            size = ControlSize.Small,
+            onClick = { showInfoBanner = true },
+          )
+        }
+        Banner(
+          message = "You are viewing cached data while offline.",
+          kind = BannerKind.Warning,
+          actionLabel = "Retry",
+          onActionClick = { lastEvent = "Retry tapped" },
+        )
+        Banner(
+          message = "Scheduled maintenance tonight at 02:00 UTC.",
+          kind = BannerKind.Inverse,
+          actionLabel = "Details",
+          onActionClick = { lastEvent = "Details tapped" },
+        )
+      }
+      Text(
+        text = lastEvent,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "List Item",
+      description = "56dp touch-friendly mobile list & settings rows with avatars, icons, badges, and toggles.",
+    ) {
+      Column(
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .fillMaxWidth()
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        ListItem(
+          overline = "ACCOUNT",
+          headline = "Jerry Shang",
+          supportingText = "jerry@tireless.dev • Organization admin",
+          leadingContent = {
+            Avatar(
+              initials = "JS",
+              size = AvatarSize.Large,
+              color = AvatarColor.Blue,
+              badge = { Badge(kind = BadgeKind.Success) },
+            )
+          },
+          trailingContent = {
+            Icon(
+              image = MehTheme.icons.ChevronRight,
+              size = IconSize.Small,
+              tint = MehTheme.colors.iconSecondary,
+            )
+          },
+          onClick = { lastEvent = "Account row tapped" },
+        )
+        ListItem(
+          headline = "Offline mode",
+          supportingText = "Cache recent cluster metrics locally",
+          leadingContent = {
+            Icon(
+              image = MehTheme.icons.Download,
+              size = IconSize.Expressive,
+              tint = MehTheme.colors.iconPrimary,
+            )
+          },
+          trailingContent = {
+            Toggle(
+              toggled = offlineToggle,
+              onToggledChange = { offlineToggle = it },
+              size = ToggleSize.Small,
+            )
+          },
+          showDivider = false,
+        )
+      }
+    }
+
+    ShowcaseSection(
+      title = "Timeline",
+      description = "Vertical chronological activity feed with sharp Carbon status nodes and hairline connectors.",
+    ) {
+      Timeline(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        entries =
+          listOf(
+            TimelineEntry(
+              title = "Build artifact signed",
+              timestamp = "14:02",
+              description = "Release v2.4.1 verified with SHA-256 checksum.",
+              status = TimelineStatus.Completed,
+            ),
+            TimelineEntry(
+              title = "Rolling out to us-east-1",
+              timestamp = "14:05",
+              description = "3 of 4 nodes updated and passing health probes.",
+              status = TimelineStatus.Current,
+            ),
+            TimelineEntry(
+              title = "High latency warning",
+              timestamp = "14:07",
+              description = "Edge cache warm-up exceeded 250ms p95 threshold.",
+              status = TimelineStatus.Warning,
+            ),
+            TimelineEntry(
+              title = "Promote to global traffic",
+              timestamp = "Pending",
+              description = "Waiting for regional health checks.",
+              status = TimelineStatus.Pending,
+            ),
+          ),
+      )
     }
   }
 }
