@@ -20,13 +20,12 @@ import dev.tireless.meh.component.AvatarColor
 import dev.tireless.meh.component.AvatarGroup
 import dev.tireless.meh.component.AvatarGroupItem
 import dev.tireless.meh.component.AvatarSize
-import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
 import dev.tireless.meh.component.Card
+import dev.tireless.meh.component.CardFooterAction
 import dev.tireless.meh.component.Tag
 import dev.tireless.meh.component.TagType
 import dev.tireless.meh.preview.PreviewTheme
-import dev.tireless.meh.theme.ControlSize
 import dev.tireless.meh.theme.MehTheme
 
 @Preview(name = "Light", widthDp = 420)
@@ -63,8 +62,8 @@ internal fun CardPreview() {
           Tag(text = "Healthy", type = TagType.Green)
         },
         footer = {
-          Button(text = "Logs", kind = ButtonKind.Ghost, size = ControlSize.Small, onClick = {})
-          Button(text = "Scale", kind = ButtonKind.Primary, size = ControlSize.Small, onClick = {})
+          CardFooterAction(text = "Logs", kind = ButtonKind.Secondary, onClick = {})
+          CardFooterAction(text = "Scale", kind = ButtonKind.Primary, onClick = {})
         },
       ) {
         BasicText(

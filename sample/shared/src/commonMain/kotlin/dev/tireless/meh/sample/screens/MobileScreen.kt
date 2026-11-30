@@ -44,6 +44,7 @@ import dev.tireless.meh.component.BottomSheetSurface
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
 import dev.tireless.meh.component.Card
+import dev.tireless.meh.component.CardFooterAction
 import dev.tireless.meh.component.ChipGroup
 import dev.tireless.meh.component.ContextualActionBar
 import dev.tireless.meh.component.ContextualActionBarAction
@@ -1608,16 +1609,14 @@ private fun MobileCardsPickersAndSelectionScreen() {
         },
         headerAction = { Tag(text = "Healthy", type = TagType.Green) },
         footer = {
-          Button(
+          CardFooterAction(
             text = "Logs",
-            kind = ButtonKind.Ghost,
-            size = ControlSize.Small,
+            kind = ButtonKind.Secondary,
             onClick = { lastEvent = "Card Logs tapped" },
           )
-          Button(
+          CardFooterAction(
             text = "Scale",
             kind = ButtonKind.Primary,
-            size = ControlSize.Small,
             onClick = { lastEvent = "Card Scale tapped" },
           )
         },

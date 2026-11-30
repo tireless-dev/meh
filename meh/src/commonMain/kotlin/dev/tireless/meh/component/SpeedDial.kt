@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
@@ -69,6 +70,7 @@ fun SpeedDial(
         ) {
           Box(
             modifier = Modifier
+              .height(FabSize.Small.dimension)
               .shadow(
                 elevation = 2.dp,
                 shape = RectangleShape,
@@ -88,11 +90,12 @@ fun SpeedDial(
                   }
                 },
               )
-              .padding(horizontal = spacing.spacing03, vertical = spacing.spacing02),
+              .padding(horizontal = spacing.spacing04),
+            contentAlignment = Alignment.Center,
           ) {
             BasicText(
               text = action.label,
-              style = MehTheme.typography.label01.copy(
+              style = MehTheme.typography.bodyCompact01.copy(
                 color = if (action.enabled) colors.textInverse else colors.textOnColorDisabled,
                 fontWeight = FontWeight.Medium,
               ),

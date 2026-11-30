@@ -6,7 +6,6 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import dev.tireless.meh.theme.ControlSize
 import dev.tireless.meh.theme.MehTheme
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -37,9 +36,14 @@ class CardTest {
           headerAction = { Tag(text = "Healthy", type = TagType.Green) },
           onClick = { cardClicked = true },
           footer = {
-            Button(
+            CardFooterAction(
+              text = "Logs",
+              kind = ButtonKind.Ghost,
+              onClick = {},
+            )
+            CardFooterAction(
               text = "Scale",
-              size = ControlSize.Small,
+              kind = ButtonKind.Primary,
               onClick = { footerClicked = true },
             )
           },
