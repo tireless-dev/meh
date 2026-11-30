@@ -57,8 +57,13 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 
 | Component | Carbon Tokens | Snapshots | Done | Remark |
 | :--- | :---: | :---: | :---: | :--- |
-| Badge | [x] | [x] | [x] | Includes `Badge` (dot, count, text) and `BadgedBox` |
+| Action sheet | [x] | [x] | [x] | Includes `ActionSheetSurface`, modal `ActionSheet`, and `ActionSheetAction` |
+| Avatar | [x] | [x] | [x] | Includes `Avatar` (initials, icon, custom content, status badge), `AvatarSize`, `AvatarColor` |
+| Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
+| Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| Scaffold | [x] | [x] | [x] | Coordinates `topBar`, `bottomBar`, `floatingActionButton`, `snackbarHost`, and content insets |
+| Snackbar | [x] | [x] | [x] | Includes `Snackbar`, `SnackbarHost`, and `SnackbarHostState` |
 | Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |

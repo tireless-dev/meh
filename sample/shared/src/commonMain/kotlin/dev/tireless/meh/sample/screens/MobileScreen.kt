@@ -19,10 +19,17 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import dev.tireless.meh.component.ActionSheet
+import dev.tireless.meh.component.ActionSheetAction
+import dev.tireless.meh.component.ActionSheetSurface
+import dev.tireless.meh.component.Avatar
+import dev.tireless.meh.component.AvatarColor
+import dev.tireless.meh.component.AvatarSize
 import dev.tireless.meh.component.Badge
 import dev.tireless.meh.component.BadgeKind
 import dev.tireless.meh.component.BadgedBox
@@ -32,13 +39,21 @@ import dev.tireless.meh.component.BottomSheet
 import dev.tireless.meh.component.BottomSheetSurface
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.component.EmptyState
 import dev.tireless.meh.component.ExtendedFloatingActionButton
 import dev.tireless.meh.component.FabKind
+import dev.tireless.meh.component.FabPosition
 import dev.tireless.meh.component.FabSize
 import dev.tireless.meh.component.FloatingActionButton
 import dev.tireless.meh.component.Icon
+import dev.tireless.meh.component.Scaffold
+import dev.tireless.meh.component.Snackbar
+import dev.tireless.meh.component.SnackbarHost
+import dev.tireless.meh.component.SnackbarHostState
+import dev.tireless.meh.component.SnackbarResult
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.TextInput
+import dev.tireless.meh.component.Tile
 import dev.tireless.meh.component.Toggle
 import dev.tireless.meh.component.TopAppBar
 import dev.tireless.meh.component.TopAppBarAction
@@ -49,12 +64,15 @@ import dev.tireless.meh.sample.ShowcaseSection
 import dev.tireless.meh.theme.ControlSize
 import dev.tireless.meh.theme.IconSize
 import dev.tireless.meh.theme.MehTheme
+import kotlinx.coroutines.launch
 
 @Composable
 fun MobileContent(route: SampleRoute) {
   when (route) {
     SampleRoute.MobileNavigation -> MobileNavigationScreen()
     SampleRoute.MobileSheetsAndActions -> MobileSheetsAndActionsScreen()
+    SampleRoute.MobileScaffoldAndFeedback -> MobileScaffoldAndFeedbackScreen()
+    SampleRoute.MobileActionSheetAndDisplay -> MobileActionSheetAndDisplayScreen()
     else -> Unit
   }
 }
@@ -500,5 +518,282 @@ private fun MobileSheetsAndActionsScreen() {
         color = MehTheme.colors.textPrimary,
       )
     }
+  }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun MobileScaffoldAndFeedbackScreen() {
+  val snackbarHostState = remember { SnackbarHostState() }
+  val scope = rememberCoroutineScope()
+  var selectedTab by remember { mutableIntStateOf(0) }
+  var centerFab by remember { mutableStateOf(false) }
+  var lastEvent by remember { mutableStateOf("Tap the FAB or buttons below to queue snackbars") }
+
+  ShowcasePage(
+    title = SampleRoute.MobileScaffoldAndFeedback.title,
+    subtitle = SampleRoute.MobileScaffoldAndFeedback.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Interactive Mobile Scaffold",
+      description = "Coordinates TopAppBar, BottomNavigation, FAB, SnackbarHost, and content PaddingValues inside a mobile viewport.",
+    ) {
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Button(
+          text = "Show Snackbar",
+          size = ControlSize.Small,
+          onClick = {
+            scope.launch {
+              val result =
+                snackbarHostState.showSnackbar(
+                  message = "Cluster us-east-1 scaled to 4 nodes",
+                  actionLabel = "Undo",
+                  withDismissAction = true,
+                )
+              lastEvent = "Snackbar result: $result"
+            }
+          },
+        )
+        Toggle(
+          toggled = centerFab,
+          onToggledChange = { centerFab = it },
+          label = "Center FAB",
+        )
+      }
+
+      Text(
+        text = lastEvent,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+
+      Box(
+        modifier =
+          Modifier
+            .widthIn(max = 420.dp)
+            .fillMaxWidth()
+            .height(440.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        Scaffold(
+          topBar = {
+            TopAppBar(
+              title = "Clusters",
+              subtitle = "production",
+              navigationIcon = MehTheme.icons.Menu,
+              onNavigationClick = { lastEvent = "Scaffold menu tapped" },
+            )
+          },
+          bottomBar = {
+            BottomNavigation {
+              BottomNavigationItem(
+                label = "Overview",
+                icon = MehTheme.icons.Dashboard,
+                selected = selectedTab == 0,
+                onClick = { selectedTab = 0 },
+              )
+              BottomNavigationItem(
+                label = "Activity",
+                icon = MehTheme.icons.Activity,
+                selected = selectedTab == 1,
+                onClick = { selectedTab = 1 },
+              )
+              BottomNavigationItem(
+                label = "Settings",
+                icon = MehTheme.icons.Settings,
+                selected = selectedTab == 2,
+                onClick = { selectedTab = 2 },
+              )
+            }
+          },
+          floatingActionButton = {
+            FloatingActionButton(
+              icon = MehTheme.icons.Add,
+              contentDescription = "New cluster",
+              onClick = {
+                scope.launch {
+                  snackbarHostState.showSnackbar(
+                    message = "Created new cluster draft",
+                    actionLabel = "View",
+                  )
+                }
+              },
+            )
+          },
+          floatingActionButtonPosition = if (centerFab) FabPosition.Center else FabPosition.End,
+          snackbarHost = { SnackbarHost(hostState = snackbarHostState) },
+        ) { innerPadding ->
+          Column(
+            modifier =
+              Modifier
+                .fillMaxWidth()
+                .padding(innerPadding)
+                .padding(MehTheme.spacing.spacing05),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+          ) {
+            Tile(modifier = Modifier.fillMaxWidth()) {
+              Text(
+                text = "us-east-1 • 4 nodes healthy",
+                style = MehTheme.typography.bodyCompact01,
+              )
+            }
+            Tile(modifier = Modifier.fillMaxWidth()) {
+              Text(
+                text = "eu-central-1 • 2 nodes healthy",
+                style = MehTheme.typography.bodyCompact01,
+              )
+            }
+          }
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Standalone Snackbar Variants",
+      description = "High-contrast Carbon inverse surface with optional action link and dismiss button.",
+    ) {
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Snackbar(message = "Deployment saved to us-east-1")
+        Snackbar(
+          message = "3 cluster instances archived",
+          actionLabel = "Undo",
+          onActionClick = { lastEvent = "Undo tapped" },
+        )
+        Snackbar(
+          message = "Connection lost. Retrying automatically.",
+          actionLabel = "Retry",
+          onActionClick = { lastEvent = "Retry tapped" },
+          onDismiss = { lastEvent = "Dismiss tapped" },
+        )
+      }
+    }
+  }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun MobileActionSheetAndDisplayScreen() {
+  var showActionSheet by remember { mutableStateOf(false) }
+  var lastSelection by remember { mutableStateOf("Tap an action sheet item or empty-state button") }
+
+  val sheetActions =
+    listOf(
+      ActionSheetAction(
+        label = "Copy deployment ID",
+        icon = MehTheme.icons.Copy,
+        onClick = { lastSelection = "Copied deployment ID" },
+      ),
+      ActionSheetAction(
+        label = "Download logs",
+        description = "Export last 24 hours as JSON",
+        icon = MehTheme.icons.Download,
+        onClick = { lastSelection = "Downloading logs..." },
+      ),
+      ActionSheetAction(
+        label = "Rollback release",
+        icon = MehTheme.icons.Undo,
+        enabled = false,
+        onClick = {},
+      ),
+      ActionSheetAction(
+        label = "Delete deployment",
+        icon = MehTheme.icons.TrashCan,
+        danger = true,
+        onClick = { lastSelection = "Delete deployment selected" },
+      ),
+    )
+
+  ShowcasePage(
+    title = SampleRoute.MobileActionSheetAndDisplay.title,
+    subtitle = SampleRoute.MobileActionSheetAndDisplay.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Action Sheet",
+      description = "Touch-friendly contextual menu anchored to the bottom of the screen.",
+    ) {
+      Button(
+        text = "Open Action Sheet",
+        onClick = { showActionSheet = true },
+      )
+      Text(
+        text = lastSelection,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+      ActionSheetSurface(
+        title = "Deployment actions",
+        description = "us-east-1 • release v2.4.1",
+        actions = sheetActions,
+        onDismissRequest = { lastSelection = "Inline cancel tapped" },
+        modifier =
+          Modifier
+            .widthIn(max = 460.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      )
+    }
+
+    ShowcaseSection(
+      title = "Avatar",
+      description = "Circular Carbon avatars across 4 sizes, accessible Carbon tag palettes, icon fallback, and presence badges.",
+    ) {
+      FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        Avatar(initials = "JS", size = AvatarSize.Small, color = AvatarColor.Blue)
+        Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Teal)
+        Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Purple)
+        Avatar(
+          initials = "JS",
+          size = AvatarSize.XLarge,
+          color = AvatarColor.Green,
+          badge = { Badge(kind = BadgeKind.Success) },
+        )
+        Avatar(
+          size = AvatarSize.Large,
+          color = AvatarColor.Gray,
+          badge = { Badge(kind = BadgeKind.Danger) },
+        )
+      }
+    }
+
+    ShowcaseSection(
+      title = "Empty State",
+      description = "Structured mobile placeholder for empty lists, zero search results, or recoverable errors.",
+    ) {
+      Box(
+        modifier =
+          Modifier
+            .fillMaxWidth()
+            .background(MehTheme.colors.background)
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+        contentAlignment = Alignment.Center,
+      ) {
+        EmptyState(
+          icon = MehTheme.icons.Search,
+          title = "No matching deployments",
+          description = "Try adjusting your region filter or search query to find what you are looking for.",
+          secondaryActionLabel = "Reset filters",
+          onSecondaryActionClick = { lastSelection = "Filters reset" },
+          primaryActionLabel = "New deployment",
+          onPrimaryActionClick = { lastSelection = "New deployment started" },
+        )
+      }
+    }
+  }
+
+  if (showActionSheet) {
+    ActionSheet(
+      title = "Deployment actions",
+      description = "us-east-1 • release v2.4.1",
+      actions = sheetActions,
+      onDismissRequest = { showActionSheet = false },
+    )
   }
 }

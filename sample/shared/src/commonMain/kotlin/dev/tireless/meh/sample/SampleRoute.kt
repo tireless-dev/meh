@@ -170,6 +170,16 @@ enum class SampleRoute(
     subtitle = "Modal bottom sheets, floating action buttons, and pill-shaped badges",
     group = SampleGroup.Mobile,
   ),
+  MobileScaffoldAndFeedback(
+    title = "Scaffold & Snackbar",
+    subtitle = "Mobile layout scaffold coordinating bars, FAB, and queued snackbar messages",
+    group = SampleGroup.Mobile,
+  ),
+  MobileActionSheetAndDisplay(
+    title = "Action Sheet, Avatar & Empty State",
+    subtitle = "Contextual action sheets, user avatars with presence dots, and empty states",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(
