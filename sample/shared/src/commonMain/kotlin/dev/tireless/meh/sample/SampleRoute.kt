@@ -200,6 +200,16 @@ enum class SampleRoute(
     subtitle = "Structured feed cards, wheel pickers, contextual action bars, and avatar groups",
     group = SampleGroup.Mobile,
   ),
+  MobileControlsAndSearch(
+    title = "Search, Speed Dial, Stepper & Rating",
+    subtitle = "Full-width mobile search bar, expandable speed dial, inline stepper, and star rating",
+    group = SampleGroup.Mobile,
+  ),
+  MobileDashboardAndOnboarding(
+    title = "Dashboard, Bars & Onboarding",
+    subtitle = "Large top bar, bottom action bar, section headers, metric tiles, segmented progress, and coachmark",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(

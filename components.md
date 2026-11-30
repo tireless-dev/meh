@@ -62,23 +62,33 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Avatar group | [x] | [x] | [x] | Includes overlapping `AvatarGroup` with cutout rings and `"+N"` overflow indicator |
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
 | Banner | [x] | [x] | [x] | Includes flush top-of-screen `Banner` across `Info`, `Success`, `Warning`, `Error`, and `Inverse` kinds |
+| Bottom action bar | [x] | [x] | [x] | Includes sticky `BottomActionBar` for summary + CTA or split form actions |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
 | Card | [x] | [x] | [x] | Includes structured `Card` with media, overline, title, subtitle, header action, body, and footer |
 | Chip | [x] | [x] | [x] | Includes `FilterChip` and scrollable `ChipGroup` |
+| Coachmark | [x] | [x] | [x] | Includes `CoachmarkCard` and modal `Coachmark` onboarding callout over `$overlay` |
 | Contextual action bar | [x] | [x] | [x] | Includes `ContextualActionBar` (`Brand`, `Inverse`) and `ContextualActionBarAction` |
 | Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
+| Large top app bar | [x] | [x] | [x] | Includes collapsible `LargeTopAppBar` transitioning from `heading04` to `TopAppBar` |
 | List item | [x] | [x] | [x] | Includes touch-friendly `ListItem` with overline, headline, supporting text, leading & trailing slots |
+| Metric tile | [x] | [x] | [x] | Includes KPI `MetricTile` with `MetricTrend` (`Positive`, `Negative`, `Neutral`) |
 | Navigation drawer | [x] | [x] | [x] | Includes `NavigationDrawerSurface`, `ModalNavigationDrawer`, `NavigationDrawerItem`, `NavigationDrawerSectionHeader` |
 | Navigation rail | [x] | [x] | [x] | Includes adaptive vertical `NavigationRail` and `NavigationRailItem` |
 | OTP input | [x] | [x] | [x] | Includes `OtpInput` with discrete Carbon cells, masking, validation, and `onComplete` |
 | Page indicator | [x] | [x] | [x] | Includes `PageIndicator` across `Bars`, `Dots`, and `Counter` styles |
 | Pull to refresh | [x] | [x] | [x] | Includes `PullToRefreshBox` and `PullToRefreshIndicator` |
+| Rating | [x] | [x] | [x] | Includes interactive and read-only vector star `Rating` |
 | Scaffold | [x] | [x] | [x] | Coordinates `topBar`, `bottomBar`, `floatingActionButton`, `snackbarHost`, and content insets |
+| Search bar | [x] | [x] | [x] | Includes full-width mobile `SearchBar` with back button, clear button, and suggestions |
+| Section header | [x] | [x] | [x] | Includes `SectionHeader` with title, subtitle, trailing action link, and optional divider |
+| Segmented progress bar | [x] | [x] | [x] | Includes multi-segment `SegmentedProgressBar` with `Active`, `Success`, and `Error` statuses |
 | Skeleton | [x] | [x] | [x] | Includes `SkeletonPlaceholder`, `SkeletonText`, and `SkeletonAvatar` |
 | Snackbar | [x] | [x] | [x] | Includes `Snackbar`, `SnackbarHost`, and `SnackbarHostState` |
+| Speed dial | [x] | [x] | [x] | Includes expandable `SpeedDial` FAB menu and `SpeedDialAction` |
+| Stepper | [x] | [x] | [x] | Includes compact inline `Stepper` (`− N +`) |
 | Swipe to action | [x] | [x] | [x] | Includes `SwipeToAction`, `SwipeAction`, and `SwipeActionKind` |
 | Timeline | [x] | [x] | [x] | Includes vertical `Timeline`, `TimelineItem`, `TimelineEntry`, and `TimelineStatus` |
 | Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |
