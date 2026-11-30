@@ -195,6 +195,11 @@ enum class SampleRoute(
     subtitle = "Adaptive navigation rail, top status banners, mobile list rows, and activity timeline",
     group = SampleGroup.Mobile,
   ),
+  MobileCardsPickersAndSelection(
+    title = "Cards, Pickers & Selection",
+    subtitle = "Structured feed cards, wheel pickers, contextual action bars, and avatar groups",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(

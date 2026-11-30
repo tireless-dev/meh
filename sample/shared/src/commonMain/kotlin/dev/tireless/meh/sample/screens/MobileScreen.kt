@@ -29,6 +29,8 @@ import dev.tireless.meh.component.ActionSheetAction
 import dev.tireless.meh.component.ActionSheetSurface
 import dev.tireless.meh.component.Avatar
 import dev.tireless.meh.component.AvatarColor
+import dev.tireless.meh.component.AvatarGroup
+import dev.tireless.meh.component.AvatarGroupItem
 import dev.tireless.meh.component.AvatarSize
 import dev.tireless.meh.component.Badge
 import dev.tireless.meh.component.BadgeKind
@@ -41,7 +43,11 @@ import dev.tireless.meh.component.BottomSheet
 import dev.tireless.meh.component.BottomSheetSurface
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.ButtonKind
+import dev.tireless.meh.component.Card
 import dev.tireless.meh.component.ChipGroup
+import dev.tireless.meh.component.ContextualActionBar
+import dev.tireless.meh.component.ContextualActionBarAction
+import dev.tireless.meh.component.ContextualActionBarSurface
 import dev.tireless.meh.component.DividerEmphasis
 import dev.tireless.meh.component.EmptyState
 import dev.tireless.meh.component.ExtendedFloatingActionButton
@@ -73,6 +79,8 @@ import dev.tireless.meh.component.SnackbarHostState
 import dev.tireless.meh.component.SwipeAction
 import dev.tireless.meh.component.SwipeActionKind
 import dev.tireless.meh.component.SwipeToAction
+import dev.tireless.meh.component.Tag
+import dev.tireless.meh.component.TagType
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.TextInput
 import dev.tireless.meh.component.Tile
@@ -84,6 +92,7 @@ import dev.tireless.meh.component.TopAppBar
 import dev.tireless.meh.component.TopAppBarAction
 import dev.tireless.meh.component.TopAppBarSurface
 import dev.tireless.meh.component.VerticalDivider
+import dev.tireless.meh.component.WheelPicker
 import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
@@ -104,6 +113,7 @@ fun MobileContent(route: SampleRoute) {
     SampleRoute.MobileGesturesAndSkeleton -> MobileGesturesAndSkeletonScreen()
     SampleRoute.MobileChipsDrawerAndOtp -> MobileChipsDrawerAndOtpScreen()
     SampleRoute.MobileRailBannerListAndTimeline -> MobileRailBannerListAndTimelineScreen()
+    SampleRoute.MobileCardsPickersAndSelection -> MobileCardsPickersAndSelectionScreen()
     else -> Unit
   }
 }
@@ -1447,6 +1457,184 @@ private fun MobileRailBannerListAndTimelineScreen() {
             ),
           ),
       )
+    }
+  }
+}
+
+@Composable
+private fun MobileCardsPickersAndSelectionScreen() {
+  val regions = listOf("us-east-1", "us-west-2", "eu-central-1", "ap-northeast-1", "ap-south-1")
+  val times = listOf("08:00", "09:00", "10:00", "11:00", "12:00")
+  var selectedRegionIndex by remember { mutableIntStateOf(2) }
+  var selectedTimeIndex by remember { mutableIntStateOf(1) }
+  var selectedCount by remember { mutableIntStateOf(3) }
+  var lastEvent by remember { mutableStateOf("Interact with the selection bar, picker, or card") }
+
+  val team =
+    listOf(
+      AvatarGroupItem(initials = "JS", color = AvatarColor.Blue),
+      AvatarGroupItem(initials = "AL", color = AvatarColor.Teal),
+      AvatarGroupItem(initials = "MK", color = AvatarColor.Purple),
+      AvatarGroupItem(initials = "RN", color = AvatarColor.Green),
+      AvatarGroupItem(initials = "TK", color = AvatarColor.Magenta),
+    )
+
+  ShowcasePage(
+    title = SampleRoute.MobileCardsPickersAndSelection.title,
+    subtitle = SampleRoute.MobileCardsPickersAndSelection.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Contextual Action Bar",
+      description = "Multi-select batch action bar replacing TopAppBar when items are selected.",
+    ) {
+      Row(horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+        Button(
+          text = "Select +1",
+          size = ControlSize.Small,
+          onClick = { selectedCount++ },
+        )
+        Button(
+          text = "Reset",
+          kind = ButtonKind.Secondary,
+          size = ControlSize.Small,
+          onClick = { selectedCount = 3 },
+        )
+      }
+
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      ) {
+        ContextualActionBar(
+          selectedCount = selectedCount,
+          onClearSelection = {
+            selectedCount = 0
+            lastEvent = "Selection cleared"
+          },
+          surface = ContextualActionBarSurface.Brand,
+          actions = {
+            ContextualActionBarAction(
+              icon = MehTheme.icons.Copy,
+              contentDescription = "Copy",
+              onClick = { lastEvent = "Copied $selectedCount items" },
+            )
+            ContextualActionBarAction(
+              icon = MehTheme.icons.Download,
+              contentDescription = "Export",
+              onClick = { lastEvent = "Exported $selectedCount items" },
+            )
+            ContextualActionBarAction(
+              icon = MehTheme.icons.TrashCan,
+              contentDescription = "Delete",
+              onClick = { lastEvent = "Deleted $selectedCount items" },
+            )
+          },
+        )
+        ContextualActionBar(
+          selectedCount = selectedCount,
+          onClearSelection = {
+            selectedCount = 0
+            lastEvent = "Inverse selection cleared"
+          },
+          surface = ContextualActionBarSurface.Inverse,
+          actions = {
+            ContextualActionBarAction(
+              icon = MehTheme.icons.Download,
+              contentDescription = "Export",
+              onClick = { lastEvent = "Exported from inverse bar" },
+            )
+          },
+        )
+      }
+
+      Text(
+        text = lastEvent,
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "Wheel Picker",
+      description = "Vertical snap-to-item drum picker with Carbon center selection band.",
+    ) {
+      Row(
+        modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        WheelPicker(
+          items = regions,
+          selectedIndex = selectedRegionIndex,
+          onSelectedIndexChange = { selectedRegionIndex = it },
+          modifier = Modifier.weight(1.4f).border(1.dp, MehTheme.colors.borderSubtle01),
+        )
+        WheelPicker(
+          items = times,
+          selectedIndex = selectedTimeIndex,
+          onSelectedIndexChange = { selectedTimeIndex = it },
+          modifier = Modifier.weight(1f).border(1.dp, MehTheme.colors.borderSubtle01),
+        )
+      }
+      Text(
+        text = "Selected: ${regions[selectedRegionIndex]} at ${times[selectedTimeIndex]}",
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "Card & Avatar Group",
+      description = "Structured mobile feed card with media header, tags, overlapping avatar stack, and action footer.",
+    ) {
+      Card(
+        overline = "PRODUCTION CLUSTER",
+        title = "us-east-1 primary",
+        subtitle = "Kubernetes 1.31 • 4 healthy nodes",
+        media = {
+          Box(
+            modifier =
+              Modifier
+                .fillMaxWidth()
+                .height(72.dp)
+                .background(MehTheme.colors.layerAccent01),
+            contentAlignment = Alignment.Center,
+          ) {
+            Text(
+              text = "99.98% uptime • 18ms p95",
+              style = MehTheme.typography.code02,
+              color = MehTheme.colors.textPrimary,
+            )
+          }
+        },
+        headerAction = { Tag(text = "Healthy", type = TagType.Green) },
+        footer = {
+          Button(
+            text = "Logs",
+            kind = ButtonKind.Ghost,
+            size = ControlSize.Small,
+            onClick = { lastEvent = "Card Logs tapped" },
+          )
+          Button(
+            text = "Scale",
+            kind = ButtonKind.Primary,
+            size = ControlSize.Small,
+            onClick = { lastEvent = "Card Scale tapped" },
+          )
+        },
+        modifier = Modifier.widthIn(max = 460.dp),
+      ) {
+        Text(
+          text = "Auto-scaling active across 3 availability zones with zero failed probes in the last 24h.",
+          style = MehTheme.typography.body01,
+          color = MehTheme.colors.textSecondary,
+        )
+        AvatarGroup(
+          items = team,
+          maxVisible = 3,
+          size = AvatarSize.Small,
+          ringColor = MehTheme.colors.layer01,
+        )
+      }
     }
   }
 }

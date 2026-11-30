@@ -59,11 +59,14 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | :--- | :---: | :---: | :---: | :--- |
 | Action sheet | [x] | [x] | [x] | Includes `ActionSheetSurface`, modal `ActionSheet`, and `ActionSheetAction` |
 | Avatar | [x] | [x] | [x] | Includes `Avatar` (initials, icon, custom content, status badge), `AvatarSize`, `AvatarColor` |
+| Avatar group | [x] | [x] | [x] | Includes overlapping `AvatarGroup` with cutout rings and `"+N"` overflow indicator |
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
 | Banner | [x] | [x] | [x] | Includes flush top-of-screen `Banner` across `Info`, `Success`, `Warning`, `Error`, and `Inverse` kinds |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
+| Card | [x] | [x] | [x] | Includes structured `Card` with media, overline, title, subtitle, header action, body, and footer |
 | Chip | [x] | [x] | [x] | Includes `FilterChip` and scrollable `ChipGroup` |
+| Contextual action bar | [x] | [x] | [x] | Includes `ContextualActionBar` (`Brand`, `Inverse`) and `ContextualActionBarAction` |
 | Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
@@ -79,3 +82,4 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Swipe to action | [x] | [x] | [x] | Includes `SwipeToAction`, `SwipeAction`, and `SwipeActionKind` |
 | Timeline | [x] | [x] | [x] | Includes vertical `Timeline`, `TimelineItem`, `TimelineEntry`, and `TimelineStatus` |
 | Top app bar | [x] | [x] | [x] | Includes `TopAppBar` and `TopAppBarAction` |
+| Wheel picker | [x] | [x] | [x] | Includes snap-to-item vertical `WheelPicker` with Carbon center selection band |
