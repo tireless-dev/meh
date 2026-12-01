@@ -389,6 +389,7 @@ private fun SampleRouteContent(
 
     SampleRoute.MobileControlsAndSearch,
     SampleRoute.MobileDashboardAndOnboarding,
+    SampleRoute.MobileCalendarGaugesAndCarousel,
     -> {
       MobileExtendedContent(route = route)
     }

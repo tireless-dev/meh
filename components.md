@@ -65,10 +65,15 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Bottom action bar | [x] | [x] | [x] | Includes sticky `BottomActionBar` for summary + CTA or split form actions |
 | Bottom navigation | [x] | [x] | [x] | Includes `BottomNavigation` and `BottomNavigationItem` |
 | Bottom sheet | [x] | [x] | [x] | Includes `BottomSheetSurface` and modal `BottomSheet` |
-| Card | [x] | [x] | [x] | Includes structured `Card` with media, overline, title, subtitle, header action, body, and footer |
+| Calendar strip | [x] | [x] | [x] | Includes horizontal 7-day `CalendarStrip` and `CalendarStripDay` with event dots and today outline |
+| Card | [x] | [x] | [x] | Includes structured `Card` with media, overline, title, subtitle, header action, body, and flush `CardFooterAction` footer |
+| Carousel | [x] | [x] | [x] | Includes `HorizontalPager`-backed `Carousel` with peek padding and synchronized `PageIndicator` |
 | Chip | [x] | [x] | [x] | Includes `FilterChip` and scrollable `ChipGroup` |
+| Circular progress | [x] | [x] | [x] | Includes determinate ring gauge `CircularProgress` across `Small`, `Medium`, `Large` sizes and semantic statuses |
 | Coachmark | [x] | [x] | [x] | Includes `CoachmarkCard` and modal `Coachmark` onboarding callout over `$overlay` |
+| Color swatch picker | [x] | [x] | [x] | Includes sharp grid `ColorSwatchPicker`, `ColorSwatch`, and `ColorSwatchDefaults.CarbonPalette` |
 | Contextual action bar | [x] | [x] | [x] | Includes `ContextualActionBar` (`Brand`, `Inverse`) and `ContextualActionBarAction` |
+| Description list | [x] | [x] | [x] | Includes read-only key-value `DescriptionList` (`Horizontal`, `Stacked`) with optional copy action |
 | Divider | [x] | [x] | [x] | Includes `HorizontalDivider`, `VerticalDivider`, and `DividerEmphasis` |
 | Empty state | [x] | [x] | [x] | Includes `EmptyState` with icon, title, description, primary & secondary actions |
 | Floating action button | [x] | [x] | [x] | Includes `FloatingActionButton` and `ExtendedFloatingActionButton` |
@@ -88,6 +93,7 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Skeleton | [x] | [x] | [x] | Includes `SkeletonPlaceholder`, `SkeletonText`, and `SkeletonAvatar` |
 | Snackbar | [x] | [x] | [x] | Includes `Snackbar`, `SnackbarHost`, and `SnackbarHostState` |
 | Speed dial | [x] | [x] | [x] | Includes expandable `SpeedDial` FAB menu and `SpeedDialAction` |
+| Status indicator | [x] | [x] | [x] | Includes semantic `StatusIndicator` dots and filled icons across `Active`, `Info`, `Warning`, `Error`, `Paused`, and `Offline` |
 | Stepper | [x] | [x] | [x] | Includes compact inline `Stepper` (`− N +`) |
 | Swipe to action | [x] | [x] | [x] | Includes `SwipeToAction`, `SwipeAction`, and `SwipeActionKind` |
 | Timeline | [x] | [x] | [x] | Includes vertical `Timeline`, `TimelineItem`, `TimelineEntry`, and `TimelineStatus` |

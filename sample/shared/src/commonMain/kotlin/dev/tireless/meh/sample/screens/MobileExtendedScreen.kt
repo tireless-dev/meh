@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -19,8 +20,20 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import dev.tireless.meh.component.BottomActionBar
 import dev.tireless.meh.component.Button
+import dev.tireless.meh.component.CalendarStrip
+import dev.tireless.meh.component.CalendarStripDay
+import dev.tireless.meh.component.Card
+import dev.tireless.meh.component.Carousel
+import dev.tireless.meh.component.CircularProgress
+import dev.tireless.meh.component.CircularProgressSize
+import dev.tireless.meh.component.CircularProgressStatus
 import dev.tireless.meh.component.Coachmark
 import dev.tireless.meh.component.CoachmarkCard
+import dev.tireless.meh.component.ColorSwatchDefaults
+import dev.tireless.meh.component.ColorSwatchPicker
+import dev.tireless.meh.component.DescriptionItem
+import dev.tireless.meh.component.DescriptionList
+import dev.tireless.meh.component.DescriptionListLayout
 import dev.tireless.meh.component.LargeTopAppBar
 import dev.tireless.meh.component.MetricTile
 import dev.tireless.meh.component.MetricTrend
@@ -31,6 +44,9 @@ import dev.tireless.meh.component.SegmentedProgressBar
 import dev.tireless.meh.component.SegmentedProgressStatus
 import dev.tireless.meh.component.SpeedDial
 import dev.tireless.meh.component.SpeedDialAction
+import dev.tireless.meh.component.StatusIndicator
+import dev.tireless.meh.component.StatusIndicatorKind
+import dev.tireless.meh.component.StatusIndicatorSize
 import dev.tireless.meh.component.Stepper
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.Toggle
@@ -47,6 +63,7 @@ fun MobileExtendedContent(route: SampleRoute) {
   when (route) {
     SampleRoute.MobileControlsAndSearch -> MobileControlsAndSearchScreen()
     SampleRoute.MobileDashboardAndOnboarding -> MobileDashboardAndOnboardingScreen()
+    SampleRoute.MobileCalendarGaugesAndCarousel -> MobileCalendarGaugesAndCarouselScreen()
     else -> Unit
   }
 }
@@ -299,5 +316,213 @@ private fun MobileDashboardAndOnboardingScreen() {
       },
       onDismissRequest = { showCoachmark = false },
     )
+  }
+}
+
+@Composable
+private fun MobileCalendarGaugesAndCarouselScreen() {
+  val days =
+    listOf(
+      CalendarStripDay(id = "mon", dayOfWeek = "Mon", dayOfMonth = "24", hasEvent = true),
+      CalendarStripDay(id = "tue", dayOfWeek = "Tue", dayOfMonth = "25", isToday = true, hasEvent = true),
+      CalendarStripDay(id = "wed", dayOfWeek = "Wed", dayOfMonth = "26"),
+      CalendarStripDay(id = "thu", dayOfWeek = "Thu", dayOfMonth = "27", hasEvent = true),
+      CalendarStripDay(id = "fri", dayOfWeek = "Fri", dayOfMonth = "28"),
+      CalendarStripDay(id = "sat", dayOfWeek = "Sat", dayOfMonth = "29", enabled = false),
+      CalendarStripDay(id = "sun", dayOfWeek = "Sun", dayOfMonth = "30", enabled = false),
+    )
+  var selectedDayId by remember { mutableStateOf("thu") }
+  var progress by remember { mutableFloatStateOf(0.76f) }
+  var selectedSwatchId by remember { mutableStateOf("teal-50") }
+  var copiedText by remember { mutableStateOf("Tap copy on any description row") }
+
+  val slides =
+    listOf(
+      Triple("OBSERVABILITY", "Real-time Traces", "Inspect p99 latency spikes across all regions."),
+      Triple("AUTOMATION", "Zero-downtime Rollouts", "Canary deployments with automatic rollback."),
+      Triple("SECURITY", "Policy Guardrails", "Enforce signed artifacts before production."),
+    )
+
+  ShowcasePage(
+    title = SampleRoute.MobileCalendarGaugesAndCarousel.title,
+    subtitle = SampleRoute.MobileCalendarGaugesAndCarousel.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Calendar Strip",
+      description = "Lightweight horizontal 7-day strip with today border, event indicators, and disabled weekends.",
+    ) {
+      CalendarStrip(
+        days = days,
+        selectedDayId = selectedDayId,
+        onDaySelect = { selectedDayId = it.id },
+        monthLabel = "November 2026",
+        onPreviousClick = { copiedText = "Previous week tapped" },
+        onNextClick = { copiedText = "Next week tapped" },
+        modifier = Modifier.widthIn(max = 460.dp),
+      )
+      Text(
+        text = "Selected day: $selectedDayId",
+        style = MehTheme.typography.label01,
+        color = MehTheme.colors.textSecondary,
+      )
+    }
+
+    ShowcaseSection(
+      title = "Circular Progress",
+      description = "Determinate Carbon ring gauges across Small, Medium, and Large sizes and semantic statuses.",
+    ) {
+      Row(
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing05),
+        verticalAlignment = Alignment.Bottom,
+      ) {
+        CircularProgress(
+          progress = progress,
+          size = CircularProgressSize.Small,
+          label = "CPU",
+        )
+        CircularProgress(
+          progress = progress,
+          size = CircularProgressSize.Medium,
+          status =
+            when {
+              progress >= 0.9f -> CircularProgressStatus.Error
+              progress >= 0.8f -> CircularProgressStatus.Warning
+              else -> CircularProgressStatus.Active
+            },
+          label = "Storage",
+          caption = "Live gauge",
+        )
+        CircularProgress(
+          progress = 0.99f,
+          size = CircularProgressSize.Large,
+          status = CircularProgressStatus.Success,
+          label = "Uptime",
+          valueText = "99.9%",
+        )
+      }
+      Row(horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+        Button(
+          text = "-10%",
+          size = ControlSize.Small,
+          onClick = { progress = (progress - 0.1f).coerceAtLeast(0f) },
+        )
+        Button(
+          text = "+10%",
+          size = ControlSize.Small,
+          onClick = { progress = (progress + 0.1f).coerceAtMost(1f) },
+        )
+      }
+    }
+
+    ShowcaseSection(
+      title = "Status Indicator",
+      description = "Standardized Carbon status dots and filled icons across health and connectivity states.",
+    ) {
+      Row(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing07),
+      ) {
+        Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+          StatusIndicator(label = "Operational", kind = StatusIndicatorKind.Active, subtext = "us-east-1")
+          StatusIndicator(label = "Syncing", kind = StatusIndicatorKind.Info)
+          StatusIndicator(label = "Degraded", kind = StatusIndicatorKind.Warning)
+          StatusIndicator(label = "Outage", kind = StatusIndicatorKind.Error)
+        }
+        Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+          StatusIndicator(label = "Healthy", kind = StatusIndicatorKind.Active, showIcon = true)
+          StatusIndicator(label = "High latency", kind = StatusIndicatorKind.Warning, showIcon = true)
+          StatusIndicator(label = "Paused", kind = StatusIndicatorKind.Paused, showIcon = true)
+          StatusIndicator(label = "Offline", kind = StatusIndicatorKind.Offline, showIcon = true)
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Description List",
+      description = "Read-only key-value rows in Horizontal and Stacked layouts with optional copy actions.",
+    ) {
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        DescriptionList(
+          title = "Deployment Summary",
+          items =
+            listOf(
+              DescriptionItem(
+                term = "Cluster ID",
+                description = "prod-us-east-04",
+                onCopyClick = { copiedText = "Copied prod-us-east-04" },
+              ),
+              DescriptionItem(
+                term = "Status",
+                description = "",
+                trailing = {
+                  StatusIndicator(
+                    label = "Active",
+                    kind = StatusIndicatorKind.Active,
+                    size = StatusIndicatorSize.Small,
+                  )
+                },
+              ),
+              DescriptionItem(
+                term = "Monthly Estimate",
+                description = "$248.00",
+                supportingText = "Billed on the 1st",
+              ),
+            ),
+        )
+        DescriptionList(
+          title = "Webhook Endpoint",
+          layout = DescriptionListLayout.Stacked,
+          items =
+            listOf(
+              DescriptionItem(
+                term = "Destination URL",
+                description = "https://api.tireless.dev/v2/hooks/deployments",
+                supportingText = "TLS 1.3 verified",
+                onCopyClick = { copiedText = "Copied webhook URL" },
+              ),
+            ),
+        )
+      }
+      Text(text = copiedText, style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+    }
+
+    ShowcaseSection(
+      title = "Color Swatch Picker",
+      description = "Sharp Carbon color grid with double-ring focus selection and auto-contrast checkmarks.",
+    ) {
+      ColorSwatchPicker(
+        swatches = ColorSwatchDefaults.CarbonPalette,
+        selectedId = selectedSwatchId,
+        onSelect = { selectedSwatchId = it.id },
+        label = "Workspace accent",
+        modifier = Modifier.widthIn(max = 320.dp),
+      )
+    }
+
+    ShowcaseSection(
+      title = "Carousel",
+      description = "Snap-scrolling HorizontalPager carousel with peek spacing and synchronized PageIndicator.",
+    ) {
+      Carousel(
+        itemCount = slides.size,
+        modifier = Modifier.widthIn(max = 460.dp),
+      ) { index ->
+        val (overline, title, body) = slides[index]
+        Card(
+          overline = overline,
+          title = title,
+          subtitle = "Slide ${index + 1} of ${slides.size}",
+        ) {
+          Text(
+            text = body,
+            style = MehTheme.typography.body01,
+            color = MehTheme.colors.textSecondary,
+          )
+        }
+      }
+    }
   }
 }

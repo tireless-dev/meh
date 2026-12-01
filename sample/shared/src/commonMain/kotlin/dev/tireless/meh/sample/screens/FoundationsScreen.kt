@@ -131,7 +131,7 @@ private fun OverviewScreen(
       ) {
         QuickLinkCard(
           title = "meh UI Components",
-          description = "44 Carbon Design System v11 components and 36 mobile extensions built on Compose Foundation.",
+          description = "44 Carbon Design System v11 components and 42 mobile extensions built on Compose Foundation.",
           badge = "dev.tireless:meh",
           icon = CarbonIcons.Template,
           onClick = { onNavigate(SampleRoute.Buttons) },
@@ -159,7 +159,7 @@ private fun OverviewScreen(
         )
         QuickLinkCard(
           title = "Mobile Extensions",
-          description = "36 Carbon-styled mobile components: bars, sheets, scaffold, gestures, pickers, and dashboards.",
+          description = "42 Carbon-styled mobile components: bars, sheets, scaffold, gestures, pickers, gauges, and carousels.",
           badge = "Mobile",
           icon = CarbonIcons.ApplicationMobile,
           onClick = { onNavigate(SampleRoute.MobileNavigation) },

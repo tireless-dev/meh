@@ -2,7 +2,7 @@
 
 A Compose Multiplatform UI library implementing [Carbon Design System v11](https://carbondesignsystem.com/) components using Compose Foundation APIs (no Material dependency required).
 
-See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 36 Mobile Extensions.
+See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 42 Mobile Extensions.
 
 ## Platforms
 

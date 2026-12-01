@@ -210,6 +210,11 @@ enum class SampleRoute(
     subtitle = "Large top bar, bottom action bar, section headers, metric tiles, segmented progress, and coachmark",
     group = SampleGroup.Mobile,
   ),
+  MobileCalendarGaugesAndCarousel(
+    title = "Calendar, Gauges, Status & Carousel",
+    subtitle = "Calendar strip, circular progress, status indicator, description list, color swatch picker, and carousel",
+    group = SampleGroup.Mobile,
+  ),
 
   // Carbon Icons
   CarbonIconsBrowser(
