@@ -200,7 +200,10 @@ private fun AccordionItemRow(
 
   val rotation by animateFloatAsState(
     targetValue = if (state.expanded) -180f else 0f,
-    animationSpec = tween(durationMillis = 110),
+    animationSpec = MehTheme.motion.standardTween(
+      durationMillis = MehTheme.motion.Fast02,
+      tone = MehTheme.tone,
+    ),
     label = "AccordionChevronRotation",
   )
 
@@ -328,8 +331,28 @@ private fun AccordionItemRow(
 
     AnimatedVisibility(
       visible = state.expanded,
-      enter = expandVertically(animationSpec = tween(durationMillis = 110)) + fadeIn(tween(110)),
-      exit = shrinkVertically(animationSpec = tween(durationMillis = 110)) + fadeOut(tween(110)),
+      enter = expandVertically(
+        animationSpec = MehTheme.motion.entranceTween(
+          durationMillis = MehTheme.motion.Fast02,
+          tone = MehTheme.tone,
+        ),
+      ) + fadeIn(
+        animationSpec = MehTheme.motion.entranceTween(
+          durationMillis = MehTheme.motion.Fast02,
+          tone = MehTheme.tone,
+        ),
+      ),
+      exit = shrinkVertically(
+        animationSpec = MehTheme.motion.exitTween(
+          durationMillis = MehTheme.motion.Fast02,
+          tone = MehTheme.tone,
+        ),
+      ) + fadeOut(
+        animationSpec = MehTheme.motion.exitTween(
+          durationMillis = MehTheme.motion.Fast02,
+          tone = MehTheme.tone,
+        ),
+      ),
     ) {
       Box(
         modifier =

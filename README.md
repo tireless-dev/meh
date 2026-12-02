@@ -2,7 +2,7 @@
 
 A Compose Multiplatform UI library implementing [Carbon Design System v11](https://carbondesignsystem.com/) components using Compose Foundation APIs (no Material dependency required).
 
-See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 42 Mobile Extensions.
+See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 43 Mobile Extensions.
 
 ## Platforms
 
@@ -68,6 +68,9 @@ fun App() {
 ./gradlew compileKotlinIosSimulatorArm64   # Build iOS Simulator
 ./gradlew testAndroidHostTest              # Run unit & Roborazzi snapshot tests
 ./gradlew koverVerify                      # Verify test coverage threshold
+./gradlew :meh:checkKotlinAbi              # Verify public binary API compatibility
+./gradlew :meh:updateKotlinAbi             # Update public API dump files (meh/api/)
+./gradlew :meh:dokkaGenerateHtml           # Generate Dokka HTML API documentation
 ./gradlew spotlessCheck                    # Check code formatting & license headers
 ./gradlew spotlessApply                    # Auto-fix code formatting
 ./gradlew publishToMavenLocal              # Publish all variants to ~/.m2

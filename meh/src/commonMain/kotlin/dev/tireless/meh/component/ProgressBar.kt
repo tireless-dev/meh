@@ -90,7 +90,10 @@ fun ProgressBar(
 
   val animatedFraction by animateFloatAsState(
     targetValue = targetFraction,
-    animationSpec = tween(durationMillis = 110),
+    animationSpec = MehTheme.motion.standardTween(
+      durationMillis = MehTheme.motion.Fast02,
+      tone = MehTheme.tone,
+    ),
     label = "ProgressBarFraction",
   )
 

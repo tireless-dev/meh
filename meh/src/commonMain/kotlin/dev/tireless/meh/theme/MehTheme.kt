@@ -43,6 +43,10 @@ object MehTheme {
   val tone: Tone
     @Composable @ReadOnlyComposable
     get() = LocalTone.current
+
+  val motion: MehMotion
+    @Composable @ReadOnlyComposable
+    get() = MehMotion
 }
 
 internal val LocalColors = staticCompositionLocalOf { whiteColors }

@@ -13,6 +13,8 @@ import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -76,6 +78,7 @@ fun DescriptionList(
         modifier = Modifier
           .fillMaxWidth()
           .background(colors.layerAccent01)
+          .semantics { heading() }
           .padding(horizontal = spacing.spacing05, vertical = spacing.spacing03),
       )
       HorizontalDivider()

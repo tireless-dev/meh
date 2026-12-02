@@ -1,6 +1,7 @@
 import org.gradle.api.tasks.bundling.Zip
 import org.gradle.jvm.tasks.Jar
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation
 import org.jetbrains.kotlin.gradle.plugin.mpp.Framework
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
 import java.net.URI
@@ -13,12 +14,23 @@ plugins {
   alias(libs.plugins.android.kotlin.multiplatform.library)
   alias(libs.plugins.roborazzi)
   alias(libs.plugins.kover)
+  alias(libs.plugins.dokka)
   alias(libs.plugins.vanniktech.maven.publish)
   id("dev.tireless.preview-strip-plugin")
   id("dev.tireless.spotless")
 }
 
 kotlin {
+  @OptIn(ExperimentalAbiValidation::class)
+  abiValidation {
+    filters {
+      exclude {
+        byNames.add("dev.tireless.meh.preview.**")
+        byNames.add("dev.tireless.meh.generated.**")
+      }
+    }
+  }
+
   android {
     namespace = "dev.tireless.meh"
     compileSdk = 37

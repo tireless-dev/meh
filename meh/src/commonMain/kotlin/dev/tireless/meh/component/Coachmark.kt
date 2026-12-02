@@ -195,6 +195,7 @@ fun Coachmark(
             .clickable(
               interactionSource = remember { MutableInteractionSource() },
               indication = null,
+              role = Role.Button,
               onClick = onDismissRequest,
             ),
         )

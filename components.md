@@ -58,6 +58,7 @@ Mobile-first components extending Carbon Design System v11 tokens, typography, a
 | Component | Carbon Tokens | Snapshots | Done | Remark |
 | :--- | :---: | :---: | :---: | :--- |
 | Action sheet | [x] | [x] | [x] | Includes `ActionSheetSurface`, modal `ActionSheet`, and `ActionSheetAction` |
+| Adaptive scaffold | [x] | [x] | [x] | Includes `WindowSizeClass`, `AdaptiveNavigationItem`, and responsive `AdaptiveScaffold` switching `BottomNavigation` / `NavigationRail` / `NavigationDrawerSurface` |
 | Avatar | [x] | [x] | [x] | Includes `Avatar` (initials, icon, custom content, status badge), `AvatarSize`, `AvatarColor` |
 | Avatar group | [x] | [x] | [x] | Includes overlapping `AvatarGroup` with cutout rings and `"+N"` overflow indicator |
 | Badge | [x] | [x] | [x] | Includes pill `Badge` (dot, count, text) and `BadgedBox` |
