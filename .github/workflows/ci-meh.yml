@@ -23,11 +23,12 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v6
 
-      - name: Format, tests, coverage, and multiplatform builds
+      - name: Format, tests, coverage, ABI, and multiplatform builds
         run: >
           ./gradlew
           :spotlessCheck
           :meh:spotlessCheck
+          :meh:checkKotlinAbi
           :meh:testAndroidHostTest
           :meh:koverVerify
           :meh:bundleAndroidMainAar
