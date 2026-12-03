@@ -164,7 +164,7 @@ tasks
   }
 
 group = "dev.tireless"
-version = "0.2.0-SNAPSHOT"
+version = "0.2.0"
 
 // Ensure required license/notice files end up in every jar (desktop, metadata, sources, etc.) and Android AAR
 val bundledLicenseFiles =

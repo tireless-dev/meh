@@ -175,8 +175,8 @@ private fun OverviewScreen(
         code =
           """
           commonMain.dependencies {
-            implementation("dev.tireless:meh:0.2.0-SNAPSHOT")
-            implementation("dev.tireless:carbon-icons:0.1.0-SNAPSHOT")
+            implementation("dev.tireless:meh:0.2.0")
+            implementation("dev.tireless:carbon-icons:0.1.0")
           }
           """.trimIndent(),
         variant = CodeSnippetVariant.Multiline,
