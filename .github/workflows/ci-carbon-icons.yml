@@ -1,0 +1,30 @@
+name: CI (carbon-icons)
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+jobs:
+  verify-carbon-icons:
+    runs-on: macos-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Format, snapshot tests, and multiplatform builds
+        run: >
+          ./gradlew
+          :spotlessCheck
+          :carbon-icons:spotlessCheck
+          :carbon-icons:testAndroidHostTest
+          :carbon-icons:bundleAndroidMainAar
+          :carbon-icons:compileKotlinDesktop
+          :carbon-icons:compileKotlinIosArm64
+          :carbon-icons:compileKotlinIosSimulatorArm64

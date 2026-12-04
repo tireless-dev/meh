@@ -2,7 +2,7 @@
 
 A Compose Multiplatform UI library implementing [Carbon Design System v11](https://carbondesignsystem.com/) components using Compose Foundation APIs (no Material dependency required).
 
-See [components.md](components.md) for the full checklist of all 44 implemented components.
+See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 43 Mobile Extensions.
 
 ## Platforms
 
@@ -22,14 +22,20 @@ repositories {
 
 // build.gradle.kts (Kotlin Multiplatform)
 commonMain.dependencies {
-    implementation("dev.tireless:meh:0.1.0")
+    implementation("dev.tireless:meh:0.2.0")
+    // Optional: standalone Carbon Design System icon pack (2,200+ icons)
+    implementation("dev.tireless:carbon-icons:0.1.0")
 }
 
 // build.gradle.kts (Android only)
 dependencies {
-    implementation("dev.tireless:meh:0.1.0")
+    implementation("dev.tireless:meh:0.2.0")
+    // Optional: standalone Carbon Design System icon pack (2,200+ icons)
+    implementation("dev.tireless:carbon-icons:0.1.0")
 }
 ```
+
+> `dev.tireless:meh` includes a compact set of core UI icons (`Icons.*` / `MehTheme.icons.*`) used by components. Add `dev.tireless:carbon-icons` if you need the full Carbon Design System icon catalog (`CarbonIcons.*` or `dev.tireless.icons.carbon.*`); it has no dependency on `meh` and can also be used standalone in any Compose project. See [carbon-icons/README.md](carbon-icons/README.md) and [carbon-icons/EXCLUDED_ICONS.md](carbon-icons/EXCLUDED_ICONS.md) for details.
 
 ## Usage
 
@@ -62,6 +68,9 @@ fun App() {
 ./gradlew compileKotlinIosSimulatorArm64   # Build iOS Simulator
 ./gradlew testAndroidHostTest              # Run unit & Roborazzi snapshot tests
 ./gradlew koverVerify                      # Verify test coverage threshold
+./gradlew :meh:checkKotlinAbi              # Verify public binary API compatibility
+./gradlew :meh:updateKotlinAbi             # Update public API dump files (meh/api/)
+./gradlew :meh:dokkaGenerateHtml           # Generate Dokka HTML API documentation
 ./gradlew spotlessCheck                    # Check code formatting & license headers
 ./gradlew spotlessApply                    # Auto-fix code formatting
 ./gradlew publishToMavenLocal              # Publish all variants to ~/.m2
@@ -71,7 +80,7 @@ fun App() {
 
 `meh` does **not** bundle any `.ttf` font files in published artifacts (preview fonts are stripped automatically by `PreviewResourceStripPlugin`). By default, `MehTheme` uses the platform sans-serif font family, or you can pass your own `fontFamily` to `MehTheme(fontFamily = ...)`.
 
-For local `@Preview` rendering and Roborazzi snapshot tests, the `downloadPreviewFonts` Gradle task automatically downloads the required **IBM Plex Sans SC/TC** `.ttf` files (licensed under the [SIL Open Font License 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)) into `src/commonMain/composeResources/font/` if they are not already present locally.
+For local `@Preview` rendering and Roborazzi snapshot tests, the `downloadPreviewFonts` Gradle task automatically downloads the required **IBM Plex Sans SC/TC** `.ttf` files (licensed under the [SIL Open Font License 1.1](https://github.com/IBM/plex/blob/master/LICENSE.txt)) into `meh/src/commonMain/composeResources/font/` if they are not already present locally.
 
 ## License
 
