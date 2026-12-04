@@ -32,7 +32,7 @@ jobs:
           :meh:koverVerify
 
       - name: Publish meh to Maven Central
-        run: ./gradlew :meh:publishAllPublicationsToMavenCentralRepository
+        run: ./gradlew :meh:publishAndReleaseToMavenCentral
         env:
           ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ vars.MAVEN_CENTRAL_USERNAME }}
           ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}

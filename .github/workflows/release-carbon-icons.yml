@@ -30,7 +30,7 @@ jobs:
           :carbon-icons:compileKotlinIosSimulatorArm64
 
       - name: Publish carbon-icons to Maven Central
-        run: ./gradlew :carbon-icons:publishAllPublicationsToMavenCentralRepository
+        run: ./gradlew :carbon-icons:publishAndReleaseToMavenCentral
         env:
           ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ vars.MAVEN_CENTRAL_USERNAME }}
           ORG_GRADLE_PROJECT_mavenCentralPassword: ${{ secrets.MAVEN_CENTRAL_PASSWORD }}

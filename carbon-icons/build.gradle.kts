@@ -66,7 +66,7 @@ roborazzi {
 }
 
 group = "dev.tireless"
-version = "0.1.0-SNAPSHOT"
+version = "0.1.0"
 
 val bundledLicenseFiles =
   rootProject
