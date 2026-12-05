@@ -48,15 +48,14 @@ import dev.tireless.meh.sample.screens.FoundationsContent
 import dev.tireless.meh.sample.screens.InputsAndControlsContent
 import dev.tireless.meh.sample.screens.MobileContent
 import dev.tireless.meh.sample.screens.MobileExtendedContent
+import dev.tireless.meh.theme.CarbonTheme
 import dev.tireless.meh.theme.MehTheme
 import dev.tireless.meh.theme.Tone
 import dev.tireless.meh.theme.gray30
-import dev.tireless.meh.theme.gray90Colors
-import dev.tireless.meh.theme.whiteColors
 
 @Composable
 fun SampleApp(modifier: Modifier = Modifier) {
-  var darkTheme by remember { mutableStateOf(false) }
+  var carbonTheme by remember { mutableStateOf(CarbonTheme.White) }
   var tone by remember { mutableStateOf(Tone.Productive) }
   var currentRoute by remember { mutableStateOf(SampleRoute.Overview) }
   var settingsPanelExpanded by remember { mutableStateOf(false) }
@@ -69,8 +68,7 @@ fun SampleApp(modifier: Modifier = Modifier) {
     }
 
   MehTheme(
-    darkTheme = darkTheme,
-    colors = if (darkTheme) gray90Colors else whiteColors,
+    theme = carbonTheme,
     tone = tone,
   ) {
     BoxWithConstraints(
@@ -122,9 +120,11 @@ fun SampleApp(modifier: Modifier = Modifier) {
             },
           actions = {
             HeaderGlobalAction(
-              icon = if (darkTheme) CarbonIcons.Sun else CarbonIcons.Asleep,
-              contentDescription = if (darkTheme) "Switch to White theme" else "Switch to Gray 90 theme",
-              onClick = { darkTheme = !darkTheme },
+              icon = if (carbonTheme.isDark) CarbonIcons.Sun else CarbonIcons.Asleep,
+              contentDescription = if (carbonTheme.isDark) "Switch to White theme" else "Switch to Gray 90 theme",
+              onClick = {
+                carbonTheme = if (carbonTheme.isDark) CarbonTheme.White else CarbonTheme.Gray90
+              },
             )
             HeaderGlobalAction(
               icon = CarbonIcons.Settings,
@@ -158,9 +158,9 @@ fun SampleApp(modifier: Modifier = Modifier) {
             ) {
               SampleRouteContent(
                 route = currentRoute,
-                darkTheme = darkTheme,
+                carbonTheme = carbonTheme,
                 tone = tone,
-                onDarkThemeChange = { darkTheme = it },
+                onCarbonThemeChange = { carbonTheme = it },
                 onToneChange = { tone = it },
                 onNavigate = navigateTo,
               )
@@ -204,13 +204,23 @@ fun SampleApp(modifier: Modifier = Modifier) {
               Spacer(Modifier.height(MehTheme.spacing.spacing02))
               SwitcherItem(
                 label = "White (Light)",
-                selected = !darkTheme,
-                onClick = { darkTheme = false },
+                selected = carbonTheme == CarbonTheme.White,
+                onClick = { carbonTheme = CarbonTheme.White },
+              )
+              SwitcherItem(
+                label = "Gray 10 (Light)",
+                selected = carbonTheme == CarbonTheme.Gray10,
+                onClick = { carbonTheme = CarbonTheme.Gray10 },
               )
               SwitcherItem(
                 label = "Gray 90 (Dark)",
-                selected = darkTheme,
-                onClick = { darkTheme = true },
+                selected = carbonTheme == CarbonTheme.Gray90,
+                onClick = { carbonTheme = CarbonTheme.Gray90 },
+              )
+              SwitcherItem(
+                label = "Gray 100 (Dark)",
+                selected = carbonTheme == CarbonTheme.Gray100,
+                onClick = { carbonTheme = CarbonTheme.Gray100 },
               )
               SwitcherDivider()
               Text(
@@ -316,9 +326,9 @@ private fun SampleSideNav(
 @Composable
 private fun SampleRouteContent(
   route: SampleRoute,
-  darkTheme: Boolean,
+  carbonTheme: CarbonTheme,
   tone: Tone,
-  onDarkThemeChange: (Boolean) -> Unit,
+  onCarbonThemeChange: (CarbonTheme) -> Unit,
   onToneChange: (Tone) -> Unit,
   onNavigate: (SampleRoute) -> Unit,
 ) {
@@ -329,9 +339,9 @@ private fun SampleRouteContent(
     -> {
       FoundationsContent(
         route = route,
-        darkTheme = darkTheme,
+        carbonTheme = carbonTheme,
         tone = tone,
-        onDarkThemeChange = onDarkThemeChange,
+        onCarbonThemeChange = onCarbonThemeChange,
         onToneChange = onToneChange,
         onNavigate = onNavigate,
       )

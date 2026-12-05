@@ -15,6 +15,20 @@ enum class Tone {
   Expressive,
 }
 
+/**
+ * The four official Carbon Design System v11 themes: two light ([White], [Gray10]) and two dark
+ * ([Gray90], [Gray100]).
+ */
+enum class CarbonTheme(
+  val colors: Colors,
+  val isDark: Boolean,
+) {
+  White(whiteColors, isDark = false),
+  Gray10(gray10Colors, isDark = false),
+  Gray90(gray90Colors, isDark = true),
+  Gray100(gray100Colors, isDark = true),
+}
+
 object MehTheme {
   val colors: Colors
     @Composable @ReadOnlyComposable
@@ -74,6 +88,32 @@ fun MehTheme(
     LocalFontFamily provides fontFamily,
     LocalIcons provides icons,
     LocalTone provides tone,
+    content = content,
+  )
+}
+
+/**
+ * Applies one of the four official Carbon Design System v11 [CarbonTheme] presets ([CarbonTheme.White],
+ * [CarbonTheme.Gray10], [CarbonTheme.Gray90], or [CarbonTheme.Gray100]).
+ */
+@Composable
+fun MehTheme(
+  theme: CarbonTheme,
+  spacing: Spacing = Spacing,
+  sizes: Size = Size,
+  fontFamily: FontFamily = FontFamily.Default,
+  icons: CoreIconPack = Icons,
+  tone: Tone = Tone.Productive,
+  content: @Composable () -> Unit,
+) {
+  MehTheme(
+    darkTheme = theme.isDark,
+    colors = theme.colors,
+    spacing = spacing,
+    sizes = sizes,
+    fontFamily = fontFamily,
+    icons = icons,
+    tone = tone,
     content = content,
   )
 }

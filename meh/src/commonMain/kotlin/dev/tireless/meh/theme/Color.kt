@@ -7,6 +7,7 @@ import androidx.compose.ui.graphics.Color
 
 val black = Color(0xff000000)
 val gray100 = Color(0xff161616)
+val gray100Hover = Color(0xff222222)
 val gray90 = Color(0xff262626)
 val gray90Hover = Color(0xff333333)
 val gray80 = Color(0xff393939)
@@ -583,5 +584,105 @@ object Gray90Colors : Colors {
   override val tagTeal = ColorPair(teal70, teal20, teal70Hover, teal50)
 }
 
+@Immutable
+object Gray10Colors : Colors by WhiteColors {
+  // background
+  override val background = gray10
+
+  // layer
+  override val layer01 = white
+  override val layer01OnMap = white.copy(alpha = 0.9f)
+  override val layerBackground01 = gray10
+  override val layer02 = gray10
+  override val layer02OnMap = gray10.copy(alpha = 0.9f)
+  override val layerBackground02 = white
+  override val layer03 = white
+  override val layerBackground03 = gray10
+
+  // field
+  override val field01 = white
+  override val field02 = gray10
+  override val field03 = white
+
+  // border
+  override val borderSubtle00 = gray30
+  override val borderSubtle01 = gray20
+  override val borderSubtle02 = gray30
+  override val borderSubtle03 = gray20
+  override val borderTile01 = gray40
+  override val borderTile02 = gray30
+  override val borderTile03 = gray40
+
+  // miscellaneous
+  override val skeletonBackground = gray20
+}
+
+@Immutable
+object Gray100Colors : Colors by Gray90Colors {
+  // background
+  override val background = gray100
+
+  // layer
+  override val layer01 = gray90
+  override val layer01OnMap = gray90.copy(alpha = 0.9f)
+  override val layerHover01 = gray90Hover
+  override val layerActive01 = gray70
+  override val layerSelected01 = gray80
+  override val layerSelectedHover01 = gray80Hover
+  override val layerBackground01 = gray100
+  override val layer02 = gray80
+  override val layer02OnMap = gray80.copy(alpha = 0.9f)
+  override val layerHover02 = gray80Hover
+  override val layerActive02 = gray60
+  override val layerSelected02 = gray70
+  override val layerSelectedHover02 = gray70Hover
+  override val layerBackground02 = gray90
+  override val layer03 = gray70
+  override val layerHover03 = gray70Hover
+  override val layerActive03 = gray50
+  override val layerSelected03 = gray60
+  override val layerSelectedHover03 = gray60Hover
+  override val layerBackground03 = gray80
+  override val layerAccent01 = gray80
+  override val layerAccentHover01 = gray80Hover
+  override val layerAccentActive01 = gray60
+  override val layerAccent02 = gray70
+  override val layerAccentHover02 = gray70Hover
+  override val layerAccentActive02 = gray50
+  override val layerAccent03 = gray60
+  override val layerAccentHover03 = gray60Hover
+  override val layerAccentActive03 = gray80
+
+  // field
+  override val field01 = gray90
+  override val fieldHover01 = gray90Hover
+  override val field02 = gray80
+  override val fieldHover02 = gray80Hover
+  override val field03 = gray70
+  override val fieldHover03 = gray70Hover
+
+  // border
+  override val borderSubtle00 = gray80
+  override val borderSubtle01 = gray70
+  override val borderSubtleSelected01 = gray60
+  override val borderSubtle02 = gray60
+  override val borderSubtleSelected02 = gray50
+  override val borderSubtle03 = gray50
+  override val borderSubtleSelected03 = gray40
+  override val borderStrong01 = gray60
+  override val borderStrong02 = gray50
+  override val borderStrong03 = gray40
+  override val borderTile01 = gray70
+  override val borderTile02 = gray60
+  override val borderTile03 = gray50
+
+  // miscellaneous
+  override val overlay = black.copy(alpha = 0.65f)
+  override val skeletonBackground = gray100Hover
+  override val skeletonElement = gray80
+}
+
 val whiteColors: Colors = WhiteColors
+val gray10Colors: Colors = Gray10Colors
 val gray90Colors: Colors = Gray90Colors
+val gray100Colors: Colors = Gray100Colors
