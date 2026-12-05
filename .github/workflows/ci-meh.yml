@@ -7,6 +7,7 @@ on:
 jobs:
   verify-meh:
     runs-on: macos-latest
+    timeout-minutes: 45
 
     steps:
       - uses: actions/checkout@v7
@@ -33,5 +34,6 @@ jobs:
           :meh:koverVerify
           :meh:bundleAndroidMainAar
           :meh:compileKotlinDesktop
+          :meh:compileKotlinWasmJs
           :meh:compileKotlinIosArm64
           :meh:compileKotlinIosSimulatorArm64

@@ -4,11 +4,15 @@ A Compose Multiplatform UI library implementing [Carbon Design System v11](https
 
 See [components.md](components.md) for the full checklist of all 44 Carbon v11 core components and 43 Mobile Extensions.
 
+- **Live Showcase (WebAssembly):** https://tireless-dev.github.io/meh/
+- **API Reference (Dokka):** https://tireless-dev.github.io/meh/api/
+
 ## Platforms
 
 - Android (minSdk 24)
 - iOS (`iosArm64`, `iosSimulatorArm64`)
 - Desktop (JVM 17)
+- Web (`wasmJs`)
 
 ## Installation
 
@@ -64,8 +68,10 @@ fun App() {
 ```bash
 ./gradlew bundleAndroidMainAar             # Build Android AAR
 ./gradlew compileKotlinDesktop             # Build Desktop JVM
+./gradlew compileKotlinWasmJs              # Build Web (WasmJS)
 ./gradlew compileKotlinIosArm64            # Build iOS ARM64
 ./gradlew compileKotlinIosSimulatorArm64   # Build iOS Simulator
+./gradlew :sample:shared:wasmJsBrowserDevelopmentRun # Run live web showcase locally
 ./gradlew testAndroidHostTest              # Run unit & Roborazzi snapshot tests
 ./gradlew koverVerify                      # Verify test coverage threshold
 ./gradlew :meh:checkKotlinAbi              # Verify public binary API compatibility
