@@ -336,6 +336,7 @@ private fun SampleRouteContent(
     SampleRoute.Overview,
     SampleRoute.Colors,
     SampleRoute.Typography,
+    SampleRoute.Motion,
     -> {
       FoundationsContent(
         route = route,

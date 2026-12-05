@@ -2,6 +2,7 @@
 // Copyright 2026 tireless.dev
 package dev.tireless.meh.sample.screens
 
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -16,6 +17,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -35,6 +40,8 @@ import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
 import dev.tireless.meh.theme.CarbonTheme
+import dev.tireless.meh.theme.ControlSize
+import dev.tireless.meh.theme.MehMotion
 import dev.tireless.meh.theme.MehTheme
 import dev.tireless.meh.theme.Tone
 
@@ -66,9 +73,11 @@ fun FoundationsContent(
       TypographyScreen()
     }
 
-    else -> {
-      Unit
+    SampleRoute.Motion -> {
+      MotionScreen()
     }
+
+    else -> {}
   }
 }
 
@@ -83,7 +92,7 @@ private fun OverviewScreen(
 ) {
   ShowcasePage(
     title = "meh & Carbon Icons",
-    subtitle = "Compose Multiplatform UI library & standalone Carbon v11 vector icon pack for Android, iOS, and Desktop.",
+    subtitle = "Compose Multiplatform UI library & standalone Carbon v11 vector icon pack for Android, iOS, Desktop, and Web.",
   ) {
     ShowcaseSection(
       title = "Live Theme & Tone",
@@ -400,6 +409,147 @@ private fun TypographyScreen() {
             style = style,
             color = MehTheme.colors.textPrimary,
           )
+        }
+      }
+    }
+  }
+}
+
+@Composable
+private fun MotionScreen() {
+  var expanded by remember { mutableStateOf(false) }
+
+  val durations =
+    listOf(
+      Triple("Fast01", "70ms — Button state, toggle", MehMotion.Fast01),
+      Triple("Fast02", "110ms — Hover, focus, fade", MehMotion.Fast02),
+      Triple("Moderate01", "150ms — Small expansions, short moves", MehMotion.Moderate01),
+      Triple("Moderate02", "240ms — Sheets, snackbars, system communication", MehMotion.Moderate02),
+      Triple("Slow01", "400ms — Drawers, large expansions", MehMotion.Slow01),
+      Triple("Slow02", "700ms — Background dimming, full-screen transitions", MehMotion.Slow02),
+    )
+
+  ShowcasePage(
+    title = SampleRoute.Motion.title,
+    subtitle = SampleRoute.Motion.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Duration Scale",
+      description = "Tap Animate to compare all six Carbon v11 duration tokens using the active theme tone (${MehTheme.tone.name}).",
+    ) {
+      Row(horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+        Button(
+          text = if (expanded) "Reset" else "Animate",
+          size = ControlSize.Small,
+          onClick = { expanded = !expanded },
+        )
+      }
+
+      Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+        durations.forEach { (name, description, durationMs) ->
+          val progress by animateFloatAsState(
+            targetValue = if (expanded) 1f else 0.12f,
+            animationSpec = MehTheme.motion.standardTween(durationMillis = durationMs, tone = MehTheme.tone),
+            label = "motion-$name",
+          )
+          Column(
+            modifier =
+              Modifier
+                .fillMaxWidth()
+                .border(1.dp, MehTheme.colors.borderSubtle01)
+                .background(MehTheme.colors.layer01)
+                .padding(MehTheme.spacing.spacing04),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
+          ) {
+            Row(
+              modifier = Modifier.fillMaxWidth(),
+              horizontalArrangement = Arrangement.SpaceBetween,
+            ) {
+              Text(text = name, style = MehTheme.typography.code01, color = MehTheme.colors.linkPrimary)
+              Text(text = description, style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+            }
+            Box(
+              modifier =
+                Modifier
+                  .fillMaxWidth()
+                  .height(8.dp)
+                  .background(MehTheme.colors.layerAccent01),
+            ) {
+              Box(
+                modifier =
+                  Modifier
+                    .fillMaxWidth(progress)
+                    .height(8.dp)
+                    .background(MehTheme.colors.interactive),
+              )
+            }
+          }
+        }
+      }
+    }
+
+    ShowcaseSection(
+      title = "Productive vs. Expressive Easing",
+      description = "Side-by-side comparison of Carbon Productive and Expressive curves at Slow01 (400ms).",
+    ) {
+      val curves =
+        listOf(
+          Triple("Productive Standard", "cubic-bezier(0.2, 0, 0.38, 0.9)", Tone.Productive to "standard"),
+          Triple("Expressive Standard", "cubic-bezier(0.4, 0.14, 0.3, 1)", Tone.Expressive to "standard"),
+          Triple("Productive Entrance", "cubic-bezier(0, 0, 0.38, 0.9)", Tone.Productive to "entrance"),
+          Triple("Expressive Entrance", "cubic-bezier(0, 0, 0.3, 1)", Tone.Expressive to "entrance"),
+          Triple("Productive Exit", "cubic-bezier(0.2, 0, 1, 0.9)", Tone.Productive to "exit"),
+          Triple("Expressive Exit", "cubic-bezier(0.4, 0.14, 1, 1)", Tone.Expressive to "exit"),
+        )
+
+      Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+        curves.forEach { (name, bezier, specKey) ->
+          val (curveTone, kind) = specKey
+          val animSpec =
+            when (kind) {
+              "entrance" -> MehMotion.entranceTween<Float>(durationMillis = MehMotion.Slow01, tone = curveTone)
+              "exit" -> MehMotion.exitTween<Float>(durationMillis = MehMotion.Slow01, tone = curveTone)
+              else -> MehMotion.standardTween<Float>(durationMillis = MehMotion.Slow01, tone = curveTone)
+            }
+          val progress by animateFloatAsState(
+            targetValue = if (expanded) 1f else 0.12f,
+            animationSpec = animSpec,
+            label = "curve-$name",
+          )
+          Column(
+            modifier =
+              Modifier
+                .fillMaxWidth()
+                .border(1.dp, MehTheme.colors.borderSubtle01)
+                .background(MehTheme.colors.layer01)
+                .padding(MehTheme.spacing.spacing04),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
+          ) {
+            Row(
+              modifier = Modifier.fillMaxWidth(),
+              horizontalArrangement = Arrangement.SpaceBetween,
+            ) {
+              Text(text = name, style = MehTheme.typography.headingCompact01, color = MehTheme.colors.textPrimary)
+              Text(text = bezier, style = MehTheme.typography.code01, color = MehTheme.colors.textSecondary)
+            }
+            Box(
+              modifier =
+                Modifier
+                  .fillMaxWidth()
+                  .height(8.dp)
+                  .background(MehTheme.colors.layerAccent01),
+            ) {
+              Box(
+                modifier =
+                  Modifier
+                    .fillMaxWidth(progress)
+                    .height(8.dp)
+                    .background(
+                      if (curveTone == Tone.Expressive) MehTheme.colors.supportInfo else MehTheme.colors.interactive,
+                    ),
+              )
+            }
+          }
         }
       }
     }
