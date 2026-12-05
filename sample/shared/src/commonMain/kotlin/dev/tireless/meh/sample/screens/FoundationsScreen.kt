@@ -34,24 +34,25 @@ import dev.tireless.meh.component.Text
 import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
+import dev.tireless.meh.theme.CarbonTheme
 import dev.tireless.meh.theme.MehTheme
 import dev.tireless.meh.theme.Tone
 
 @Composable
 fun FoundationsContent(
   route: SampleRoute,
-  darkTheme: Boolean,
+  carbonTheme: CarbonTheme,
   tone: Tone,
-  onDarkThemeChange: (Boolean) -> Unit,
+  onCarbonThemeChange: (CarbonTheme) -> Unit,
   onToneChange: (Tone) -> Unit,
   onNavigate: (SampleRoute) -> Unit,
 ) {
   when (route) {
     SampleRoute.Overview -> {
       OverviewScreen(
-        darkTheme = darkTheme,
+        carbonTheme = carbonTheme,
         tone = tone,
-        onDarkThemeChange = onDarkThemeChange,
+        onCarbonThemeChange = onCarbonThemeChange,
         onToneChange = onToneChange,
         onNavigate = onNavigate,
       )
@@ -74,9 +75,9 @@ fun FoundationsContent(
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun OverviewScreen(
-  darkTheme: Boolean,
+  carbonTheme: CarbonTheme,
   tone: Tone,
-  onDarkThemeChange: (Boolean) -> Unit,
+  onCarbonThemeChange: (CarbonTheme) -> Unit,
   onToneChange: (Tone) -> Unit,
   onNavigate: (SampleRoute) -> Unit,
 ) {
@@ -86,7 +87,7 @@ private fun OverviewScreen(
   ) {
     ShowcaseSection(
       title = "Live Theme & Tone",
-      description = "Switch theme palette and Carbon typography tone across the entire showcase.",
+      description = "Switch across all four Carbon Design System v11 themes and typography tones.",
     ) {
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing06),
@@ -99,10 +100,10 @@ private fun OverviewScreen(
             color = MehTheme.colors.textSecondary,
           )
           ContentSwitcher(
-            selectedIndex = if (darkTheme) 1 else 0,
-            options = listOf("White", "Gray 90"),
-            onOptionSelect = { onDarkThemeChange(it == 1) },
-            modifier = Modifier.width(240.dp),
+            selectedIndex = CarbonTheme.entries.indexOf(carbonTheme),
+            options = listOf("White", "Gray 10", "Gray 90", "Gray 100"),
+            onOptionSelect = { onCarbonThemeChange(CarbonTheme.entries[it]) },
+            modifier = Modifier.width(360.dp),
           )
         }
         Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02)) {
