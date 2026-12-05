@@ -1,4 +1,5 @@
 import org.jetbrains.compose.desktop.application.dsl.TargetFormat
+import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -21,6 +22,17 @@ kotlin {
   }
 
   jvm("desktop")
+
+  @OptIn(ExperimentalWasmDsl::class)
+  wasmJs {
+    outputModuleName.set("meh-showcase")
+    browser {
+      commonWebpackConfig {
+        outputFileName = "meh-showcase.js"
+      }
+    }
+    binaries.executable()
+  }
 
   listOf(
     iosArm64(),

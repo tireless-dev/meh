@@ -1,5 +1,6 @@
 import org.gradle.api.tasks.bundling.Zip
 import org.gradle.jvm.tasks.Jar
+import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.plugin.mpp.Framework
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
@@ -30,6 +31,11 @@ kotlin {
   }
 
   jvm("desktop")
+
+  @OptIn(ExperimentalWasmDsl::class)
+  wasmJs {
+    browser()
+  }
 
   listOf(
     iosArm64(),
@@ -66,7 +72,7 @@ roborazzi {
 }
 
 group = "dev.tireless"
-version = "0.1.0"
+version = "0.2.0-SNAPSHOT"
 
 val bundledLicenseFiles =
   rootProject
