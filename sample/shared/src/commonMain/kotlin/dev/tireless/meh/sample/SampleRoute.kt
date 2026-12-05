@@ -38,6 +38,11 @@ enum class SampleRoute(
     subtitle = "Type scale tokens across productive and expressive tones",
     group = SampleGroup.Foundations,
   ),
+  Motion(
+    title = "Motion",
+    subtitle = "Carbon Design System v11 durations and productive/expressive easing curves",
+    group = SampleGroup.Foundations,
+  ),
 
   // Actions & Navigation
   Buttons(
@@ -211,8 +216,8 @@ enum class SampleRoute(
     group = SampleGroup.Mobile,
   ),
   MobileCalendarGaugesAndCarousel(
-    title = "Calendar, Gauges, Status & Carousel",
-    subtitle = "Calendar strip, circular progress, status indicator, description list, color swatch picker, and carousel",
+    title = "Adaptive, Calendar, Gauges & Carousel",
+    subtitle = "Adaptive scaffold, calendar strip, circular progress, status, description list, swatches, and carousel",
     group = SampleGroup.Mobile,
   ),
 

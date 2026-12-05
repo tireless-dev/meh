@@ -2,11 +2,14 @@
 // Copyright 2026 tireless.dev
 package dev.tireless.meh.sample.screens
 
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -18,6 +21,9 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import dev.tireless.meh.component.AdaptiveNavigationItem
+import dev.tireless.meh.component.AdaptiveNavigationType
+import dev.tireless.meh.component.AdaptiveScaffold
 import dev.tireless.meh.component.BottomActionBar
 import dev.tireless.meh.component.Button
 import dev.tireless.meh.component.CalendarStrip
@@ -31,6 +37,7 @@ import dev.tireless.meh.component.Coachmark
 import dev.tireless.meh.component.CoachmarkCard
 import dev.tireless.meh.component.ColorSwatchDefaults
 import dev.tireless.meh.component.ColorSwatchPicker
+import dev.tireless.meh.component.ContentSwitcher
 import dev.tireless.meh.component.DescriptionItem
 import dev.tireless.meh.component.DescriptionList
 import dev.tireless.meh.component.DescriptionListLayout
@@ -50,8 +57,10 @@ import dev.tireless.meh.component.StatusIndicatorSize
 import dev.tireless.meh.component.Stepper
 import dev.tireless.meh.component.Text
 import dev.tireless.meh.component.Toggle
+import dev.tireless.meh.component.TopAppBar
 import dev.tireless.meh.component.TopAppBarAction
 import dev.tireless.meh.component.TopAppBarSurface
+import dev.tireless.meh.component.WindowSizeClass
 import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
@@ -335,6 +344,21 @@ private fun MobileCalendarGaugesAndCarouselScreen() {
   var progress by remember { mutableFloatStateOf(0.76f) }
   var selectedSwatchId by remember { mutableStateOf("teal-50") }
   var copiedText by remember { mutableStateOf("Tap copy on any description row") }
+  var adaptiveModeIndex by remember { mutableIntStateOf(0) }
+  var adaptiveDestination by remember { mutableStateOf("overview") }
+
+  val adaptiveItems =
+    listOf(
+      AdaptiveNavigationItem(id = "overview", label = "Overview", icon = MehTheme.icons.Dashboard),
+      AdaptiveNavigationItem(id = "alerts", label = "Alerts", icon = MehTheme.icons.Notification, badgeCount = 3),
+      AdaptiveNavigationItem(id = "settings", label = "Settings", icon = MehTheme.icons.Settings),
+    )
+  val adaptiveModes =
+    listOf(
+      AdaptiveNavigationType.BottomBar,
+      AdaptiveNavigationType.NavigationRail,
+      AdaptiveNavigationType.PermanentDrawer,
+    )
 
   val slides =
     listOf(
@@ -347,6 +371,58 @@ private fun MobileCalendarGaugesAndCarouselScreen() {
     title = SampleRoute.MobileCalendarGaugesAndCarousel.title,
     subtitle = SampleRoute.MobileCalendarGaugesAndCarousel.subtitle,
   ) {
+    ShowcaseSection(
+      title = "Adaptive Scaffold & WindowSizeClass",
+      description = "Switches navigation chrome across Compact (BottomBar), Medium (NavigationRail), and Expanded (PermanentDrawer).",
+    ) {
+      ContentSwitcher(
+        selectedIndex = adaptiveModeIndex,
+        options = listOf("BottomBar", "NavigationRail", "Drawer"),
+        onOptionSelect = { adaptiveModeIndex = it },
+        modifier = Modifier.widthIn(max = 380.dp).fillMaxWidth(),
+      )
+      Box(
+        modifier =
+          Modifier
+            .widthIn(max = 640.dp)
+            .fillMaxWidth()
+            .height(240.dp)
+            .border(1.dp, MehTheme.colors.borderSubtle01),
+      ) {
+        AdaptiveScaffold(
+          items = adaptiveItems,
+          selectedItemId = adaptiveDestination,
+          onItemSelect = { adaptiveDestination = it.id },
+          navigationType = adaptiveModes[adaptiveModeIndex],
+          drawerWidth = 180.dp,
+          topBar = { TopAppBar(title = "Adaptive (${adaptiveModes[adaptiveModeIndex].name})") },
+          drawerHeader = {
+            Text(
+              text = "Workspace",
+              style = MehTheme.typography.headingCompact01,
+              color = MehTheme.colors.textPrimary,
+            )
+          },
+        ) { sizeClass: WindowSizeClass, padding ->
+          Column(
+            modifier = Modifier.padding(padding).padding(MehTheme.spacing.spacing05),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
+          ) {
+            Text(
+              text = "Active destination: $adaptiveDestination",
+              style = MehTheme.typography.headingCompact01,
+              color = MehTheme.colors.textPrimary,
+            )
+            Text(
+              text = "Detected WindowSizeClass: ${sizeClass.widthSizeClass} × ${sizeClass.heightSizeClass}",
+              style = MehTheme.typography.label01,
+              color = MehTheme.colors.textSecondary,
+            )
+          }
+        }
+      }
+    }
+
     ShowcaseSection(
       title = "Calendar Strip",
       description = "Lightweight horizontal 7-day strip with today border, event indicators, and disabled weekends.",
