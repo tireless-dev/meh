@@ -7,6 +7,10 @@ See [components.md](components.md) for the full checklist of all 44 Carbon v11 c
 - **Live Showcase (WebAssembly):** https://tireless-dev.github.io/meh/
 - **API Reference (Dokka):** https://tireless-dev.github.io/meh/api/
 
+| Light Theme (White) | Dark Theme (Gray 100) |
+| :---: | :---: |
+| ![meh Live Showcase — Light Theme](docs/images/showcase-light.png) | ![meh Live Showcase — Dark Theme](docs/images/showcase-dark.png) |
+
 ## Platforms
 
 - Android (minSdk 24)
