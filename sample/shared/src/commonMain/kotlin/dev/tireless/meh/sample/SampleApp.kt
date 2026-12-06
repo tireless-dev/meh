@@ -4,7 +4,10 @@ package dev.tireless.meh.sample
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.hoverable
 import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsHoveredAsState
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -15,7 +18,9 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -25,13 +30,21 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import dev.tireless.icons.carbon.CarbonIcons
 import dev.tireless.meh.component.Header
 import dev.tireless.meh.component.HeaderGlobalAction
 import dev.tireless.meh.component.HeaderNavItem
 import dev.tireless.meh.component.HeaderPanel
+import dev.tireless.meh.component.Icon
 import dev.tireless.meh.component.SideNav
 import dev.tireless.meh.component.SideNavDivider
 import dev.tireless.meh.component.SideNavItem
@@ -47,7 +60,6 @@ import dev.tireless.meh.sample.screens.FeedbackAndOverlaysContent
 import dev.tireless.meh.sample.screens.FoundationsContent
 import dev.tireless.meh.sample.screens.InputsAndControlsContent
 import dev.tireless.meh.sample.screens.MobileContent
-import dev.tireless.meh.sample.screens.MobileExtendedContent
 import dev.tireless.meh.theme.CarbonTheme
 import dev.tireless.meh.theme.MehTheme
 import dev.tireless.meh.theme.Tone
@@ -107,7 +119,7 @@ fun SampleApp(modifier: Modifier = Modifier) {
                   selected =
                     currentRoute != SampleRoute.Overview &&
                       currentRoute != SampleRoute.CarbonIconsBrowser,
-                  onClick = { navigateTo(SampleRoute.Buttons) },
+                  onClick = { navigateTo(SampleRoute.Button) },
                 )
                 HeaderNavItem(
                   label = "Carbon Icons",
@@ -311,15 +323,87 @@ private fun SampleSideNav(
           onExpandedChange = { onToggleGroup(group) },
         ) {
           routes.forEach { route ->
-            SideNavMenuItem(
-              label = route.title,
-              selected = currentRoute == route,
-              onClick = { onSelectRoute(route) },
-            )
+            if (route.isMobileExtension) {
+              MobileExtensionSideNavMenuItem(
+                label = route.title,
+                selected = currentRoute == route,
+                onClick = { onSelectRoute(route) },
+              )
+            } else {
+              SideNavMenuItem(
+                label = route.title,
+                selected = currentRoute == route,
+                onClick = { onSelectRoute(route) },
+              )
+            }
           }
         }
       }
     }
+  }
+}
+
+@Composable
+private fun MobileExtensionSideNavMenuItem(
+  label: String,
+  selected: Boolean,
+  onClick: () -> Unit,
+  modifier: Modifier = Modifier,
+) {
+  val colors = MehTheme.colors
+  val interactionSource = remember { MutableInteractionSource() }
+  val isHovered by interactionSource.collectIsHoveredAsState()
+
+  val backgroundColor =
+    when {
+      selected && isHovered -> colors.layerSelectedHover01
+      selected -> colors.layerSelected01
+      isHovered -> colors.layerHover01
+      else -> Color.Transparent
+    }
+  val textColor = if (selected || isHovered) colors.textPrimary else colors.textSecondary
+  val iconTint = if (selected || isHovered) colors.iconPrimary else colors.iconSecondary
+  val indicatorColor = colors.borderInteractive
+
+  Row(
+    modifier =
+      modifier
+        .fillMaxWidth()
+        .height(32.dp)
+        .background(backgroundColor)
+        .drawBehind {
+          if (selected) {
+            drawRect(
+              color = indicatorColor,
+              topLeft = Offset.Zero,
+              size = Size(3.dp.toPx(), size.height),
+            )
+          }
+        }.hoverable(interactionSource = interactionSource)
+        .clickable(
+          interactionSource = interactionSource,
+          indication = null,
+          role = Role.Button,
+          onClick = onClick,
+        ).semantics { this.selected = selected }
+        .padding(start = 56.dp, end = MehTheme.spacing.spacing05),
+    verticalAlignment = Alignment.CenterVertically,
+    horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
+  ) {
+    val style = if (selected) MehTheme.typography.headingCompact01 else MehTheme.typography.bodyCompact01
+    BasicText(
+      text = label,
+      style = style.copy(color = textColor),
+      maxLines = 1,
+      overflow = TextOverflow.Ellipsis,
+      modifier = Modifier.weight(1f),
+    )
+    Icon(
+      image = CarbonIcons.ApplicationMobile,
+      contentDescription = "Mobile extension",
+      tint = iconTint,
+      modifier = Modifier.size(14.dp),
+    )
   }
 }
 
@@ -348,61 +432,106 @@ private fun SampleRouteContent(
       )
     }
 
-    SampleRoute.Buttons,
-    SampleRoute.Menus,
-    SampleRoute.LinksAndBreadcrumbs,
-    SampleRoute.TabsAndSwitchers,
+    SampleRoute.Button,
+    SampleRoute.IconButton,
+    SampleRoute.Menu,
+    SampleRoute.Link,
+    SampleRoute.Breadcrumb,
+    SampleRoute.Tabs,
+    SampleRoute.ContentSwitcher,
     SampleRoute.Pagination,
     SampleRoute.UiShell,
     -> {
       ActionsAndNavigationContent(route = route)
     }
 
-    SampleRoute.TextInputs,
-    SampleRoute.NumberAndSearch,
-    SampleRoute.SelectionControls,
-    SampleRoute.Sliders,
-    SampleRoute.SelectAndDropdown,
-    SampleRoute.DateAndFile,
-    SampleRoute.Forms,
+    SampleRoute.TextInput,
+    SampleRoute.NumberInput,
+    SampleRoute.Search,
+    SampleRoute.Checkbox,
+    SampleRoute.RadioButton,
+    SampleRoute.Toggle,
+    SampleRoute.Slider,
+    SampleRoute.Select,
+    SampleRoute.Dropdown,
+    SampleRoute.ComboBox,
+    SampleRoute.Multiselect,
+    SampleRoute.DatePicker,
+    SampleRoute.FileUploader,
+    SampleRoute.Form,
     -> {
       InputsAndControlsContent(route = route)
     }
 
     SampleRoute.DataTable,
-    SampleRoute.Lists,
-    SampleRoute.TreeAndAccordion,
-    SampleRoute.TilesAndTags,
-    SampleRoute.CodeAndAiLabel,
+    SampleRoute.List,
+    SampleRoute.ContainedList,
+    SampleRoute.StructuredList,
+    SampleRoute.TreeView,
+    SampleRoute.Accordion,
+    SampleRoute.Tile,
+    SampleRoute.Tag,
+    SampleRoute.CodeSnippet,
+    SampleRoute.AiLabel,
     -> {
       DataDisplayContent(route = route)
     }
 
-    SampleRoute.Notifications,
-    SampleRoute.LoadingAndProgress,
-    SampleRoute.Modals,
-    SampleRoute.PopoversAndTooltips,
+    SampleRoute.Notification,
+    SampleRoute.Loading,
+    SampleRoute.ProgressBar,
+    SampleRoute.ProgressIndicator,
+    SampleRoute.Modal,
+    SampleRoute.Popover,
+    SampleRoute.Tooltip,
+    SampleRoute.Toggletip,
     -> {
       FeedbackAndOverlaysContent(route = route)
     }
 
-    SampleRoute.MobileNavigation,
-    SampleRoute.MobileSheetsAndActions,
-    SampleRoute.MobileScaffoldAndFeedback,
-    SampleRoute.MobileActionSheetAndDisplay,
-    SampleRoute.MobileGesturesAndSkeleton,
-    SampleRoute.MobileChipsDrawerAndOtp,
-    SampleRoute.MobileRailBannerListAndTimeline,
-    SampleRoute.MobileCardsPickersAndSelection,
+    SampleRoute.TopAppBar,
+    SampleRoute.LargeTopAppBar,
+    SampleRoute.ContextualActionBar,
+    SampleRoute.BottomActionBar,
+    SampleRoute.BottomNavigation,
+    SampleRoute.NavigationRail,
+    SampleRoute.NavigationDrawer,
+    SampleRoute.PageIndicator,
+    SampleRoute.Scaffold,
+    SampleRoute.AdaptiveScaffold,
+    SampleRoute.FloatingActionButton,
+    SampleRoute.SpeedDial,
+    SampleRoute.PullToRefresh,
+    SampleRoute.SwipeToAction,
+    SampleRoute.MobileSearchBar,
+    SampleRoute.FilterChips,
+    SampleRoute.OtpInput,
+    SampleRoute.Stepper,
+    SampleRoute.Rating,
+    SampleRoute.WheelPicker,
+    SampleRoute.CalendarStrip,
+    SampleRoute.ColorSwatchPicker,
+    SampleRoute.Card,
+    SampleRoute.MetricTile,
+    SampleRoute.Carousel,
+    SampleRoute.Avatar,
+    SampleRoute.Badge,
+    SampleRoute.ListItem,
+    SampleRoute.DescriptionList,
+    SampleRoute.Timeline,
+    SampleRoute.Divider,
+    SampleRoute.Snackbar,
+    SampleRoute.Banner,
+    SampleRoute.CircularProgress,
+    SampleRoute.SegmentedProgressBar,
+    SampleRoute.StatusIndicator,
+    SampleRoute.Skeleton,
+    SampleRoute.EmptyState,
+    SampleRoute.BottomSheet,
+    SampleRoute.ActionSheet,
+    SampleRoute.Coachmark,
     -> {
       MobileContent(route = route)
-    }
-
-    SampleRoute.MobileControlsAndSearch,
-    SampleRoute.MobileDashboardAndOnboarding,
-    SampleRoute.MobileCalendarGaugesAndCarousel,
-    -> {
-      MobileExtendedContent(route = route)
     }
 
     SampleRoute.CarbonIconsBrowser -> {

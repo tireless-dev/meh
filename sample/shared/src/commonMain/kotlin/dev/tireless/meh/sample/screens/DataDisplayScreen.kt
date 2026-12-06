@@ -58,10 +58,15 @@ import dev.tireless.meh.theme.MehTheme
 fun DataDisplayContent(route: SampleRoute) {
   when (route) {
     SampleRoute.DataTable -> DataTableShowcase()
-    SampleRoute.Lists -> ListsShowcase()
-    SampleRoute.TreeAndAccordion -> TreeAndAccordionShowcase()
-    SampleRoute.TilesAndTags -> TilesAndTagsShowcase()
-    SampleRoute.CodeAndAiLabel -> CodeAndAiLabelShowcase()
+    SampleRoute.List -> ListShowcase()
+    SampleRoute.ContainedList -> ContainedListShowcase()
+    SampleRoute.StructuredList -> StructuredListShowcase()
+    SampleRoute.TreeView -> TreeViewShowcase()
+    SampleRoute.Accordion -> AccordionShowcase()
+    SampleRoute.Tile -> TileShowcase()
+    SampleRoute.Tag -> TagShowcase()
+    SampleRoute.CodeSnippet -> CodeSnippetShowcase()
+    SampleRoute.AiLabel -> AiLabelShowcase()
     else -> Unit
   }
 }
@@ -134,13 +139,10 @@ private fun DataTableShowcase() {
 }
 
 @Composable
-private fun ListsShowcase() {
-  var selectedRow by remember { mutableIntStateOf(0) }
-  var clickedItem by remember { mutableStateOf("Click a contained list item") }
-
+private fun ListShowcase() {
   ShowcasePage(
-    title = SampleRoute.Lists.title,
-    subtitle = SampleRoute.Lists.subtitle,
+    title = SampleRoute.List.title,
+    subtitle = SampleRoute.List.subtitle,
   ) {
     ShowcaseSection(title = "Unordered & Ordered Lists") {
       Row(
@@ -157,7 +159,17 @@ private fun ListsShowcase() {
         }
       }
     }
+  }
+}
 
+@Composable
+private fun ContainedListShowcase() {
+  var clickedItem by remember { mutableStateOf("Click a contained list item") }
+
+  ShowcasePage(
+    title = SampleRoute.ContainedList.title,
+    subtitle = SampleRoute.ContainedList.subtitle,
+  ) {
     ShowcaseSection(
       title = "Contained List",
       description = clickedItem,
@@ -169,7 +181,17 @@ private fun ListsShowcase() {
         onItemClick = { idx -> clickedItem = "Clicked contained list item #$idx" },
       )
     }
+  }
+}
 
+@Composable
+private fun StructuredListShowcase() {
+  var selectedRow by remember { mutableIntStateOf(0) }
+
+  ShowcasePage(
+    title = SampleRoute.StructuredList.title,
+    subtitle = SampleRoute.StructuredList.subtitle,
+  ) {
     ShowcaseSection(title = "Structured List") {
       StructuredList(
         headers = listOf("Module", "Coordinates", "Description"),
@@ -187,7 +209,7 @@ private fun ListsShowcase() {
 }
 
 @Composable
-private fun TreeAndAccordionShowcase() {
+private fun TreeViewShowcase() {
   var selectedNodeId by remember { mutableStateOf<String?>("buttons") }
   val treeNodes =
     remember {
@@ -237,8 +259,8 @@ private fun TreeAndAccordionShowcase() {
     }
 
   ShowcasePage(
-    title = SampleRoute.TreeAndAccordion.title,
-    subtitle = SampleRoute.TreeAndAccordion.subtitle,
+    title = SampleRoute.TreeView.title,
+    subtitle = SampleRoute.TreeView.subtitle,
   ) {
     ShowcaseSection(
       title = "Tree View",
@@ -252,7 +274,15 @@ private fun TreeAndAccordionShowcase() {
         modifier = Modifier.width(340.dp),
       )
     }
+  }
+}
 
+@Composable
+private fun AccordionShowcase() {
+  ShowcasePage(
+    title = SampleRoute.Accordion.title,
+    subtitle = SampleRoute.Accordion.subtitle,
+  ) {
     ShowcaseSection(title = "Accordion") {
       Accordion {
         item(title = "What is meh?", initiallyExpanded = true) {
@@ -285,18 +315,14 @@ private fun TreeAndAccordionShowcase() {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun TilesAndTagsShowcase() {
+private fun TileShowcase() {
   var tileClicks by remember { mutableIntStateOf(0) }
   var tileSelected by remember { mutableStateOf(true) }
   var radioTileIdx by remember { mutableIntStateOf(0) }
-  val dismissibleTags = remember { mutableStateListOf("Android", "iOS", "Desktop", "Carbon v11") }
-  var selectableA by remember { mutableStateOf(true) }
-  var selectableB by remember { mutableStateOf(false) }
-  var opTagMessage by remember { mutableStateOf("Click an operational tag") }
 
   ShowcasePage(
-    title = SampleRoute.TilesAndTags.title,
-    subtitle = SampleRoute.TilesAndTags.subtitle,
+    title = SampleRoute.Tile.title,
+    subtitle = SampleRoute.Tile.subtitle,
   ) {
     ShowcaseSection(
       title = "Tiles",
@@ -371,7 +397,21 @@ private fun TilesAndTagsShowcase() {
         },
       )
     }
+  }
+}
 
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun TagShowcase() {
+  val dismissibleTags = remember { mutableStateListOf("Android", "iOS", "Desktop", "Carbon v11") }
+  var selectableA by remember { mutableStateOf(true) }
+  var selectableB by remember { mutableStateOf(false) }
+  var opTagMessage by remember { mutableStateOf("Click an operational tag") }
+
+  ShowcasePage(
+    title = SampleRoute.Tag.title,
+    subtitle = SampleRoute.Tag.subtitle,
+  ) {
     ShowcaseSection(
       title = "Tags",
       description = opTagMessage,
@@ -431,14 +471,13 @@ private fun TilesAndTagsShowcase() {
   }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun CodeAndAiLabelShowcase() {
+private fun CodeSnippetShowcase() {
   var copiedStatus by remember { mutableStateOf("Click a copy button to test callback") }
 
   ShowcasePage(
-    title = SampleRoute.CodeAndAiLabel.title,
-    subtitle = SampleRoute.CodeAndAiLabel.subtitle,
+    title = SampleRoute.CodeSnippet.title,
+    subtitle = SampleRoute.CodeSnippet.subtitle,
   ) {
     ShowcaseSection(
       title = "Code Snippet",
@@ -472,7 +511,16 @@ private fun CodeAndAiLabelShowcase() {
         onCopyClick = { copiedStatus = "Copied inline snippet!" },
       )
     }
+  }
+}
 
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun AiLabelShowcase() {
+  ShowcasePage(
+    title = SampleRoute.AiLabel.title,
+    subtitle = SampleRoute.AiLabel.subtitle,
+  ) {
     ShowcaseSection(title = "AI Label") {
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing05),

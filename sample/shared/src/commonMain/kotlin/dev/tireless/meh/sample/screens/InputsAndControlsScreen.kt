@@ -62,13 +62,20 @@ import dev.tireless.meh.theme.ToggleSize
 @Composable
 fun InputsAndControlsContent(route: SampleRoute) {
   when (route) {
-    SampleRoute.TextInputs -> TextInputsShowcase()
-    SampleRoute.NumberAndSearch -> NumberAndSearchShowcase()
-    SampleRoute.SelectionControls -> SelectionControlsShowcase()
-    SampleRoute.Sliders -> SlidersShowcase()
-    SampleRoute.SelectAndDropdown -> SelectAndDropdownShowcase()
-    SampleRoute.DateAndFile -> DateAndFileShowcase()
-    SampleRoute.Forms -> FormsShowcase()
+    SampleRoute.TextInput -> TextInputsShowcase()
+    SampleRoute.NumberInput -> NumberInputShowcase()
+    SampleRoute.Search -> SearchShowcase()
+    SampleRoute.Checkbox -> CheckboxShowcase()
+    SampleRoute.RadioButton -> RadioButtonShowcase()
+    SampleRoute.Toggle -> ToggleShowcase()
+    SampleRoute.Slider -> SlidersShowcase()
+    SampleRoute.Select -> SelectShowcase()
+    SampleRoute.Dropdown -> DropdownShowcase()
+    SampleRoute.ComboBox -> ComboBoxShowcase()
+    SampleRoute.Multiselect -> MultiselectShowcase()
+    SampleRoute.DatePicker -> DatePickerShowcase()
+    SampleRoute.FileUploader -> FileUploaderShowcase()
+    SampleRoute.Form -> FormsShowcase()
     else -> Unit
   }
 }
@@ -81,8 +88,8 @@ private fun TextInputsShowcase() {
   var notes by remember { mutableStateOf("Built with Compose Multiplatform and Carbon tokens.") }
 
   ShowcasePage(
-    title = SampleRoute.TextInputs.title,
-    subtitle = SampleRoute.TextInputs.subtitle,
+    title = SampleRoute.TextInput.title,
+    subtitle = SampleRoute.TextInput.subtitle,
   ) {
     ShowcaseSection(title = "Text Input States") {
       TextInput(
@@ -131,16 +138,13 @@ private fun TextInputsShowcase() {
 }
 
 @Composable
-private fun NumberAndSearchShowcase() {
+private fun NumberInputShowcase() {
   var replicas by remember { mutableDoubleStateOf(3.0) }
   var budget by remember { mutableDoubleStateOf(150.0) }
-  var query by remember { mutableStateOf("") }
-  var expandableQuery by remember { mutableStateOf("") }
-  var searchExpanded by remember { mutableStateOf(false) }
 
   ShowcasePage(
-    title = SampleRoute.NumberAndSearch.title,
-    subtitle = SampleRoute.NumberAndSearch.subtitle,
+    title = SampleRoute.NumberInput.title,
+    subtitle = SampleRoute.NumberInput.subtitle,
   ) {
     ShowcaseSection(title = "Number Input") {
       NumberInput(
@@ -163,7 +167,19 @@ private fun NumberAndSearchShowcase() {
         modifier = Modifier.width(260.dp),
       )
     }
+  }
+}
 
+@Composable
+private fun SearchShowcase() {
+  var query by remember { mutableStateOf("") }
+  var expandableQuery by remember { mutableStateOf("") }
+  var searchExpanded by remember { mutableStateOf(false) }
+
+  ShowcasePage(
+    title = SampleRoute.Search.title,
+    subtitle = SampleRoute.Search.subtitle,
+  ) {
     ShowcaseSection(title = "Search & Expandable Search") {
       Search(
         value = query,
@@ -183,19 +199,15 @@ private fun NumberAndSearchShowcase() {
   }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun SelectionControlsShowcase() {
+private fun CheckboxShowcase() {
   var checkA by remember { mutableStateOf(true) }
   var checkB by remember { mutableStateOf(false) }
   var checkC by remember { mutableStateOf(true) }
-  var selectedPlan by remember { mutableStateOf("Pro") }
-  var notificationsOn by remember { mutableStateOf(true) }
-  var compactMode by remember { mutableStateOf(false) }
 
   ShowcasePage(
-    title = SampleRoute.SelectionControls.title,
-    subtitle = SampleRoute.SelectionControls.subtitle,
+    title = SampleRoute.Checkbox.title,
+    subtitle = SampleRoute.Checkbox.subtitle,
   ) {
     ShowcaseSection(title = "Checkbox & Checkbox Group") {
       CheckboxGroup(
@@ -212,7 +224,17 @@ private fun SelectionControlsShowcase() {
         )
       }
     }
+  }
+}
 
+@Composable
+private fun RadioButtonShowcase() {
+  var selectedPlan by remember { mutableStateOf("Pro") }
+
+  ShowcasePage(
+    title = SampleRoute.RadioButton.title,
+    subtitle = SampleRoute.RadioButton.subtitle,
+  ) {
     ShowcaseSection(title = "Radio Button Group") {
       RadioButtonGroup(
         label = "Billing tier",
@@ -228,7 +250,19 @@ private fun SelectionControlsShowcase() {
         }
       }
     }
+  }
+}
 
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ToggleShowcase() {
+  var notificationsOn by remember { mutableStateOf(true) }
+  var compactMode by remember { mutableStateOf(false) }
+
+  ShowcasePage(
+    title = SampleRoute.Toggle.title,
+    subtitle = SampleRoute.Toggle.subtitle,
+  ) {
     ShowcaseSection(title = "Toggle") {
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing07),
@@ -263,8 +297,8 @@ private fun SlidersShowcase() {
   var range by remember { mutableStateOf(20f..75f) }
 
   ShowcasePage(
-    title = SampleRoute.Sliders.title,
-    subtitle = SampleRoute.Sliders.subtitle,
+    title = SampleRoute.Slider.title,
+    subtitle = SampleRoute.Slider.subtitle,
   ) {
     ShowcaseSection(title = "Single Value Slider") {
       Slider(
@@ -293,22 +327,16 @@ private fun SlidersShowcase() {
 }
 
 @Composable
-private fun SelectAndDropdownShowcase() {
+private fun SelectShowcase() {
   val regions = listOf("us-east-1", "us-west-2", "eu-central-1", "ap-northeast-1")
-  val frameworks = listOf("Compose Multiplatform", "Android Jetpack", "Desktop JVM", "iOS UIKit", "SwiftUI")
-
   var selectExpanded by remember { mutableStateOf(false) }
   var selectedRegion by remember { mutableStateOf(regions.first()) }
-  var dropdownValue by remember { mutableStateOf<String?>(frameworks.first()) }
-  var comboQuery by remember { mutableStateOf("") }
-  var multiExpanded by remember { mutableStateOf(false) }
-  var multiSelected by remember { mutableStateOf(listOf("Android Jetpack", "Desktop JVM")) }
 
   ShowcasePage(
-    title = SampleRoute.SelectAndDropdown.title,
-    subtitle = SampleRoute.SelectAndDropdown.subtitle,
+    title = SampleRoute.Select.title,
+    subtitle = SampleRoute.Select.subtitle,
   ) {
-    ShowcaseSection(title = "Select & Dropdown") {
+    ShowcaseSection(title = "Select") {
       Select(
         selectedOption = selectedRegion,
         expanded = selectExpanded,
@@ -321,6 +349,20 @@ private fun SelectAndDropdownShowcase() {
         label = "Deployment region",
         helper = "Primary compute region",
       )
+    }
+  }
+}
+
+@Composable
+private fun DropdownShowcase() {
+  val frameworks = listOf("Compose Multiplatform", "Android Jetpack", "Desktop JVM", "iOS UIKit", "SwiftUI")
+  var dropdownValue by remember { mutableStateOf<String?>(frameworks.first()) }
+
+  ShowcasePage(
+    title = SampleRoute.Dropdown.title,
+    subtitle = SampleRoute.Dropdown.subtitle,
+  ) {
+    ShowcaseSection(title = "Dropdown") {
       Dropdown(
         selectedOption = dropdownValue,
         options = frameworks,
@@ -329,7 +371,18 @@ private fun SelectAndDropdownShowcase() {
         placeholder = "Choose a framework",
       )
     }
+  }
+}
 
+@Composable
+private fun ComboBoxShowcase() {
+  val frameworks = listOf("Compose Multiplatform", "Android Jetpack", "Desktop JVM", "iOS UIKit", "SwiftUI")
+  var comboQuery by remember { mutableStateOf("") }
+
+  ShowcasePage(
+    title = SampleRoute.ComboBox.title,
+    subtitle = SampleRoute.ComboBox.subtitle,
+  ) {
     ShowcaseSection(title = "ComboBox (Filterable)") {
       ComboBox(
         value = comboQuery,
@@ -340,7 +393,19 @@ private fun SelectAndDropdownShowcase() {
         placeholder = "Type to filter...",
       )
     }
+  }
+}
 
+@Composable
+private fun MultiselectShowcase() {
+  val frameworks = listOf("Compose Multiplatform", "Android Jetpack", "Desktop JVM", "iOS UIKit", "SwiftUI")
+  var multiExpanded by remember { mutableStateOf(false) }
+  var multiSelected by remember { mutableStateOf(listOf("Android Jetpack", "Desktop JVM")) }
+
+  ShowcasePage(
+    title = SampleRoute.Multiselect.title,
+    subtitle = SampleRoute.Multiselect.subtitle,
+  ) {
     ShowcaseSection(title = "Multiselect") {
       Multiselect(
         selectedOptions = multiSelected,
@@ -357,25 +422,17 @@ private fun SelectAndDropdownShowcase() {
 }
 
 @Composable
-private fun DateAndFileShowcase() {
+private fun DatePickerShowcase() {
   var date by remember { mutableStateOf("11/29/2026") }
   var startDate by remember { mutableStateOf("11/01/2026") }
   var endDate by remember { mutableStateOf("11/29/2026") }
   var selectedDay by remember { mutableIntStateOf(15) }
   var time by remember { mutableStateOf("09:30") }
   var period by remember { mutableStateOf("AM") }
-  val uploadedFiles =
-    remember {
-      mutableStateListOf(
-        "architecture-spec.pdf" to LoadingStatus.Finished,
-        "design-tokens.json" to LoadingStatus.Active,
-        "corrupted-archive.zip" to LoadingStatus.Error,
-      )
-    }
 
   ShowcasePage(
-    title = SampleRoute.DateAndFile.title,
-    subtitle = SampleRoute.DateAndFile.subtitle,
+    title = SampleRoute.DatePicker.title,
+    subtitle = SampleRoute.DatePicker.subtitle,
   ) {
     ShowcaseSection(title = "Date Picker, Range Picker & Time Picker") {
       DatePicker(
@@ -410,7 +467,24 @@ private fun DateAndFileShowcase() {
         onDaySelect = { selectedDay = it },
       )
     }
+  }
+}
 
+@Composable
+private fun FileUploaderShowcase() {
+  val uploadedFiles =
+    remember {
+      mutableStateListOf(
+        "architecture-spec.pdf" to LoadingStatus.Finished,
+        "design-tokens.json" to LoadingStatus.Active,
+        "corrupted-archive.zip" to LoadingStatus.Error,
+      )
+    }
+
+  ShowcasePage(
+    title = SampleRoute.FileUploader.title,
+    subtitle = SampleRoute.FileUploader.subtitle,
+  ) {
     ShowcaseSection(title = "File Uploader") {
       FileUploader(
         label = "Upload assets",
@@ -452,8 +526,8 @@ private fun FormsShowcase() {
   var submittedMessage by remember { mutableStateOf<String?>(null) }
 
   ShowcasePage(
-    title = SampleRoute.Forms.title,
-    subtitle = SampleRoute.Forms.subtitle,
+    title = SampleRoute.Form.title,
+    subtitle = SampleRoute.Form.subtitle,
   ) {
     ShowcaseSection(title = "Complete Form Layout") {
       Form(

@@ -15,14 +15,15 @@ enum class SampleGroup(
   DataDisplay("Data Display", CarbonIcons.TableSplit),
   FeedbackAndStatus("Feedback & Status", CarbonIcons.Notification),
   Overlays("Overlays", CarbonIcons.Popup),
-  Mobile("Mobile", CarbonIcons.ApplicationMobile),
 }
 
 enum class SampleRoute(
   val title: String,
   val subtitle: String,
   val group: SampleGroup?,
+  val isMobileExtension: Boolean = false,
 ) {
+  // Foundations
   Overview(
     title = "Overview",
     subtitle = "Compose Multiplatform UI library & Carbon icon pack",
@@ -45,24 +46,39 @@ enum class SampleRoute(
   ),
 
   // Actions & Navigation
-  Buttons(
-    title = "Button & Icon Button",
-    subtitle = "Primary, secondary, tertiary, ghost, danger, and icon-only buttons",
+  Button(
+    title = "Button",
+    subtitle = "Primary, secondary, tertiary, ghost, and danger buttons across sizes",
     group = SampleGroup.ActionsAndNavigation,
   ),
-  Menus(
-    title = "Menu & Menu Buttons",
+  IconButton(
+    title = "Icon Button",
+    subtitle = "Compact icon-only Carbon buttons across kinds and toggle states",
+    group = SampleGroup.ActionsAndNavigation,
+  ),
+  Menu(
+    title = "Menu",
     subtitle = "Menus, menu buttons, combo buttons, and overflow menus",
     group = SampleGroup.ActionsAndNavigation,
   ),
-  LinksAndBreadcrumbs(
-    title = "Link & Breadcrumb",
-    subtitle = "Inline/standalone links and hierarchical breadcrumbs",
+  Link(
+    title = "Link",
+    subtitle = "Inline, standalone, visited, and icon-trailing links",
     group = SampleGroup.ActionsAndNavigation,
   ),
-  TabsAndSwitchers(
-    title = "Tabs & Content Switcher",
-    subtitle = "Line/contained tabs and segmented content switchers",
+  Breadcrumb(
+    title = "Breadcrumb",
+    subtitle = "Hierarchical path navigation with current page indicator",
+    group = SampleGroup.ActionsAndNavigation,
+  ),
+  Tabs(
+    title = "Tabs",
+    subtitle = "Line and contained tabs for switching views",
+    group = SampleGroup.ActionsAndNavigation,
+  ),
+  ContentSwitcher(
+    title = "Content Switcher",
+    subtitle = "Text and icon segmented content switchers",
     group = SampleGroup.ActionsAndNavigation,
   ),
   Pagination(
@@ -75,42 +91,209 @@ enum class SampleRoute(
     subtitle = "Header, side navigation, rail, and right-side header panel",
     group = SampleGroup.ActionsAndNavigation,
   ),
+  TopAppBar(
+    title = "Top App Bar",
+    subtitle = "Mobile 56dp app bar supporting Background, Layer, and Inverse surfaces",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  LargeTopAppBar(
+    title = "Large Top App Bar",
+    subtitle = "Collapsing mobile top app bar transitioning between expanded and compact headers",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  ContextualActionBar(
+    title = "Contextual Action Bar",
+    subtitle = "Multi-select batch action bar replacing TopAppBar when items are selected",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  BottomActionBar(
+    title = "Bottom Action Bar",
+    subtitle = "Sticky bottom mobile CTA bar pairing a summary metric with a primary action",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  BottomNavigation(
+    title = "Bottom Navigation",
+    subtitle = "56dp bottom tab bar with Carbon's 3dp top active indicator and badges",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  NavigationRail(
+    title = "Navigation Rail",
+    subtitle = "Adaptive 72dp vertical rail for tablets, foldables, and landscape screens",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  NavigationDrawer(
+    title = "Navigation Drawer",
+    subtitle = "Theme-aware Carbon mobile drawer with header, section labels, and scrim dismissal",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  PageIndicator(
+    title = "Page Indicator",
+    subtitle = "Bars, Dots, and Counter styles for onboarding and carousels",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  Scaffold(
+    title = "Scaffold",
+    subtitle = "Mobile layout scaffold coordinating bars, FAB, and queued snackbar messages",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  AdaptiveScaffold(
+    title = "Adaptive Scaffold",
+    subtitle = "WindowSizeClass-aware scaffold switching between BottomBar, NavigationRail, and Drawer",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  FloatingActionButton(
+    title = "Floating Action Button",
+    subtitle = "Sharp 0dp Carbon FABs across kinds, sizes, and collapsible extended FABs",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  SpeedDial(
+    title = "Speed Dial",
+    subtitle = "Expandable Carbon FAB menu revealing labeled secondary actions",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  PullToRefresh(
+    title = "Pull to Refresh",
+    subtitle = "Nested-scroll pull-to-refresh container with Carbon loading indicator",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
+  SwipeToAction(
+    title = "Swipe to Action",
+    subtitle = "Drag rows left or right to reveal sharp Carbon action tiles",
+    group = SampleGroup.ActionsAndNavigation,
+    isMobileExtension = true,
+  ),
 
   // Inputs & Controls
-  TextInputs(
+  TextInput(
     title = "Text Input",
     subtitle = "Text input, password input, and multi-line text area",
     group = SampleGroup.InputsAndControls,
   ),
-  NumberAndSearch(
-    title = "Number Input & Search",
-    subtitle = "Numeric steppers, standard search, and expandable search",
+  NumberInput(
+    title = "Number Input",
+    subtitle = "Numeric input with increment and decrement steppers",
     group = SampleGroup.InputsAndControls,
   ),
-  SelectionControls(
-    title = "Checkbox, Radio & Toggle",
-    subtitle = "Checkboxes, radio button groups, and toggle switches",
+  Search(
+    title = "Search",
+    subtitle = "Standard search bar and expandable search input",
     group = SampleGroup.InputsAndControls,
   ),
-  Sliders(
+  Checkbox(
+    title = "Checkbox",
+    subtitle = "Individual checkboxes and grouped checkbox lists",
+    group = SampleGroup.InputsAndControls,
+  ),
+  RadioButton(
+    title = "Radio Button",
+    subtitle = "Mutually exclusive radio button groups",
+    group = SampleGroup.InputsAndControls,
+  ),
+  Toggle(
+    title = "Toggle",
+    subtitle = "Binary toggle switches across sizes and states",
+    group = SampleGroup.InputsAndControls,
+  ),
+  Slider(
     title = "Slider",
     subtitle = "Single-value and dual-thumb range sliders",
     group = SampleGroup.InputsAndControls,
   ),
-  SelectAndDropdown(
-    title = "Select, Dropdown & Multiselect",
-    subtitle = "Select, dropdown, filterable combo box, and multiselect",
+  Select(
+    title = "Select",
+    subtitle = "Single-choice select input with helper text",
     group = SampleGroup.InputsAndControls,
   ),
-  DateAndFile(
-    title = "Date Picker & File Uploader",
-    subtitle = "Date picker, date range, calendar, time picker, and file uploader",
+  Dropdown(
+    title = "Dropdown",
+    subtitle = "Carbon dropdown selector with placeholder support",
     group = SampleGroup.InputsAndControls,
   ),
-  Forms(
+  ComboBox(
+    title = "ComboBox",
+    subtitle = "Filterable combo box with type-ahead search",
+    group = SampleGroup.InputsAndControls,
+  ),
+  Multiselect(
+    title = "Multiselect",
+    subtitle = "Multi-option dropdown selector with selected summary",
+    group = SampleGroup.InputsAndControls,
+  ),
+  DatePicker(
+    title = "Date Picker",
+    subtitle = "Date picker, date range, calendar surface, and time picker",
+    group = SampleGroup.InputsAndControls,
+  ),
+  FileUploader(
+    title = "File Uploader",
+    subtitle = "File drop zone and upload status list",
+    group = SampleGroup.InputsAndControls,
+  ),
+  Form(
     title = "Form",
     subtitle = "Structured form layout, form groups, and button groups",
     group = SampleGroup.InputsAndControls,
+  ),
+  MobileSearchBar(
+    title = "Search Bar",
+    subtitle = "Full-width 56dp mobile search header with back icon and filtered suggestions",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  FilterChips(
+    title = "Filter Chips",
+    subtitle = "Horizontally scrollable Carbon filter chips with inverse selected surface",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  OtpInput(
+    title = "OTP Input",
+    subtitle = "Discrete Carbon verification code cells with masking and validation",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  Stepper(
+    title = "Stepper",
+    subtitle = "Compact inline quantity stepper control",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  Rating(
+    title = "Rating",
+    subtitle = "Interactive vector star rating control",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  WheelPicker(
+    title = "Wheel Picker",
+    subtitle = "Vertical snap-to-item drum picker with Carbon center selection band",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  CalendarStrip(
+    title = "Calendar Strip",
+    subtitle = "Lightweight horizontal 7-day strip with today border and event indicators",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
+  ),
+  ColorSwatchPicker(
+    title = "Color Swatch Picker",
+    subtitle = "Sharp Carbon color grid with double-ring focus selection",
+    group = SampleGroup.InputsAndControls,
+    isMobileExtension = true,
   ),
 
   // Data Display
@@ -119,106 +302,208 @@ enum class SampleRoute(
     subtitle = "Sortable, selectable data table with toolbar and density options",
     group = SampleGroup.DataDisplay,
   ),
-  Lists(
-    title = "List, Contained & Structured",
-    subtitle = "Ordered, unordered, contained lists, and structured lists",
+  List(
+    title = "List",
+    subtitle = "Ordered and unordered Carbon lists",
     group = SampleGroup.DataDisplay,
   ),
-  TreeAndAccordion(
-    title = "Tree View & Accordion",
-    subtitle = "Hierarchical tree views and expandable accordion sections",
+  ContainedList(
+    title = "Contained List",
+    subtitle = "Bordered list container with interactive rows",
     group = SampleGroup.DataDisplay,
   ),
-  TilesAndTags(
-    title = "Tile & Tag",
-    subtitle = "Base, clickable, selectable, radio, expandable tiles and all tag kinds",
+  StructuredList(
+    title = "Structured List",
+    subtitle = "Multi-column structured list with selectable rows",
     group = SampleGroup.DataDisplay,
   ),
-  CodeAndAiLabel(
-    title = "Code Snippet & AI Label",
-    subtitle = "Single/multi-line/inline code snippets and AI explainability labels",
+  TreeView(
+    title = "Tree View",
+    subtitle = "Hierarchical expandable tree navigation",
     group = SampleGroup.DataDisplay,
+  ),
+  Accordion(
+    title = "Accordion",
+    subtitle = "Expandable and collapsible content sections",
+    group = SampleGroup.DataDisplay,
+  ),
+  Tile(
+    title = "Tile",
+    subtitle = "Base, clickable, selectable, radio, and expandable tiles",
+    group = SampleGroup.DataDisplay,
+  ),
+  Tag(
+    title = "Tag",
+    subtitle = "Read-only, dismissible, selectable, and operational tags",
+    group = SampleGroup.DataDisplay,
+  ),
+  CodeSnippet(
+    title = "Code Snippet",
+    subtitle = "Single-line, multi-line, and inline code snippets with copy feedback",
+    group = SampleGroup.DataDisplay,
+  ),
+  AiLabel(
+    title = "AI Label",
+    subtitle = "Carbon AI explainability indicators and callouts",
+    group = SampleGroup.DataDisplay,
+  ),
+  Card(
+    title = "Card",
+    subtitle = "Structured mobile feed card with media header, tags, avatar stack, and footer actions",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  MetricTile(
+    title = "Metric Tile",
+    subtitle = "Mobile dashboard section headers paired with Carbon KPI stat blocks",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  Carousel(
+    title = "Carousel",
+    subtitle = "Snap-scrolling HorizontalPager carousel with synchronized PageIndicator",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  Avatar(
+    title = "Avatar",
+    subtitle = "Circular Carbon avatars across sizes, palettes, and presence badges",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  Badge(
+    title = "Badge",
+    subtitle = "Pill-rounded notification counters, labels, dots, and BadgedBox anchoring",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  ListItem(
+    title = "List Item",
+    subtitle = "56dp touch-friendly mobile list & settings rows with avatars, icons, and toggles",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  DescriptionList(
+    title = "Description List",
+    subtitle = "Read-only key-value rows in Horizontal and Stacked layouts with copy actions",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  Timeline(
+    title = "Timeline",
+    subtitle = "Vertical chronological activity feed with sharp Carbon status nodes",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
+  ),
+  Divider(
+    title = "Divider",
+    subtitle = "Horizontal and vertical 1dp Carbon hairline dividers across emphases",
+    group = SampleGroup.DataDisplay,
+    isMobileExtension = true,
   ),
 
   // Feedback & Status
-  Notifications(
+  Notification(
     title = "Notification",
     subtitle = "Inline, toast, actionable, and callout notifications",
     group = SampleGroup.FeedbackAndStatus,
   ),
-  LoadingAndProgress(
-    title = "Loading & Progress",
-    subtitle = "Spinners, inline loading, progress bars, and step progress indicators",
+  Loading(
+    title = "Loading",
+    subtitle = "Indeterminate loading spinners and inline loading states",
     group = SampleGroup.FeedbackAndStatus,
+  ),
+  ProgressBar(
+    title = "Progress Bar",
+    subtitle = "Determinate and indeterminate linear progress bars",
+    group = SampleGroup.FeedbackAndStatus,
+  ),
+  ProgressIndicator(
+    title = "Progress Indicator",
+    subtitle = "Multi-step workflow progress indicator",
+    group = SampleGroup.FeedbackAndStatus,
+  ),
+  Snackbar(
+    title = "Snackbar",
+    subtitle = "High-contrast Carbon inverse surface with optional action link and dismiss button",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  Banner(
+    title = "Banner",
+    subtitle = "Flush top-of-screen mobile status banners across Info, Warning, Error, and Inverse kinds",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  CircularProgress(
+    title = "Circular Progress",
+    subtitle = "Determinate Carbon ring gauges across sizes and semantic statuses",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  SegmentedProgressBar(
+    title = "Segmented Progress Bar",
+    subtitle = "Multi-segment progress indicator for step-by-step flows",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  StatusIndicator(
+    title = "Status Indicator",
+    subtitle = "Standardized Carbon status dots and filled icons across health states",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  Skeleton(
+    title = "Skeleton",
+    subtitle = "Pulsing Carbon skeleton placeholders for avatars, text, and blocks",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
+  ),
+  EmptyState(
+    title = "Empty State",
+    subtitle = "Structured mobile placeholder for empty lists, zero search results, or errors",
+    group = SampleGroup.FeedbackAndStatus,
+    isMobileExtension = true,
   ),
 
   // Overlays
-  Modals(
+  Modal(
     title = "Modal",
     subtitle = "Transactional, passive, and danger confirmation modals",
     group = SampleGroup.Overlays,
   ),
-  PopoversAndTooltips(
-    title = "Popover, Tooltip & Toggletip",
-    subtitle = "Anchored popovers, hover tooltips, definition tooltips, and toggletips",
+  Popover(
+    title = "Popover",
+    subtitle = "Anchored popovers displaying rich contextual content",
     group = SampleGroup.Overlays,
   ),
-
-  // Mobile
-  MobileNavigation(
-    title = "Top App Bar & Bottom Nav",
-    subtitle = "Mobile top app bars across surfaces and bottom navigation bars with badges",
-    group = SampleGroup.Mobile,
+  Tooltip(
+    title = "Tooltip",
+    subtitle = "Hover tooltips and inline definition tooltips",
+    group = SampleGroup.Overlays,
   ),
-  MobileSheetsAndActions(
-    title = "Bottom Sheet, FAB & Badge",
-    subtitle = "Modal bottom sheets, floating action buttons, and pill-shaped badges",
-    group = SampleGroup.Mobile,
+  Toggletip(
+    title = "Toggletip",
+    subtitle = "Click-toggled interactive info callouts with links and actions",
+    group = SampleGroup.Overlays,
   ),
-  MobileScaffoldAndFeedback(
-    title = "Scaffold & Snackbar",
-    subtitle = "Mobile layout scaffold coordinating bars, FAB, and queued snackbar messages",
-    group = SampleGroup.Mobile,
+  BottomSheet(
+    title = "Bottom Sheet",
+    subtitle = "Modal bottom sheets with drag-to-dismiss and flush Carbon footer actions",
+    group = SampleGroup.Overlays,
+    isMobileExtension = true,
   ),
-  MobileActionSheetAndDisplay(
-    title = "Action Sheet, Avatar & Empty State",
-    subtitle = "Contextual action sheets, user avatars with presence dots, and empty states",
-    group = SampleGroup.Mobile,
+  ActionSheet(
+    title = "Action Sheet",
+    subtitle = "Touch-friendly contextual menu anchored to the bottom of the screen",
+    group = SampleGroup.Overlays,
+    isMobileExtension = true,
   ),
-  MobileGesturesAndSkeleton(
-    title = "Gestures, Skeleton & Divider",
-    subtitle = "Pull-to-refresh, swipe-to-action rows, skeleton loaders, and hairline dividers",
-    group = SampleGroup.Mobile,
-  ),
-  MobileChipsDrawerAndOtp(
-    title = "Chips, Drawer, OTP & Pager",
-    subtitle = "Filter chips, modal navigation drawer, OTP verification input, and page indicators",
-    group = SampleGroup.Mobile,
-  ),
-  MobileRailBannerListAndTimeline(
-    title = "Rail, Banner, List & Timeline",
-    subtitle = "Adaptive navigation rail, top status banners, mobile list rows, and activity timeline",
-    group = SampleGroup.Mobile,
-  ),
-  MobileCardsPickersAndSelection(
-    title = "Cards, Pickers & Selection",
-    subtitle = "Structured feed cards, wheel pickers, contextual action bars, and avatar groups",
-    group = SampleGroup.Mobile,
-  ),
-  MobileControlsAndSearch(
-    title = "Search, Speed Dial, Stepper & Rating",
-    subtitle = "Full-width mobile search bar, expandable speed dial, inline stepper, and star rating",
-    group = SampleGroup.Mobile,
-  ),
-  MobileDashboardAndOnboarding(
-    title = "Dashboard, Bars & Onboarding",
-    subtitle = "Large top bar, bottom action bar, section headers, metric tiles, segmented progress, and coachmark",
-    group = SampleGroup.Mobile,
-  ),
-  MobileCalendarGaugesAndCarousel(
-    title = "Adaptive, Calendar, Gauges & Carousel",
-    subtitle = "Adaptive scaffold, calendar strip, circular progress, status, description list, swatches, and carousel",
-    group = SampleGroup.Mobile,
+  Coachmark(
+    title = "Coachmark",
+    subtitle = "High-contrast onboarding callout cards and modal coachmark overlays",
+    group = SampleGroup.Overlays,
+    isMobileExtension = true,
   ),
 
   // Carbon Icons
