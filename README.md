@@ -11,16 +11,6 @@ See [components.md](components.md) for the full checklist of all 44 Carbon v11 c
 | :---: | :---: |
 | ![meh Live Showcase — Light Theme](docs/images/showcase-light.png) | ![meh Live Showcase — Dark Theme](docs/images/showcase-dark.png) |
 
-## Component Snapshots
-
-| Carbon Themes (White, Gray 10, Gray 90, Gray 100) | Data Table |
-| :---: | :---: |
-| ![All Four Carbon Themes](meh/src/androidHostTest/snapshots/dev.tireless.meh.theme.CarbonThemeSnapshotTest.allFourCarbonThemes.png) | ![Data Table](meh/src/androidHostTest/snapshots/dev.tireless.meh.component.DataTableSnapshotTest.dataTableLight.png) |
-
-| Card & Avatars (Dark) | Adaptive Scaffold (Mobile / Tablet) |
-| :---: | :---: |
-| ![Card in Dark Theme](meh/src/androidHostTest/snapshots/dev.tireless.meh.component.CardSnapshotTest.cardDark.png) | ![Adaptive Scaffold](meh/src/androidHostTest/snapshots/dev.tireless.meh.component.AdaptiveScaffoldSnapshotTest.adaptiveScaffoldDark.png) |
-
 ## Platforms
 
 - Android (minSdk 24)
