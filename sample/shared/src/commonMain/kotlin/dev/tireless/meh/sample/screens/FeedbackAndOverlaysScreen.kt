@@ -52,10 +52,14 @@ import dev.tireless.meh.theme.ProgressBarSize
 @Composable
 fun FeedbackAndOverlaysContent(route: SampleRoute) {
   when (route) {
-    SampleRoute.Notifications -> NotificationsShowcase()
-    SampleRoute.LoadingAndProgress -> LoadingAndProgressShowcase()
-    SampleRoute.Modals -> ModalsShowcase()
-    SampleRoute.PopoversAndTooltips -> PopoversAndTooltipsShowcase()
+    SampleRoute.Notification -> NotificationsShowcase()
+    SampleRoute.Loading -> LoadingShowcase()
+    SampleRoute.ProgressBar -> ProgressBarShowcase()
+    SampleRoute.ProgressIndicator -> ProgressIndicatorShowcase()
+    SampleRoute.Modal -> ModalsShowcase()
+    SampleRoute.Popover -> PopoverShowcase()
+    SampleRoute.Tooltip -> TooltipShowcase()
+    SampleRoute.Toggletip -> ToggletipShowcase()
     else -> Unit
   }
 }
@@ -66,8 +70,8 @@ private fun NotificationsShowcase() {
   var actionMessage by remember { mutableStateOf("Interact with notifications below") }
 
   ShowcasePage(
-    title = SampleRoute.Notifications.title,
-    subtitle = SampleRoute.Notifications.subtitle,
+    title = SampleRoute.Notification.title,
+    subtitle = SampleRoute.Notification.subtitle,
   ) {
     ShowcaseSection(
       title = "Inline Notifications",
@@ -132,14 +136,12 @@ private fun NotificationsShowcase() {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun LoadingAndProgressShowcase() {
-  var progress by remember { mutableFloatStateOf(64f) }
-  var currentStep by remember { mutableIntStateOf(1) }
+private fun LoadingShowcase() {
   var inlineStatus by remember { mutableStateOf(LoadingStatus.Active) }
 
   ShowcasePage(
-    title = SampleRoute.LoadingAndProgress.title,
-    subtitle = SampleRoute.LoadingAndProgress.subtitle,
+    title = SampleRoute.Loading.title,
+    subtitle = SampleRoute.Loading.subtitle,
   ) {
     ShowcaseSection(title = "Loading & Inline Loading") {
       FlowRow(
@@ -173,7 +175,17 @@ private fun LoadingAndProgressShowcase() {
         }
       }
     }
+  }
+}
 
+@Composable
+private fun ProgressBarShowcase() {
+  var progress by remember { mutableFloatStateOf(64f) }
+
+  ShowcasePage(
+    title = SampleRoute.ProgressBar.title,
+    subtitle = SampleRoute.ProgressBar.subtitle,
+  ) {
     ShowcaseSection(title = "Progress Bar") {
       ProgressBar(
         label = "Uploading bundle",
@@ -203,7 +215,17 @@ private fun LoadingAndProgressShowcase() {
         helperText = "All checks passed",
       )
     }
+  }
+}
 
+@Composable
+private fun ProgressIndicatorShowcase() {
+  var currentStep by remember { mutableIntStateOf(1) }
+
+  ShowcasePage(
+    title = SampleRoute.ProgressIndicator.title,
+    subtitle = SampleRoute.ProgressIndicator.subtitle,
+  ) {
     ShowcaseSection(title = "Progress Indicator") {
       val steps = listOf("Configure", "Validate", "Deploy", "Verify")
       ProgressIndicator(
@@ -240,8 +262,8 @@ private fun ModalsShowcase() {
   var lastResult by remember { mutableStateOf("Open a modal to test interactions") }
 
   ShowcasePage(
-    title = SampleRoute.Modals.title,
-    subtitle = SampleRoute.Modals.subtitle,
+    title = SampleRoute.Modal.title,
+    subtitle = SampleRoute.Modal.subtitle,
   ) {
     ShowcaseSection(
       title = "Modal Variants",
@@ -321,14 +343,13 @@ private fun ModalsShowcase() {
   }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun PopoversAndTooltipsShowcase() {
+private fun PopoverShowcase() {
   var popoverExpanded by remember { mutableStateOf(false) }
 
   ShowcasePage(
-    title = SampleRoute.PopoversAndTooltips.title,
-    subtitle = SampleRoute.PopoversAndTooltips.subtitle,
+    title = SampleRoute.Popover.title,
+    subtitle = SampleRoute.Popover.subtitle,
   ) {
     ShowcaseSection(title = "Popover") {
       Popover(
@@ -357,8 +378,17 @@ private fun PopoversAndTooltipsShowcase() {
         }
       }
     }
+  }
+}
 
-    ShowcaseSection(title = "Tooltip, Definition Tooltip & Toggletip") {
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun TooltipShowcase() {
+  ShowcasePage(
+    title = SampleRoute.Tooltip.title,
+    subtitle = SampleRoute.Tooltip.subtitle,
+  ) {
+    ShowcaseSection(title = "Tooltip & Definition Tooltip") {
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing06),
         verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
@@ -379,19 +409,29 @@ private fun PopoversAndTooltipsShowcase() {
           term = "Carbon Design System",
           definition = "IBM's open source design system for digital products and experiences.",
         )
+      }
+    }
+  }
+}
 
-        Toggletip(
-          label = "Cluster quorum",
-          actions = {
-            Link(text = "Learn more", onClick = {})
-          },
-        ) {
-          Text(
-            text = "Quorum requires a strict majority of voting nodes to commit state changes.",
-            style = MehTheme.typography.bodyCompact01,
-            color = MehTheme.colors.textOnColor,
-          )
-        }
+@Composable
+private fun ToggletipShowcase() {
+  ShowcasePage(
+    title = SampleRoute.Toggletip.title,
+    subtitle = SampleRoute.Toggletip.subtitle,
+  ) {
+    ShowcaseSection(title = "Toggletip") {
+      Toggletip(
+        label = "Cluster quorum",
+        actions = {
+          Link(text = "Learn more", onClick = {})
+        },
+      ) {
+        Text(
+          text = "Quorum requires a strict majority of voting nodes to commit state changes.",
+          style = MehTheme.typography.bodyCompact01,
+          color = MehTheme.colors.textOnColor,
+        )
       }
     }
   }

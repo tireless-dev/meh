@@ -106,188 +106,213 @@ import kotlinx.coroutines.launch
 
 @Composable
 fun MobileContent(route: SampleRoute) {
-  when (route) {
-    SampleRoute.MobileNavigation -> MobileNavigationScreen()
-    SampleRoute.MobileSheetsAndActions -> MobileSheetsAndActionsScreen()
-    SampleRoute.MobileScaffoldAndFeedback -> MobileScaffoldAndFeedbackScreen()
-    SampleRoute.MobileActionSheetAndDisplay -> MobileActionSheetAndDisplayScreen()
-    SampleRoute.MobileGesturesAndSkeleton -> MobileGesturesAndSkeletonScreen()
-    SampleRoute.MobileChipsDrawerAndOtp -> MobileChipsDrawerAndOtpScreen()
-    SampleRoute.MobileRailBannerListAndTimeline -> MobileRailBannerListAndTimelineScreen()
-    SampleRoute.MobileCardsPickersAndSelection -> MobileCardsPickersAndSelectionScreen()
-    else -> Unit
+  ShowcasePage(
+    title = route.title,
+    subtitle = route.subtitle,
+    isMobileExtension = true,
+  ) {
+    when (route) {
+      SampleRoute.TopAppBar -> TopAppBarSection()
+      SampleRoute.LargeTopAppBar -> LargeTopAppBarSection()
+      SampleRoute.ContextualActionBar -> ContextualActionBarSection()
+      SampleRoute.BottomActionBar -> BottomActionBarSection()
+      SampleRoute.BottomNavigation -> BottomNavigationSection()
+      SampleRoute.NavigationRail -> NavigationRailSection()
+      SampleRoute.NavigationDrawer -> ModalNavigationDrawerSection()
+      SampleRoute.PageIndicator -> PageIndicatorSection()
+      SampleRoute.Scaffold -> MobileScaffoldSection()
+      SampleRoute.AdaptiveScaffold -> AdaptiveScaffoldSection()
+      SampleRoute.FloatingActionButton -> FloatingActionButtonSection()
+      SampleRoute.SpeedDial -> SpeedDialSection()
+      SampleRoute.PullToRefresh -> PullToRefreshSection()
+      SampleRoute.SwipeToAction -> SwipeToActionSection()
+      SampleRoute.MobileSearchBar -> MobileSearchBarSection()
+      SampleRoute.FilterChips -> FilterChipsSection()
+      SampleRoute.OtpInput -> OtpInputSection()
+      SampleRoute.Stepper -> StepperSection()
+      SampleRoute.Rating -> RatingSection()
+      SampleRoute.WheelPicker -> WheelPickerSection()
+      SampleRoute.CalendarStrip -> CalendarStripSection()
+      SampleRoute.ColorSwatchPicker -> ColorSwatchPickerSection()
+      SampleRoute.Card -> CardAndAvatarGroupSection()
+      SampleRoute.MetricTile -> SectionHeaderAndMetricTilesSection()
+      SampleRoute.Carousel -> CarouselSection()
+      SampleRoute.Avatar -> AvatarSection()
+      SampleRoute.Badge -> BadgeSection()
+      SampleRoute.ListItem -> ListItemSection()
+      SampleRoute.DescriptionList -> DescriptionListSection()
+      SampleRoute.Timeline -> TimelineSection()
+      SampleRoute.Divider -> DividerSection()
+      SampleRoute.Snackbar -> SnackbarSection()
+      SampleRoute.Banner -> BannerSection()
+      SampleRoute.CircularProgress -> CircularProgressSection()
+      SampleRoute.SegmentedProgressBar -> SegmentedProgressBarSection()
+      SampleRoute.StatusIndicator -> StatusIndicatorSection()
+      SampleRoute.Skeleton -> SkeletonSection()
+      SampleRoute.EmptyState -> EmptyStateSection()
+      SampleRoute.BottomSheet -> BottomSheetSection()
+      SampleRoute.ActionSheet -> ActionSheetSection()
+      SampleRoute.Coachmark -> CoachmarkSection()
+      else -> Unit
+    }
   }
 }
 
 @Composable
-private fun MobileNavigationScreen() {
+private fun TopAppBarSection() {
   var centerTitle by remember { mutableStateOf(false) }
-  var selectedTab by remember { mutableIntStateOf(0) }
-  var alwaysShowLabel by remember { mutableStateOf(true) }
-  var lastAction by remember { mutableStateOf("Tap any bar action or tab to test") }
+  var lastAction by remember { mutableStateOf("Tap any bar action to test") }
 
-  val tabs = listOf("Overview", "Activity", "Files", "Settings")
-
-  ShowcasePage(
-    title = SampleRoute.MobileNavigation.title,
-    subtitle = SampleRoute.MobileNavigation.subtitle,
+  ShowcaseSection(
+    title = "Top App Bar",
+    description = "Mobile 56dp app bar supporting Background, Layer, and Inverse surfaces, subtitles, and badged actions.",
   ) {
-    ShowcaseSection(
-      title = "Top App Bar",
-      description = "Mobile 56dp app bar supporting Background, Layer, and Inverse surfaces, subtitles, and badged actions.",
+    Toggle(
+      toggled = centerTitle,
+      onToggledChange = { centerTitle = it },
+      label = "Center title",
+    )
+
+    Column(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
     ) {
-      Toggle(
-        toggled = centerTitle,
-        onToggledChange = { centerTitle = it },
-        label = "Center title",
+      TopAppBar(
+        title = "Deployments",
+        subtitle = "us-east-1 • production",
+        navigationIcon = MehTheme.icons.ChevronLeft,
+        navigationContentDescription = "Back",
+        onNavigationClick = { lastAction = "Back tapped" },
+        centerTitle = centerTitle,
+        surface = TopAppBarSurface.Background,
+        actions = {
+          TopAppBarAction(
+            icon = MehTheme.icons.Search,
+            contentDescription = "Search",
+            onClick = { lastAction = "Search tapped" },
+          )
+          TopAppBarAction(
+            icon = MehTheme.icons.Notification,
+            contentDescription = "Notifications",
+            onClick = { lastAction = "Notifications tapped" },
+            badge = { Badge(count = 4) },
+          )
+        },
       )
 
-      Column(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-      ) {
-        TopAppBar(
-          title = "Deployments",
-          subtitle = "us-east-1 • production",
-          navigationIcon = MehTheme.icons.ChevronLeft,
-          navigationContentDescription = "Back",
-          onNavigationClick = { lastAction = "Back tapped" },
-          centerTitle = centerTitle,
-          surface = TopAppBarSurface.Background,
-          actions = {
-            TopAppBarAction(
-              icon = MehTheme.icons.Search,
-              contentDescription = "Search",
-              onClick = { lastAction = "Search tapped" },
-            )
-            TopAppBarAction(
-              icon = MehTheme.icons.Notification,
-              contentDescription = "Notifications",
-              onClick = { lastAction = "Notifications tapped" },
-              badge = { Badge(count = 4) },
-            )
-          },
-        )
+      TopAppBar(
+        title = "Settings",
+        navigationIcon = MehTheme.icons.Close,
+        navigationContentDescription = "Close",
+        onNavigationClick = { lastAction = "Close tapped" },
+        centerTitle = centerTitle,
+        surface = TopAppBarSurface.Layer,
+        actions = {
+          TopAppBarAction(
+            icon = MehTheme.icons.OverflowMenuVertical,
+            contentDescription = "More options",
+            onClick = { lastAction = "More options tapped" },
+          )
+        },
+      )
 
-        TopAppBar(
-          title = "Settings",
-          navigationIcon = MehTheme.icons.Close,
-          navigationContentDescription = "Close",
-          onNavigationClick = { lastAction = "Close tapped" },
-          centerTitle = centerTitle,
-          surface = TopAppBarSurface.Layer,
-          actions = {
-            TopAppBarAction(
-              icon = MehTheme.icons.OverflowMenuVertical,
-              contentDescription = "More options",
-              onClick = { lastAction = "More options tapped" },
-            )
-          },
-        )
-
-        TopAppBar(
-          title = "Cluster overview",
-          navigationIcon = MehTheme.icons.Menu,
-          navigationContentDescription = "Menu",
-          onNavigationClick = { lastAction = "Menu tapped" },
-          centerTitle = centerTitle,
-          surface = TopAppBarSurface.Inverse,
-          actions = {
-            TopAppBarAction(
-              icon = MehTheme.icons.Filter,
-              contentDescription = "Filter",
-              onClick = { lastAction = "Filter tapped" },
-            )
-            TopAppBarAction(
-              icon = MehTheme.icons.Settings,
-              contentDescription = "Settings",
-              onClick = { lastAction = "Settings tapped" },
-            )
-          },
-        )
-      }
-
-      Text(
-        text = lastAction,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
+      TopAppBar(
+        title = "Cluster overview",
+        navigationIcon = MehTheme.icons.Menu,
+        navigationContentDescription = "Menu",
+        onNavigationClick = { lastAction = "Menu tapped" },
+        centerTitle = centerTitle,
+        surface = TopAppBarSurface.Inverse,
+        actions = {
+          TopAppBarAction(
+            icon = MehTheme.icons.Filter,
+            contentDescription = "Filter",
+            onClick = { lastAction = "Filter tapped" },
+          )
+          TopAppBarAction(
+            icon = MehTheme.icons.Settings,
+            contentDescription = "Settings",
+            onClick = { lastAction = "Settings tapped" },
+          )
+        },
       )
     }
 
-    ShowcaseSection(
-      title = "Bottom Navigation",
-      description = "56dp bottom tab bar with Carbon's 3dp top active indicator, badges, and optional active-only labels.",
+    Text(
+      text = lastAction,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun BottomNavigationSection() {
+  var selectedTab by remember { mutableIntStateOf(0) }
+  var alwaysShowLabel by remember { mutableStateOf(true) }
+  val tabs = listOf("Overview", "Activity", "Files", "Settings")
+
+  ShowcaseSection(
+    title = "Bottom Navigation",
+    description = "56dp bottom tab bar with Carbon's 3dp top active indicator, badges, and optional active-only labels.",
+  ) {
+    Toggle(
+      toggled = alwaysShowLabel,
+      onToggledChange = { alwaysShowLabel = it },
+      label = "Always show labels",
+    )
+
+    Column(
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .fillMaxWidth()
+          .border(1.dp, MehTheme.colors.borderSubtle01)
+          .background(MehTheme.colors.background),
     ) {
-      Toggle(
-        toggled = alwaysShowLabel,
-        onToggledChange = { alwaysShowLabel = it },
-        label = "Always show labels",
-      )
-
-      Column(
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .fillMaxWidth()
-            .border(1.dp, MehTheme.colors.borderSubtle01)
-            .background(MehTheme.colors.background),
+      Box(
+        modifier = Modifier.fillMaxWidth().height(120.dp),
+        contentAlignment = Alignment.Center,
       ) {
-        Box(
-          modifier = Modifier.fillMaxWidth().height(120.dp),
-          contentAlignment = Alignment.Center,
-        ) {
-          Text(
-            text = "Active destination: ${tabs[selectedTab]}",
-            style = MehTheme.typography.body01,
-            color = MehTheme.colors.textPrimary,
-          )
-        }
+        Text(
+          text = "Active destination: ${tabs[selectedTab]}",
+          style = MehTheme.typography.body01,
+          color = MehTheme.colors.textPrimary,
+        )
+      }
 
-        BottomNavigation {
-          BottomNavigationItem(
-            label = "Overview",
-            icon = MehTheme.icons.Dashboard,
-            selected = selectedTab == 0,
-            alwaysShowLabel = alwaysShowLabel,
-            onClick = {
-              selectedTab = 0
-              lastAction = "Switched to Overview"
-            },
-          )
-          BottomNavigationItem(
-            label = "Activity",
-            icon = MehTheme.icons.Activity,
-            selected = selectedTab == 1,
-            alwaysShowLabel = alwaysShowLabel,
-            onClick = {
-              selectedTab = 1
-              lastAction = "Switched to Activity"
-            },
-            badge = { Badge(count = 7) },
-          )
-          BottomNavigationItem(
-            label = "Files",
-            icon = MehTheme.icons.Folder,
-            selectedIcon = MehTheme.icons.FolderOpen,
-            selected = selectedTab == 2,
-            alwaysShowLabel = alwaysShowLabel,
-            onClick = {
-              selectedTab = 2
-              lastAction = "Switched to Files"
-            },
-          )
-          BottomNavigationItem(
-            label = "Settings",
-            icon = MehTheme.icons.Settings,
-            selected = selectedTab == 3,
-            alwaysShowLabel = alwaysShowLabel,
-            onClick = {
-              selectedTab = 3
-              lastAction = "Switched to Settings"
-            },
-            badge = { Badge(kind = BadgeKind.Primary) },
-          )
-        }
+      BottomNavigation {
+        BottomNavigationItem(
+          label = "Overview",
+          icon = MehTheme.icons.Dashboard,
+          selected = selectedTab == 0,
+          alwaysShowLabel = alwaysShowLabel,
+          onClick = { selectedTab = 0 },
+        )
+        BottomNavigationItem(
+          label = "Activity",
+          icon = MehTheme.icons.Activity,
+          selected = selectedTab == 1,
+          alwaysShowLabel = alwaysShowLabel,
+          onClick = { selectedTab = 1 },
+          badge = { Badge(count = 7) },
+        )
+        BottomNavigationItem(
+          label = "Files",
+          icon = MehTheme.icons.Folder,
+          selectedIcon = MehTheme.icons.FolderOpen,
+          selected = selectedTab == 2,
+          alwaysShowLabel = alwaysShowLabel,
+          onClick = { selectedTab = 2 },
+        )
+        BottomNavigationItem(
+          label = "Settings",
+          icon = MehTheme.icons.Settings,
+          selected = selectedTab == 3,
+          alwaysShowLabel = alwaysShowLabel,
+          onClick = { selectedTab = 3 },
+          badge = { Badge(kind = BadgeKind.Primary) },
+        )
       }
     }
   }
@@ -295,208 +320,55 @@ private fun MobileNavigationScreen() {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun MobileSheetsAndActionsScreen() {
+private fun BottomSheetSection() {
   var showFilterSheet by remember { mutableStateOf(false) }
   var showDangerSheet by remember { mutableStateOf(false) }
   var selectedRegion by remember { mutableStateOf("us-east-1") }
-  var fabExpanded by remember { mutableStateOf(true) }
-  var fabClicks by remember { mutableIntStateOf(0) }
-  var badgeCount by remember { mutableIntStateOf(5) }
   var sheetStatus by remember { mutableStateOf("Tap a button to open a modal bottom sheet") }
 
-  ShowcasePage(
-    title = SampleRoute.MobileSheetsAndActions.title,
-    subtitle = SampleRoute.MobileSheetsAndActions.subtitle,
+  ShowcaseSection(
+    title = "Bottom Sheet",
+    description = "Modal bottom sheets with drag-to-dismiss, scrim dismissal, and flush Carbon footer actions.",
   ) {
-    ShowcaseSection(
-      title = "Bottom Sheet",
-      description = "Modal bottom sheets with drag-to-dismiss, scrim dismissal, and flush Carbon footer actions.",
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
     ) {
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Button(
-          text = "Open Filter Sheet",
-          onClick = { showFilterSheet = true },
-        )
-        Button(
-          text = "Open Danger Sheet",
-          kind = ButtonKind.Danger.Primary,
-          onClick = { showDangerSheet = true },
-        )
-      }
-
-      Text(
-        text = sheetStatus,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
+      Button(
+        text = "Open Filter Sheet",
+        onClick = { showFilterSheet = true },
       )
-
-      BottomSheetSurface(
-        label = "Inline preview",
-        title = "Deployment region",
-        onDismissRequest = { sheetStatus = "Inline close tapped" },
-        secondaryButtonText = "Reset",
-        onSecondaryButtonClick = {
-          selectedRegion = "us-east-1"
-          sheetStatus = "Region reset to us-east-1"
-        },
-        primaryButtonText = "Apply",
-        onPrimaryButtonClick = { sheetStatus = "Applied region: $selectedRegion" },
-        modifier = Modifier.border(1.dp, MehTheme.colors.borderSubtle01),
-      ) {
-        TextInput(
-          value = selectedRegion,
-          onValueChange = { selectedRegion = it },
-          label = "Region",
-        )
-      }
-    }
-
-    ShowcaseSection(
-      title = "Floating Action Button",
-      description = "Sharp 0dp Carbon FABs across Primary, Secondary, Tertiary, and Danger kinds, plus collapsible extended FAB.",
-    ) {
-      Toggle(
-        toggled = fabExpanded,
-        onToggledChange = { fabExpanded = it },
-        label = "Extended FAB expanded",
-      )
-
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-      ) {
-        FloatingActionButton(
-          icon = MehTheme.icons.Add,
-          contentDescription = "Primary FAB",
-          kind = FabKind.Primary,
-          onClick = { fabClicks++ },
-        )
-        FloatingActionButton(
-          icon = MehTheme.icons.Filter,
-          contentDescription = "Secondary FAB",
-          kind = FabKind.Secondary,
-          onClick = { fabClicks++ },
-        )
-        FloatingActionButton(
-          icon = MehTheme.icons.Search,
-          contentDescription = "Tertiary FAB",
-          kind = FabKind.Tertiary,
-          onClick = { fabClicks++ },
-        )
-        FloatingActionButton(
-          icon = MehTheme.icons.TrashCan,
-          contentDescription = "Danger FAB",
-          kind = FabKind.Danger,
-          onClick = { fabClicks++ },
-        )
-        FloatingActionButton(
-          icon = MehTheme.icons.Add,
-          contentDescription = "Small FAB",
-          size = FabSize.Small,
-          onClick = { fabClicks++ },
-        )
-        FloatingActionButton(
-          icon = MehTheme.icons.Add,
-          contentDescription = "Large FAB",
-          size = FabSize.Large,
-          onClick = { fabClicks++ },
-        )
-      }
-
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-      ) {
-        ExtendedFloatingActionButton(
-          text = "New deployment",
-          icon = MehTheme.icons.Add,
-          expanded = fabExpanded,
-          onClick = { fabClicks++ },
-        )
-        ExtendedFloatingActionButton(
-          text = "Export logs",
-          icon = MehTheme.icons.Download,
-          kind = FabKind.Secondary,
-          expanded = fabExpanded,
-          onClick = { fabClicks++ },
-        )
-      }
-
-      Text(
-        text = "FAB clicks: $fabClicks",
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
+      Button(
+        text = "Open Danger Sheet",
+        kind = ButtonKind.Danger.Primary,
+        onClick = { showDangerSheet = true },
       )
     }
 
-    ShowcaseSection(
-      title = "Badge & BadgedBox",
-      description = "Pill-rounded notification counters, custom text labels, circular status dots, and icon anchoring.",
+    Text(
+      text = sheetStatus,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+
+    BottomSheetSurface(
+      label = "Inline preview",
+      title = "Deployment region",
+      onDismissRequest = { sheetStatus = "Inline close tapped" },
+      secondaryButtonText = "Reset",
+      onSecondaryButtonClick = {
+        selectedRegion = "us-east-1"
+        sheetStatus = "Region reset to us-east-1"
+      },
+      primaryButtonText = "Apply",
+      onPrimaryButtonClick = { sheetStatus = "Applied region: $selectedRegion" },
+      modifier = Modifier.border(1.dp, MehTheme.colors.borderSubtle01),
     ) {
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Button(
-          text = "+1",
-          size = ControlSize.Small,
-          onClick = { badgeCount++ },
-        )
-        Button(
-          text = "+25",
-          kind = ButtonKind.Secondary,
-          size = ControlSize.Small,
-          onClick = { badgeCount += 25 },
-        )
-        Button(
-          text = "Clear",
-          kind = ButtonKind.Tertiary,
-          size = ControlSize.Small,
-          onClick = { badgeCount = 0 },
-        )
-      }
-
-      Row(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing06),
-        verticalAlignment = Alignment.CenterVertically,
-        modifier = Modifier.padding(top = MehTheme.spacing.spacing02),
-      ) {
-        BadgedBox(badge = { Badge(count = badgeCount) }) {
-          Icon(
-            image = MehTheme.icons.Notification,
-            size = IconSize.Medium,
-            tint = MehTheme.colors.iconPrimary,
-          )
-        }
-        BadgedBox(badge = { Badge(count = badgeCount, kind = BadgeKind.Primary) }) {
-          Icon(
-            image = MehTheme.icons.Document,
-            size = IconSize.Medium,
-            tint = MehTheme.colors.iconPrimary,
-          )
-        }
-        BadgedBox(badge = { Badge(kind = BadgeKind.Success) }) {
-          Icon(
-            image = MehTheme.icons.UserAvatar,
-            size = IconSize.Medium,
-            tint = MehTheme.colors.iconPrimary,
-          )
-        }
-      }
-
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Badge(count = badgeCount, showZero = true, kind = BadgeKind.Danger)
-        Badge(count = 12, kind = BadgeKind.Primary)
-        Badge(count = 120, kind = BadgeKind.Neutral)
-        Badge(text = "NEW", kind = BadgeKind.Success)
-        Badge(text = "!", kind = BadgeKind.Warning)
-      }
+      TextInput(
+        value = selectedRegion,
+        onValueChange = { selectedRegion = it },
+        label = "Region",
+      )
     }
   }
 
@@ -565,164 +437,326 @@ private fun MobileSheetsAndActionsScreen() {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun MobileScaffoldAndFeedbackScreen() {
-  val snackbarHostState = remember { SnackbarHostState() }
-  val scope = rememberCoroutineScope()
-  var selectedTab by remember { mutableIntStateOf(0) }
-  var centerFab by remember { mutableStateOf(false) }
-  var lastEvent by remember { mutableStateOf("Tap the FAB or buttons below to queue snackbars") }
+private fun FloatingActionButtonSection() {
+  var fabExpanded by remember { mutableStateOf(true) }
+  var fabClicks by remember { mutableIntStateOf(0) }
 
-  ShowcasePage(
-    title = SampleRoute.MobileScaffoldAndFeedback.title,
-    subtitle = SampleRoute.MobileScaffoldAndFeedback.subtitle,
+  ShowcaseSection(
+    title = "Floating Action Button",
+    description = "Sharp 0dp Carbon FABs across Primary, Secondary, Tertiary, and Danger kinds, plus collapsible extended FAB.",
   ) {
-    ShowcaseSection(
-      title = "Interactive Mobile Scaffold",
-      description = "Coordinates TopAppBar, BottomNavigation, FAB, SnackbarHost, and content PaddingValues inside a mobile viewport.",
+    Toggle(
+      toggled = fabExpanded,
+      onToggledChange = { fabExpanded = it },
+      label = "Extended FAB expanded",
+    )
+
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
     ) {
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Button(
-          text = "Show Snackbar",
-          size = ControlSize.Small,
-          onClick = {
-            scope.launch {
-              val result =
-                snackbarHostState.showSnackbar(
-                  message = "Cluster us-east-1 scaled to 4 nodes",
-                  actionLabel = "Undo",
-                  withDismissAction = true,
-                )
-              lastEvent = "Snackbar result: $result"
-            }
-          },
-        )
-        Toggle(
-          toggled = centerFab,
-          onToggledChange = { centerFab = it },
-          label = "Center FAB",
+      FloatingActionButton(
+        icon = MehTheme.icons.Add,
+        contentDescription = "Primary FAB",
+        kind = FabKind.Primary,
+        onClick = { fabClicks++ },
+      )
+      FloatingActionButton(
+        icon = MehTheme.icons.Filter,
+        contentDescription = "Secondary FAB",
+        kind = FabKind.Secondary,
+        onClick = { fabClicks++ },
+      )
+      FloatingActionButton(
+        icon = MehTheme.icons.Search,
+        contentDescription = "Tertiary FAB",
+        kind = FabKind.Tertiary,
+        onClick = { fabClicks++ },
+      )
+      FloatingActionButton(
+        icon = MehTheme.icons.TrashCan,
+        contentDescription = "Danger FAB",
+        kind = FabKind.Danger,
+        onClick = { fabClicks++ },
+      )
+      FloatingActionButton(
+        icon = MehTheme.icons.Add,
+        contentDescription = "Small FAB",
+        size = FabSize.Small,
+        onClick = { fabClicks++ },
+      )
+      FloatingActionButton(
+        icon = MehTheme.icons.Add,
+        contentDescription = "Large FAB",
+        size = FabSize.Large,
+        onClick = { fabClicks++ },
+      )
+    }
+
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+    ) {
+      ExtendedFloatingActionButton(
+        text = "New deployment",
+        icon = MehTheme.icons.Add,
+        expanded = fabExpanded,
+        onClick = { fabClicks++ },
+      )
+      ExtendedFloatingActionButton(
+        text = "Export logs",
+        icon = MehTheme.icons.Download,
+        kind = FabKind.Secondary,
+        expanded = fabExpanded,
+        onClick = { fabClicks++ },
+      )
+    }
+
+    Text(
+      text = "FAB clicks: $fabClicks",
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun BadgeSection() {
+  var badgeCount by remember { mutableIntStateOf(5) }
+
+  ShowcaseSection(
+    title = "Badge & BadgedBox",
+    description = "Pill-rounded notification counters, custom text labels, circular status dots, and icon anchoring.",
+  ) {
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      Button(
+        text = "+1",
+        size = ControlSize.Small,
+        onClick = { badgeCount++ },
+      )
+      Button(
+        text = "+25",
+        kind = ButtonKind.Secondary,
+        size = ControlSize.Small,
+        onClick = { badgeCount += 25 },
+      )
+      Button(
+        text = "Clear",
+        kind = ButtonKind.Tertiary,
+        size = ControlSize.Small,
+        onClick = { badgeCount = 0 },
+      )
+    }
+
+    Row(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing06),
+      verticalAlignment = Alignment.CenterVertically,
+      modifier = Modifier.padding(top = MehTheme.spacing.spacing02),
+    ) {
+      BadgedBox(badge = { Badge(count = badgeCount) }) {
+        Icon(
+          image = MehTheme.icons.Notification,
+          size = IconSize.Medium,
+          tint = MehTheme.colors.iconPrimary,
         )
       }
-
-      Text(
-        text = lastEvent,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
-      )
-
-      Box(
-        modifier =
-          Modifier
-            .widthIn(max = 420.dp)
-            .fillMaxWidth()
-            .height(440.dp)
-            .border(1.dp, MehTheme.colors.borderSubtle01),
-      ) {
-        Scaffold(
-          topBar = {
-            TopAppBar(
-              title = "Clusters",
-              subtitle = "production",
-              navigationIcon = MehTheme.icons.Menu,
-              onNavigationClick = { lastEvent = "Scaffold menu tapped" },
-            )
-          },
-          bottomBar = {
-            BottomNavigation {
-              BottomNavigationItem(
-                label = "Overview",
-                icon = MehTheme.icons.Dashboard,
-                selected = selectedTab == 0,
-                onClick = { selectedTab = 0 },
-              )
-              BottomNavigationItem(
-                label = "Activity",
-                icon = MehTheme.icons.Activity,
-                selected = selectedTab == 1,
-                onClick = { selectedTab = 1 },
-              )
-              BottomNavigationItem(
-                label = "Settings",
-                icon = MehTheme.icons.Settings,
-                selected = selectedTab == 2,
-                onClick = { selectedTab = 2 },
-              )
-            }
-          },
-          floatingActionButton = {
-            FloatingActionButton(
-              icon = MehTheme.icons.Add,
-              contentDescription = "New cluster",
-              onClick = {
-                scope.launch {
-                  snackbarHostState.showSnackbar(
-                    message = "Created new cluster draft",
-                    actionLabel = "View",
-                  )
-                }
-              },
-            )
-          },
-          floatingActionButtonPosition = if (centerFab) FabPosition.Center else FabPosition.End,
-          snackbarHost = { SnackbarHost(hostState = snackbarHostState) },
-        ) { innerPadding ->
-          Column(
-            modifier =
-              Modifier
-                .fillMaxWidth()
-                .padding(innerPadding)
-                .padding(MehTheme.spacing.spacing05),
-            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-          ) {
-            Tile(modifier = Modifier.fillMaxWidth()) {
-              Text(
-                text = "us-east-1 • 4 nodes healthy",
-                style = MehTheme.typography.bodyCompact01,
-              )
-            }
-            Tile(modifier = Modifier.fillMaxWidth()) {
-              Text(
-                text = "eu-central-1 • 2 nodes healthy",
-                style = MehTheme.typography.bodyCompact01,
-              )
-            }
-          }
-        }
+      BadgedBox(badge = { Badge(count = badgeCount, kind = BadgeKind.Primary) }) {
+        Icon(
+          image = MehTheme.icons.Document,
+          size = IconSize.Medium,
+          tint = MehTheme.colors.iconPrimary,
+        )
+      }
+      BadgedBox(badge = { Badge(kind = BadgeKind.Success) }) {
+        Icon(
+          image = MehTheme.icons.UserAvatar,
+          size = IconSize.Medium,
+          tint = MehTheme.colors.iconPrimary,
+        )
       }
     }
 
-    ShowcaseSection(
-      title = "Standalone Snackbar Variants",
-      description = "High-contrast Carbon inverse surface with optional action link and dismiss button.",
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
     ) {
-      Column(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Snackbar(message = "Deployment saved to us-east-1")
-        Snackbar(
-          message = "3 cluster instances archived",
-          actionLabel = "Undo",
-          onActionClick = { lastEvent = "Undo tapped" },
-        )
-        Snackbar(
-          message = "Connection lost. Retrying automatically.",
-          actionLabel = "Retry",
-          onActionClick = { lastEvent = "Retry tapped" },
-          onDismiss = { lastEvent = "Dismiss tapped" },
-        )
-      }
+      Badge(count = badgeCount, showZero = true, kind = BadgeKind.Danger)
+      Badge(count = 12, kind = BadgeKind.Primary)
+      Badge(count = 120, kind = BadgeKind.Neutral)
+      Badge(text = "NEW", kind = BadgeKind.Success)
+      Badge(text = "!", kind = BadgeKind.Warning)
     }
   }
 }
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun MobileActionSheetAndDisplayScreen() {
+private fun MobileScaffoldSection() {
+  val snackbarHostState = remember { SnackbarHostState() }
+  val scope = rememberCoroutineScope()
+  var selectedTab by remember { mutableIntStateOf(0) }
+  var centerFab by remember { mutableStateOf(false) }
+  var lastEvent by remember { mutableStateOf("Tap the FAB or buttons below to queue snackbars") }
+
+  ShowcaseSection(
+    title = "Interactive Mobile Scaffold",
+    description = "Coordinates TopAppBar, BottomNavigation, FAB, SnackbarHost, and content PaddingValues inside a mobile viewport.",
+  ) {
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      Button(
+        text = "Show Snackbar",
+        size = ControlSize.Small,
+        onClick = {
+          scope.launch {
+            val result =
+              snackbarHostState.showSnackbar(
+                message = "Cluster us-east-1 scaled to 4 nodes",
+                actionLabel = "Undo",
+                withDismissAction = true,
+              )
+            lastEvent = "Snackbar result: $result"
+          }
+        },
+      )
+      Toggle(
+        toggled = centerFab,
+        onToggledChange = { centerFab = it },
+        label = "Center FAB",
+      )
+    }
+
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+
+    Box(
+      modifier =
+        Modifier
+          .widthIn(max = 420.dp)
+          .fillMaxWidth()
+          .height(440.dp)
+          .border(1.dp, MehTheme.colors.borderSubtle01),
+    ) {
+      Scaffold(
+        topBar = {
+          TopAppBar(
+            title = "Clusters",
+            subtitle = "production",
+            navigationIcon = MehTheme.icons.Menu,
+            onNavigationClick = { lastEvent = "Scaffold menu tapped" },
+          )
+        },
+        bottomBar = {
+          BottomNavigation {
+            BottomNavigationItem(
+              label = "Overview",
+              icon = MehTheme.icons.Dashboard,
+              selected = selectedTab == 0,
+              onClick = { selectedTab = 0 },
+            )
+            BottomNavigationItem(
+              label = "Activity",
+              icon = MehTheme.icons.Activity,
+              selected = selectedTab == 1,
+              onClick = { selectedTab = 1 },
+            )
+            BottomNavigationItem(
+              label = "Settings",
+              icon = MehTheme.icons.Settings,
+              selected = selectedTab == 2,
+              onClick = { selectedTab = 2 },
+            )
+          }
+        },
+        floatingActionButton = {
+          FloatingActionButton(
+            icon = MehTheme.icons.Add,
+            contentDescription = "New cluster",
+            onClick = {
+              scope.launch {
+                snackbarHostState.showSnackbar(
+                  message = "Created new cluster draft",
+                  actionLabel = "View",
+                )
+              }
+            },
+          )
+        },
+        floatingActionButtonPosition = if (centerFab) FabPosition.Center else FabPosition.End,
+        snackbarHost = { SnackbarHost(hostState = snackbarHostState) },
+      ) { innerPadding ->
+        Column(
+          modifier =
+            Modifier
+              .fillMaxWidth()
+              .padding(innerPadding)
+              .padding(MehTheme.spacing.spacing05),
+          verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+        ) {
+          Tile(modifier = Modifier.fillMaxWidth()) {
+            Text(
+              text = "us-east-1 • 4 nodes healthy",
+              style = MehTheme.typography.bodyCompact01,
+            )
+          }
+          Tile(modifier = Modifier.fillMaxWidth()) {
+            Text(
+              text = "eu-central-1 • 2 nodes healthy",
+              style = MehTheme.typography.bodyCompact01,
+            )
+          }
+        }
+      }
+    }
+  }
+}
+
+@Composable
+private fun SnackbarSection() {
+  var lastEvent by remember { mutableStateOf("Tap any snackbar action to test") }
+
+  ShowcaseSection(
+    title = "Standalone Snackbar Variants",
+    description = "High-contrast Carbon inverse surface with optional action link and dismiss button.",
+  ) {
+    Column(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      Snackbar(message = "Deployment saved to us-east-1")
+      Snackbar(
+        message = "3 cluster instances archived",
+        actionLabel = "Undo",
+        onActionClick = { lastEvent = "Undo tapped" },
+      )
+      Snackbar(
+        message = "Connection lost. Retrying automatically.",
+        actionLabel = "Retry",
+        onActionClick = { lastEvent = "Retry tapped" },
+        onDismiss = { lastEvent = "Dismiss tapped" },
+      )
+    }
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun ActionSheetSection() {
   var showActionSheet by remember { mutableStateOf(false) }
-  var lastSelection by remember { mutableStateOf("Tap an action sheet item or empty-state button") }
+  var lastSelection by remember { mutableStateOf("Tap an action sheet item to test") }
 
   val sheetActions =
     listOf(
@@ -751,83 +785,29 @@ private fun MobileActionSheetAndDisplayScreen() {
       ),
     )
 
-  ShowcasePage(
-    title = SampleRoute.MobileActionSheetAndDisplay.title,
-    subtitle = SampleRoute.MobileActionSheetAndDisplay.subtitle,
+  ShowcaseSection(
+    title = "Action Sheet",
+    description = "Touch-friendly contextual menu anchored to the bottom of the screen.",
   ) {
-    ShowcaseSection(
-      title = "Action Sheet",
-      description = "Touch-friendly contextual menu anchored to the bottom of the screen.",
-    ) {
-      Button(
-        text = "Open Action Sheet",
-        onClick = { showActionSheet = true },
-      )
-      Text(
-        text = lastSelection,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
-      )
-      ActionSheetSurface(
-        title = "Deployment actions",
-        description = "us-east-1 • release v2.4.1",
-        actions = sheetActions,
-        onDismissRequest = { lastSelection = "Inline cancel tapped" },
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .border(1.dp, MehTheme.colors.borderSubtle01),
-      )
-    }
-
-    ShowcaseSection(
-      title = "Avatar",
-      description = "Circular Carbon avatars across 4 sizes, accessible Carbon tag palettes, icon fallback, and presence badges.",
-    ) {
-      FlowRow(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Avatar(initials = "JS", size = AvatarSize.Small, color = AvatarColor.Blue)
-        Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Teal)
-        Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Purple)
-        Avatar(
-          initials = "JS",
-          size = AvatarSize.XLarge,
-          color = AvatarColor.Green,
-          badge = { Badge(kind = BadgeKind.Success) },
-        )
-        Avatar(
-          size = AvatarSize.Large,
-          color = AvatarColor.Gray,
-          badge = { Badge(kind = BadgeKind.Danger) },
-        )
-      }
-    }
-
-    ShowcaseSection(
-      title = "Empty State",
-      description = "Structured mobile placeholder for empty lists, zero search results, or recoverable errors.",
-    ) {
-      Box(
-        modifier =
-          Modifier
-            .fillMaxWidth()
-            .background(MehTheme.colors.background)
-            .border(1.dp, MehTheme.colors.borderSubtle01),
-        contentAlignment = Alignment.Center,
-      ) {
-        EmptyState(
-          icon = MehTheme.icons.Search,
-          title = "No matching deployments",
-          description = "Try adjusting your region filter or search query to find what you are looking for.",
-          secondaryActionLabel = "Reset filters",
-          onSecondaryActionClick = { lastSelection = "Filters reset" },
-          primaryActionLabel = "New deployment",
-          onPrimaryActionClick = { lastSelection = "New deployment started" },
-        )
-      }
-    }
+    Button(
+      text = "Open Action Sheet",
+      onClick = { showActionSheet = true },
+    )
+    Text(
+      text = lastSelection,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+    ActionSheetSurface(
+      title = "Deployment actions",
+      description = "us-east-1 • release v2.4.1",
+      actions = sheetActions,
+      onDismissRequest = { lastSelection = "Inline cancel tapped" },
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .border(1.dp, MehTheme.colors.borderSubtle01),
+    )
   }
 
   if (showActionSheet) {
@@ -840,27 +820,105 @@ private fun MobileActionSheetAndDisplayScreen() {
   }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun MobileGesturesAndSkeletonScreen() {
+private fun AvatarSection() {
+  ShowcaseSection(
+    title = "Avatar",
+    description = "Circular Carbon avatars across 4 sizes, accessible Carbon tag palettes, icon fallback, and presence badges.",
+  ) {
+    FlowRow(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      Avatar(initials = "JS", size = AvatarSize.Small, color = AvatarColor.Blue)
+      Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Teal)
+      Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Purple)
+      Avatar(
+        initials = "JS",
+        size = AvatarSize.XLarge,
+        color = AvatarColor.Green,
+        badge = { Badge(kind = BadgeKind.Success) },
+      )
+      Avatar(
+        size = AvatarSize.Large,
+        color = AvatarColor.Gray,
+        badge = { Badge(kind = BadgeKind.Danger) },
+      )
+    }
+  }
+}
+
+@Composable
+private fun EmptyStateSection() {
+  var lastSelection by remember { mutableStateOf("Tap an empty-state button to test") }
+
+  ShowcaseSection(
+    title = "Empty State",
+    description = "Structured mobile placeholder for empty lists, zero search results, or recoverable errors.",
+  ) {
+    Box(
+      modifier =
+        Modifier
+          .fillMaxWidth()
+          .background(MehTheme.colors.background)
+          .border(1.dp, MehTheme.colors.borderSubtle01),
+      contentAlignment = Alignment.Center,
+    ) {
+      EmptyState(
+        icon = MehTheme.icons.Search,
+        title = "No matching deployments",
+        description = "Try adjusting your region filter or search query to find what you are looking for.",
+        secondaryActionLabel = "Reset filters",
+        onSecondaryActionClick = { lastSelection = "Filters reset" },
+        primaryActionLabel = "New deployment",
+        onPrimaryActionClick = { lastSelection = "New deployment started" },
+      )
+    }
+    Text(
+      text = lastSelection,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun PullToRefreshSection() {
   val scope = rememberCoroutineScope()
   var isRefreshing by remember { mutableStateOf(false) }
   var refreshCount by remember { mutableIntStateOf(0) }
-  var swipeMessage by remember { mutableStateOf("Swipe rows horizontally to reveal Carbon actions") }
-  var loadingSkeleton by remember { mutableStateOf(true) }
 
-  ShowcasePage(
-    title = SampleRoute.MobileGesturesAndSkeleton.title,
-    subtitle = SampleRoute.MobileGesturesAndSkeleton.subtitle,
+  ShowcaseSection(
+    title = "Pull to Refresh",
+    description = "Nested-scroll pull-to-refresh container with Carbon loading indicator and progress hairline.",
   ) {
-    ShowcaseSection(
-      title = "Pull to Refresh",
-      description = "Nested-scroll pull-to-refresh container with Carbon loading indicator and progress hairline.",
+    Button(
+      text = if (isRefreshing) "Refreshing..." else "Trigger Refresh",
+      size = ControlSize.Small,
+      enabled = !isRefreshing,
+      onClick = {
+        scope.launch {
+          isRefreshing = true
+          delay(1_200L)
+          refreshCount++
+          isRefreshing = false
+        }
+      },
+    )
+
+    Box(
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .fillMaxWidth()
+          .height(160.dp)
+          .border(1.dp, MehTheme.colors.borderSubtle01)
+          .background(MehTheme.colors.background),
     ) {
-      Button(
-        text = if (isRefreshing) "Refreshing..." else "Trigger Refresh",
-        size = ControlSize.Small,
-        enabled = !isRefreshing,
-        onClick = {
+      PullToRefreshBox(
+        isRefreshing = isRefreshing,
+        onRefresh = {
           scope.launch {
             isRefreshing = true
             delay(1_200L)
@@ -868,181 +926,21 @@ private fun MobileGesturesAndSkeletonScreen() {
             isRefreshing = false
           }
         },
-      )
-
-      Box(
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .fillMaxWidth()
-            .height(160.dp)
-            .border(1.dp, MehTheme.colors.borderSubtle01)
-            .background(MehTheme.colors.background),
       ) {
-        PullToRefreshBox(
-          isRefreshing = isRefreshing,
-          onRefresh = {
-            scope.launch {
-              isRefreshing = true
-              delay(1_200L)
-              refreshCount++
-              isRefreshing = false
-            }
-          },
-        ) {
-          Column(
-            modifier = Modifier.fillMaxWidth().padding(MehTheme.spacing.spacing05),
-            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
-          ) {
-            Text(
-              text = "Completed refreshes: $refreshCount",
-              style = MehTheme.typography.headingCompact01,
-              color = MehTheme.colors.textPrimary,
-            )
-            Text(
-              text = "Pull down or tap the button above to trigger a refresh cycle.",
-              style = MehTheme.typography.body01,
-              color = MehTheme.colors.textSecondary,
-            )
-          }
-        }
-      }
-    }
-
-    ShowcaseSection(
-      title = "Swipe to Action",
-      description = "Drag rows left or right to reveal sharp Carbon action tiles.",
-    ) {
-      Text(
-        text = swipeMessage,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
-      )
-
-      Column(
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .fillMaxWidth()
-            .border(1.dp, MehTheme.colors.borderSubtle01),
-      ) {
-        SwipeToAction(
-          startActions =
-            listOf(
-              SwipeAction(
-                label = "Export",
-                icon = MehTheme.icons.Download,
-                kind = SwipeActionKind.Primary,
-                onClick = { swipeMessage = "Exported prod-us-east-1" },
-              ),
-            ),
-          endActions =
-            listOf(
-              SwipeAction(
-                label = "Copy",
-                icon = MehTheme.icons.Copy,
-                kind = SwipeActionKind.Secondary,
-                onClick = { swipeMessage = "Copied prod-us-east-1 ID" },
-              ),
-              SwipeAction(
-                label = "Delete",
-                icon = MehTheme.icons.TrashCan,
-                kind = SwipeActionKind.Danger,
-                onClick = { swipeMessage = "Deleted prod-us-east-1" },
-              ),
-            ),
-        ) {
-          Column(
-            modifier =
-              Modifier
-                .fillMaxWidth()
-                .background(MehTheme.colors.background)
-                .padding(MehTheme.spacing.spacing05),
-            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01),
-          ) {
-            Text(
-              text = "prod-us-east-1",
-              style = MehTheme.typography.headingCompact01,
-              color = MehTheme.colors.textPrimary,
-            )
-            Text(
-              text = "Swipe left for Copy/Delete or right for Export",
-              style = MehTheme.typography.label01,
-              color = MehTheme.colors.textSecondary,
-            )
-          }
-        }
-      }
-    }
-
-    ShowcaseSection(
-      title = "Skeleton",
-      description = "Pulsing Carbon skeleton placeholders backed by skeletonBackground and skeletonElement tokens.",
-    ) {
-      Toggle(
-        toggled = loadingSkeleton,
-        onToggledChange = { loadingSkeleton = it },
-        label = "Show skeleton loading state",
-      )
-
-      if (loadingSkeleton) {
         Column(
-          modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-          verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+          modifier = Modifier.fillMaxWidth().padding(MehTheme.spacing.spacing05),
+          verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing02),
         ) {
-          Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-            verticalAlignment = Alignment.CenterVertically,
-          ) {
-            SkeletonAvatar(size = AvatarSize.Large)
-            SkeletonText(lines = 2, modifier = Modifier.weight(1f))
-          }
-          SkeletonPlaceholder(modifier = Modifier.fillMaxWidth().height(64.dp))
-        }
-      } else {
-        Row(
-          modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-          horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-          verticalAlignment = Alignment.CenterVertically,
-        ) {
-          Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Blue)
-          Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01)) {
-            Text(text = "Jerry Shang", style = MehTheme.typography.headingCompact01)
-            Text(
-              text = "Loaded profile content",
-              style = MehTheme.typography.label01,
-              color = MehTheme.colors.textSecondary,
-            )
-          }
-        }
-      }
-    }
-
-    ShowcaseSection(
-      title = "Divider",
-      description = "Horizontal and vertical 1dp Carbon hairline dividers across Subtle, Layer, and Strong emphases.",
-    ) {
-      Column(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        Text(text = "Subtle", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
-        HorizontalDivider(emphasis = DividerEmphasis.Subtle)
-        Text(text = "Layer", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
-        HorizontalDivider(emphasis = DividerEmphasis.Layer)
-        Text(text = "Strong (indented)", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
-        HorizontalDivider(emphasis = DividerEmphasis.Strong, startIndent = 32.dp)
-        Row(
-          modifier = Modifier.height(28.dp).padding(top = MehTheme.spacing.spacing02),
-          horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-          verticalAlignment = Alignment.CenterVertically,
-        ) {
-          Text(text = "Overview", style = MehTheme.typography.label01)
-          VerticalDivider(emphasis = DividerEmphasis.Layer)
-          Text(text = "Metrics", style = MehTheme.typography.label01)
-          VerticalDivider(emphasis = DividerEmphasis.Strong)
-          Text(text = "Logs", style = MehTheme.typography.label01)
+          Text(
+            text = "Completed refreshes: $refreshCount",
+            style = MehTheme.typography.headingCompact01,
+            color = MehTheme.colors.textPrimary,
+          )
+          Text(
+            text = "Pull down or tap the button above to trigger a refresh cycle.",
+            style = MehTheme.typography.body01,
+            color = MehTheme.colors.textSecondary,
+          )
         }
       }
     }
@@ -1050,13 +948,159 @@ private fun MobileGesturesAndSkeletonScreen() {
 }
 
 @Composable
-private fun MobileChipsDrawerAndOtpScreen() {
+private fun SwipeToActionSection() {
+  var swipeMessage by remember { mutableStateOf("Swipe rows horizontally to reveal Carbon actions") }
+
+  ShowcaseSection(
+    title = "Swipe to Action",
+    description = "Drag rows left or right to reveal sharp Carbon action tiles.",
+  ) {
+    Text(
+      text = swipeMessage,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+
+    Column(
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .fillMaxWidth()
+          .border(1.dp, MehTheme.colors.borderSubtle01),
+    ) {
+      SwipeToAction(
+        startActions =
+          listOf(
+            SwipeAction(
+              label = "Export",
+              icon = MehTheme.icons.Download,
+              kind = SwipeActionKind.Primary,
+              onClick = { swipeMessage = "Exported prod-us-east-1" },
+            ),
+          ),
+        endActions =
+          listOf(
+            SwipeAction(
+              label = "Copy",
+              icon = MehTheme.icons.Copy,
+              kind = SwipeActionKind.Secondary,
+              onClick = { swipeMessage = "Copied prod-us-east-1 ID" },
+            ),
+            SwipeAction(
+              label = "Delete",
+              icon = MehTheme.icons.TrashCan,
+              kind = SwipeActionKind.Danger,
+              onClick = { swipeMessage = "Deleted prod-us-east-1" },
+            ),
+          ),
+      ) {
+        Column(
+          modifier =
+            Modifier
+              .fillMaxWidth()
+              .background(MehTheme.colors.background)
+              .padding(MehTheme.spacing.spacing05),
+          verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01),
+        ) {
+          Text(
+            text = "prod-us-east-1",
+            style = MehTheme.typography.headingCompact01,
+            color = MehTheme.colors.textPrimary,
+          )
+          Text(
+            text = "Swipe left for Copy/Delete or right for Export",
+            style = MehTheme.typography.label01,
+            color = MehTheme.colors.textSecondary,
+          )
+        }
+      }
+    }
+  }
+}
+
+@Composable
+private fun SkeletonSection() {
+  var loadingSkeleton by remember { mutableStateOf(true) }
+
+  ShowcaseSection(
+    title = "Skeleton",
+    description = "Pulsing Carbon skeleton placeholders backed by skeletonBackground and skeletonElement tokens.",
+  ) {
+    Toggle(
+      toggled = loadingSkeleton,
+      onToggledChange = { loadingSkeleton = it },
+      label = "Show skeleton loading state",
+    )
+
+    if (loadingSkeleton) {
+      Column(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+      ) {
+        Row(
+          modifier = Modifier.fillMaxWidth(),
+          horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+          verticalAlignment = Alignment.CenterVertically,
+        ) {
+          SkeletonAvatar(size = AvatarSize.Large)
+          SkeletonText(lines = 2, modifier = Modifier.weight(1f))
+        }
+        SkeletonPlaceholder(modifier = Modifier.fillMaxWidth().height(64.dp))
+      }
+    } else {
+      Row(
+        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalAlignment = Alignment.CenterVertically,
+      ) {
+        Avatar(initials = "JS", size = AvatarSize.Large, color = AvatarColor.Blue)
+        Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing01)) {
+          Text(text = "Jerry Shang", style = MehTheme.typography.headingCompact01)
+          Text(
+            text = "Loaded profile content",
+            style = MehTheme.typography.label01,
+            color = MehTheme.colors.textSecondary,
+          )
+        }
+      }
+    }
+  }
+}
+
+@Composable
+private fun DividerSection() {
+  ShowcaseSection(
+    title = "Divider",
+    description = "Horizontal and vertical 1dp Carbon hairline dividers across Subtle, Layer, and Strong emphases.",
+  ) {
+    Column(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      Text(text = "Subtle", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+      HorizontalDivider(emphasis = DividerEmphasis.Subtle)
+      Text(text = "Layer", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+      HorizontalDivider(emphasis = DividerEmphasis.Layer)
+      Text(text = "Strong (indented)", style = MehTheme.typography.label01, color = MehTheme.colors.textSecondary)
+      HorizontalDivider(emphasis = DividerEmphasis.Strong, startIndent = 32.dp)
+      Row(
+        modifier = Modifier.height(28.dp).padding(top = MehTheme.spacing.spacing02),
+        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+        verticalAlignment = Alignment.CenterVertically,
+      ) {
+        Text(text = "Overview", style = MehTheme.typography.label01)
+        VerticalDivider(emphasis = DividerEmphasis.Layer)
+        Text(text = "Metrics", style = MehTheme.typography.label01)
+        VerticalDivider(emphasis = DividerEmphasis.Strong)
+        Text(text = "Logs", style = MehTheme.typography.label01)
+      }
+    }
+  }
+}
+
+@Composable
+private fun FilterChipsSection() {
   var selectedFilters by remember { mutableStateOf(setOf("All")) }
-  var currentPage by remember { mutableIntStateOf(1) }
-  var otpCode by remember { mutableStateOf("482") }
-  var maskedOtp by remember { mutableStateOf(false) }
-  var drawerOpen by remember { mutableStateOf(false) }
-  var drawerDestination by remember { mutableStateOf("Overview") }
 
   val toggleFilter: (String) -> Unit = { filter ->
     selectedFilters =
@@ -1067,187 +1111,199 @@ private fun MobileChipsDrawerAndOtpScreen() {
       }
   }
 
-  ShowcasePage(
-    title = SampleRoute.MobileChipsDrawerAndOtp.title,
-    subtitle = SampleRoute.MobileChipsDrawerAndOtp.subtitle,
+  ShowcaseSection(
+    title = "Filter Chips",
+    description = "Horizontally scrollable Carbon filter chips with inverse selected surface and optional counts.",
   ) {
-    ShowcaseSection(
-      title = "Filter Chips",
-      description = "Horizontally scrollable Carbon filter chips with inverse selected surface and optional counts.",
-    ) {
-      ChipGroup {
-        FilterChip(
-          label = "All",
-          selected = "All" in selectedFilters,
-          count = 24,
-          onClick = { toggleFilter("All") },
-        )
-        FilterChip(
-          label = "Healthy",
-          selected = "Healthy" in selectedFilters,
-          count = 18,
-          onClick = { toggleFilter("Healthy") },
-        )
-        FilterChip(
-          label = "Degraded",
-          selected = "Degraded" in selectedFilters,
-          count = 4,
-          onClick = { toggleFilter("Degraded") },
-        )
-        FilterChip(
-          label = "Alerts",
-          selected = "Alerts" in selectedFilters,
-          icon = MehTheme.icons.Notification,
-          onClick = { toggleFilter("Alerts") },
-        )
-      }
-      Text(
-        text = "Selected: ${if (selectedFilters.isEmpty()) "None" else selectedFilters.joinToString()}",
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
+    ChipGroup {
+      FilterChip(
+        label = "All",
+        selected = "All" in selectedFilters,
+        count = 24,
+        onClick = { toggleFilter("All") },
+      )
+      FilterChip(
+        label = "Healthy",
+        selected = "Healthy" in selectedFilters,
+        count = 18,
+        onClick = { toggleFilter("Healthy") },
+      )
+      FilterChip(
+        label = "Degraded",
+        selected = "Degraded" in selectedFilters,
+        count = 4,
+        onClick = { toggleFilter("Degraded") },
+      )
+      FilterChip(
+        label = "Alerts",
+        selected = "Alerts" in selectedFilters,
+        icon = MehTheme.icons.Notification,
+        onClick = { toggleFilter("Alerts") },
       )
     }
+    Text(
+      text = "Selected: ${if (selectedFilters.isEmpty()) "None" else selectedFilters.joinToString()}",
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
 
-    ShowcaseSection(
-      title = "OTP Input",
-      description = "Discrete Carbon verification code cells supporting numeric input, masking, and error validation.",
+@Composable
+private fun OtpInputSection() {
+  var otpCode by remember { mutableStateOf("482") }
+  var maskedOtp by remember { mutableStateOf(false) }
+
+  ShowcaseSection(
+    title = "OTP Input",
+    description = "Discrete Carbon verification code cells supporting numeric input, masking, and error validation.",
+  ) {
+    Toggle(
+      toggled = maskedOtp,
+      onToggledChange = { maskedOtp = it },
+      label = "Mask digits",
+    )
+    OtpInput(
+      value = otpCode,
+      onValueChange = { otpCode = it },
+      length = 6,
+      masked = maskedOtp,
+      label = "Verification code",
+      helperText = "Entered: ${otpCode.ifEmpty { "(empty)" }}",
+    )
+  }
+}
+
+@Composable
+private fun PageIndicatorSection() {
+  var currentPage by remember { mutableIntStateOf(1) }
+
+  ShowcaseSection(
+    title = "Page Indicator",
+    description = "Bars, Dots, and Counter styles for onboarding and carousels.",
+  ) {
+    Row(
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+      verticalAlignment = Alignment.CenterVertically,
     ) {
-      Toggle(
-        toggled = maskedOtp,
-        onToggledChange = { maskedOtp = it },
-        label = "Mask digits",
+      Button(
+        text = "Prev",
+        kind = ButtonKind.Secondary,
+        size = ControlSize.Small,
+        enabled = currentPage > 0,
+        onClick = { currentPage = (currentPage - 1).coerceAtLeast(0) },
       )
-      OtpInput(
-        value = otpCode,
-        onValueChange = { otpCode = it },
-        length = 6,
-        masked = maskedOtp,
-        label = "Verification code",
-        helperText = "Entered: ${otpCode.ifEmpty { "(empty)" }}",
+      Button(
+        text = "Next",
+        size = ControlSize.Small,
+        enabled = currentPage < 4,
+        onClick = { currentPage = (currentPage + 1).coerceAtMost(4) },
       )
     }
-
-    ShowcaseSection(
-      title = "Page Indicator",
-      description = "Bars, Dots, and Counter styles for onboarding and carousels.",
-    ) {
-      Row(
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-        verticalAlignment = Alignment.CenterVertically,
-      ) {
-        Button(
-          text = "Prev",
-          kind = ButtonKind.Secondary,
-          size = ControlSize.Small,
-          enabled = currentPage > 0,
-          onClick = { currentPage = (currentPage - 1).coerceAtLeast(0) },
-        )
-        Button(
-          text = "Next",
-          size = ControlSize.Small,
-          enabled = currentPage < 4,
-          onClick = { currentPage = (currentPage + 1).coerceAtMost(4) },
-        )
-      }
-      Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04)) {
-        PageIndicator(
-          pageCount = 5,
-          currentPage = currentPage,
-          style = PageIndicatorStyle.Bars,
-          onPageClick = { currentPage = it },
-        )
-        PageIndicator(
-          pageCount = 5,
-          currentPage = currentPage,
-          style = PageIndicatorStyle.Dots,
-          onPageClick = { currentPage = it },
-        )
-        PageIndicator(
-          pageCount = 5,
-          currentPage = currentPage,
-          style = PageIndicatorStyle.Counter,
-        )
-      }
+    Column(verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04)) {
+      PageIndicator(
+        pageCount = 5,
+        currentPage = currentPage,
+        style = PageIndicatorStyle.Bars,
+        onPageClick = { currentPage = it },
+      )
+      PageIndicator(
+        pageCount = 5,
+        currentPage = currentPage,
+        style = PageIndicatorStyle.Dots,
+        onPageClick = { currentPage = it },
+      )
+      PageIndicator(
+        pageCount = 5,
+        currentPage = currentPage,
+        style = PageIndicatorStyle.Counter,
+      )
     }
+  }
+}
 
-    ShowcaseSection(
-      title = "Modal Navigation Drawer",
-      description = "Theme-aware Carbon mobile drawer with header, section labels, active indicator, and scrim dismissal.",
+@Composable
+private fun ModalNavigationDrawerSection() {
+  var drawerOpen by remember { mutableStateOf(false) }
+  var drawerDestination by remember { mutableStateOf("Overview") }
+
+  ShowcaseSection(
+    title = "Modal Navigation Drawer",
+    description = "Theme-aware Carbon mobile drawer with header, section labels, active indicator, and scrim dismissal.",
+  ) {
+    Box(
+      modifier =
+        Modifier
+          .widthIn(max = 420.dp)
+          .fillMaxWidth()
+          .height(360.dp)
+          .border(1.dp, MehTheme.colors.borderSubtle01),
     ) {
-      Box(
-        modifier =
-          Modifier
-            .widthIn(max = 420.dp)
-            .fillMaxWidth()
-            .height(360.dp)
-            .border(1.dp, MehTheme.colors.borderSubtle01),
-      ) {
-        ModalNavigationDrawer(
-          open = drawerOpen,
-          onDismissRequest = { drawerOpen = false },
-          drawerContent = {
-            NavigationDrawerSurface(
-              width = 240.dp,
-              header = {
-                Text(text = "Workspace", style = MehTheme.typography.headingCompact02)
-              },
-              footer = {
-                Text(
-                  text = "meh v0.2.0",
-                  style = MehTheme.typography.label01,
-                  color = MehTheme.colors.textHelper,
-                )
-              },
-            ) {
-              NavigationDrawerSectionHeader(title = "MENU")
-              NavigationDrawerItem(
-                label = "Overview",
-                icon = MehTheme.icons.Dashboard,
-                selected = drawerDestination == "Overview",
-                onClick = {
-                  drawerDestination = "Overview"
-                  drawerOpen = false
-                },
-              )
-              NavigationDrawerItem(
-                label = "Activity",
-                icon = MehTheme.icons.Activity,
-                selected = drawerDestination == "Activity",
-                badge = { Badge(count = 6) },
-                onClick = {
-                  drawerDestination = "Activity"
-                  drawerOpen = false
-                },
-              )
-              NavigationDrawerItem(
-                label = "Settings",
-                icon = MehTheme.icons.Settings,
-                selected = drawerDestination == "Settings",
-                onClick = {
-                  drawerDestination = "Settings"
-                  drawerOpen = false
-                },
-              )
-            }
-          },
-        ) {
-          Column(modifier = Modifier.fillMaxWidth()) {
-            TopAppBar(
-              title = drawerDestination,
-              navigationIcon = MehTheme.icons.Menu,
-              navigationContentDescription = "Open drawer",
-              onNavigationClick = { drawerOpen = true },
-            )
-            Column(
-              modifier = Modifier.padding(MehTheme.spacing.spacing05),
-              verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-            ) {
+      ModalNavigationDrawer(
+        open = drawerOpen,
+        onDismissRequest = { drawerOpen = false },
+        drawerContent = {
+          NavigationDrawerSurface(
+            width = 240.dp,
+            header = {
+              Text(text = "Workspace", style = MehTheme.typography.headingCompact02)
+            },
+            footer = {
               Text(
-                text = "Tap the menu icon to open the modal drawer.",
-                style = MehTheme.typography.body01,
-                color = MehTheme.colors.textSecondary,
+                text = "meh v0.2.0",
+                style = MehTheme.typography.label01,
+                color = MehTheme.colors.textHelper,
               )
-            }
+            },
+          ) {
+            NavigationDrawerSectionHeader(title = "MENU")
+            NavigationDrawerItem(
+              label = "Overview",
+              icon = MehTheme.icons.Dashboard,
+              selected = drawerDestination == "Overview",
+              onClick = {
+                drawerDestination = "Overview"
+                drawerOpen = false
+              },
+            )
+            NavigationDrawerItem(
+              label = "Activity",
+              icon = MehTheme.icons.Activity,
+              selected = drawerDestination == "Activity",
+              badge = { Badge(count = 6) },
+              onClick = {
+                drawerDestination = "Activity"
+                drawerOpen = false
+              },
+            )
+            NavigationDrawerItem(
+              label = "Settings",
+              icon = MehTheme.icons.Settings,
+              selected = drawerDestination == "Settings",
+              onClick = {
+                drawerDestination = "Settings"
+                drawerOpen = false
+              },
+            )
+          }
+        },
+      ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+          TopAppBar(
+            title = drawerDestination,
+            navigationIcon = MehTheme.icons.Menu,
+            navigationContentDescription = "Open drawer",
+            onNavigationClick = { drawerOpen = true },
+          )
+          Column(
+            modifier = Modifier.padding(MehTheme.spacing.spacing05),
+            verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+          ) {
+            Text(
+              text = "Tap the menu icon to open the modal drawer.",
+              style = MehTheme.typography.body01,
+              color = MehTheme.colors.textSecondary,
+            )
           }
         }
       }
@@ -1256,221 +1312,346 @@ private fun MobileChipsDrawerAndOtpScreen() {
 }
 
 @Composable
-private fun MobileRailBannerListAndTimelineScreen() {
+private fun NavigationRailSection() {
   var railTab by remember { mutableIntStateOf(0) }
-  var showInfoBanner by remember { mutableStateOf(true) }
-  var offlineToggle by remember { mutableStateOf(true) }
-  var lastEvent by remember { mutableStateOf("Interact with the rail, banner, or list items") }
+  var lastEvent by remember { mutableStateOf("Tap any rail destination or FAB to test") }
   val railDestinations = listOf("Overview", "Activity", "Files")
 
-  ShowcasePage(
-    title = SampleRoute.MobileRailBannerListAndTimeline.title,
-    subtitle = SampleRoute.MobileRailBannerListAndTimeline.subtitle,
+  ShowcaseSection(
+    title = "Navigation Rail",
+    description = "Adaptive 72dp vertical rail for tablets, foldables, and landscape mobile screens.",
   ) {
-    ShowcaseSection(
-      title = "Navigation Rail",
-      description = "Adaptive 72dp vertical rail for tablets, foldables, and landscape mobile screens.",
+    Row(
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .fillMaxWidth()
+          .height(300.dp)
+          .border(1.dp, MehTheme.colors.borderSubtle01)
+          .background(MehTheme.colors.background),
     ) {
-      Row(
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .fillMaxWidth()
-            .height(300.dp)
-            .border(1.dp, MehTheme.colors.borderSubtle01)
-            .background(MehTheme.colors.background),
+      NavigationRail(
+        header = {
+          FloatingActionButton(
+            icon = MehTheme.icons.Add,
+            contentDescription = "New cluster",
+            size = FabSize.Small,
+            onClick = { lastEvent = "Rail FAB tapped" },
+          )
+        },
+        footer = {
+          Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Blue)
+        },
       ) {
-        NavigationRail(
-          header = {
-            FloatingActionButton(
-              icon = MehTheme.icons.Add,
-              contentDescription = "New cluster",
-              size = FabSize.Small,
-              onClick = { lastEvent = "Rail FAB tapped" },
-            )
-          },
-          footer = {
-            Avatar(initials = "JS", size = AvatarSize.Medium, color = AvatarColor.Blue)
-          },
-        ) {
-          NavigationRailItem(
-            label = "Overview",
-            icon = MehTheme.icons.Dashboard,
-            selected = railTab == 0,
-            onClick = { railTab = 0 },
-          )
-          NavigationRailItem(
-            label = "Activity",
-            icon = MehTheme.icons.Activity,
-            selected = railTab == 1,
-            badge = { Badge(count = 5) },
-            onClick = { railTab = 1 },
-          )
-          NavigationRailItem(
-            label = "Files",
-            icon = MehTheme.icons.Folder,
-            selected = railTab == 2,
-            onClick = { railTab = 2 },
-          )
-        }
-
-        Box(
-          modifier = Modifier.weight(1f).padding(MehTheme.spacing.spacing05),
-          contentAlignment = Alignment.Center,
-        ) {
-          Text(
-            text = "Active rail destination: ${railDestinations[railTab]}",
-            style = MehTheme.typography.body01,
-            color = MehTheme.colors.textPrimary,
-          )
-        }
-      }
-    }
-
-    ShowcaseSection(
-      title = "Banner",
-      description = "Flush top-of-screen mobile status banners across Info, Success, Warning, Error, and Inverse kinds.",
-    ) {
-      Column(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        if (showInfoBanner) {
-          Banner(
-            message = "A new app update is ready to install.",
-            kind = BannerKind.Info,
-            actionLabel = "Update",
-            onActionClick = { lastEvent = "Update tapped" },
-            onDismiss = { showInfoBanner = false },
-          )
-        } else {
-          Button(
-            text = "Restore Info Banner",
-            size = ControlSize.Small,
-            onClick = { showInfoBanner = true },
-          )
-        }
-        Banner(
-          message = "You are viewing cached data while offline.",
-          kind = BannerKind.Warning,
-          actionLabel = "Retry",
-          onActionClick = { lastEvent = "Retry tapped" },
+        NavigationRailItem(
+          label = "Overview",
+          icon = MehTheme.icons.Dashboard,
+          selected = railTab == 0,
+          onClick = { railTab = 0 },
         )
-        Banner(
-          message = "Scheduled maintenance tonight at 02:00 UTC.",
-          kind = BannerKind.Inverse,
-          actionLabel = "Details",
-          onActionClick = { lastEvent = "Details tapped" },
+        NavigationRailItem(
+          label = "Activity",
+          icon = MehTheme.icons.Activity,
+          selected = railTab == 1,
+          badge = { Badge(count = 5) },
+          onClick = { railTab = 1 },
+        )
+        NavigationRailItem(
+          label = "Files",
+          icon = MehTheme.icons.Folder,
+          selected = railTab == 2,
+          onClick = { railTab = 2 },
         )
       }
-      Text(
-        text = lastEvent,
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
-      )
-    }
 
-    ShowcaseSection(
-      title = "List Item",
-      description = "56dp touch-friendly mobile list & settings rows with avatars, icons, badges, and toggles.",
-    ) {
-      Column(
-        modifier =
-          Modifier
-            .widthIn(max = 460.dp)
-            .fillMaxWidth()
-            .border(1.dp, MehTheme.colors.borderSubtle01),
+      Box(
+        modifier = Modifier.weight(1f).padding(MehTheme.spacing.spacing05),
+        contentAlignment = Alignment.Center,
       ) {
-        ListItem(
-          overline = "ACCOUNT",
-          headline = "Jerry Shang",
-          supportingText = "jerry@tireless.dev • Organization admin",
-          leadingContent = {
-            Avatar(
-              initials = "JS",
-              size = AvatarSize.Large,
-              color = AvatarColor.Blue,
-              badge = { Badge(kind = BadgeKind.Success) },
-            )
-          },
-          trailingContent = {
-            Icon(
-              image = MehTheme.icons.ChevronRight,
-              size = IconSize.Small,
-              tint = MehTheme.colors.iconSecondary,
-            )
-          },
-          onClick = { lastEvent = "Account row tapped" },
-        )
-        ListItem(
-          headline = "Offline mode",
-          supportingText = "Cache recent cluster metrics locally",
-          leadingContent = {
-            Icon(
-              image = MehTheme.icons.Download,
-              size = IconSize.Expressive,
-              tint = MehTheme.colors.iconPrimary,
-            )
-          },
-          trailingContent = {
-            Toggle(
-              toggled = offlineToggle,
-              onToggledChange = { offlineToggle = it },
-              size = ToggleSize.Small,
-            )
-          },
-          showDivider = false,
+        Text(
+          text = "Active rail destination: ${railDestinations[railTab]}",
+          style = MehTheme.typography.body01,
+          color = MehTheme.colors.textPrimary,
         )
       }
     }
-
-    ShowcaseSection(
-      title = "Timeline",
-      description = "Vertical chronological activity feed with sharp Carbon status nodes and hairline connectors.",
-    ) {
-      Timeline(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        entries =
-          listOf(
-            TimelineEntry(
-              title = "Build artifact signed",
-              timestamp = "14:02",
-              description = "Release v2.4.1 verified with SHA-256 checksum.",
-              status = TimelineStatus.Completed,
-            ),
-            TimelineEntry(
-              title = "Rolling out to us-east-1",
-              timestamp = "14:05",
-              description = "3 of 4 nodes updated and passing health probes.",
-              status = TimelineStatus.Current,
-            ),
-            TimelineEntry(
-              title = "High latency warning",
-              timestamp = "14:07",
-              description = "Edge cache warm-up exceeded 250ms p95 threshold.",
-              status = TimelineStatus.Warning,
-            ),
-            TimelineEntry(
-              title = "Promote to global traffic",
-              timestamp = "Pending",
-              description = "Waiting for regional health checks.",
-              status = TimelineStatus.Pending,
-            ),
-          ),
-      )
-    }
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
   }
 }
 
 @Composable
-private fun MobileCardsPickersAndSelectionScreen() {
+private fun BannerSection() {
+  var showInfoBanner by remember { mutableStateOf(true) }
+  var lastEvent by remember { mutableStateOf("Tap any banner action or dismiss button") }
+
+  ShowcaseSection(
+    title = "Banner",
+    description = "Flush top-of-screen mobile status banners across Info, Success, Warning, Error, and Inverse kinds.",
+  ) {
+    Column(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      if (showInfoBanner) {
+        Banner(
+          message = "A new app update is ready to install.",
+          kind = BannerKind.Info,
+          actionLabel = "Update",
+          onActionClick = { lastEvent = "Update tapped" },
+          onDismiss = { showInfoBanner = false },
+        )
+      } else {
+        Button(
+          text = "Restore Info Banner",
+          size = ControlSize.Small,
+          onClick = { showInfoBanner = true },
+        )
+      }
+      Banner(
+        message = "You are viewing cached data while offline.",
+        kind = BannerKind.Warning,
+        actionLabel = "Retry",
+        onActionClick = { lastEvent = "Retry tapped" },
+      )
+      Banner(
+        message = "Scheduled maintenance tonight at 02:00 UTC.",
+        kind = BannerKind.Inverse,
+        actionLabel = "Details",
+        onActionClick = { lastEvent = "Details tapped" },
+      )
+    }
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun ListItemSection() {
+  var offlineToggle by remember { mutableStateOf(true) }
+  var lastEvent by remember { mutableStateOf("Tap any list row or toggle to test") }
+
+  ShowcaseSection(
+    title = "List Item",
+    description = "56dp touch-friendly mobile list & settings rows with avatars, icons, badges, and toggles.",
+  ) {
+    Column(
+      modifier =
+        Modifier
+          .widthIn(max = 460.dp)
+          .fillMaxWidth()
+          .border(1.dp, MehTheme.colors.borderSubtle01),
+    ) {
+      ListItem(
+        overline = "ACCOUNT",
+        headline = "Jerry Shang",
+        supportingText = "jerry@tireless.dev • Organization admin",
+        leadingContent = {
+          Avatar(
+            initials = "JS",
+            size = AvatarSize.Large,
+            color = AvatarColor.Blue,
+            badge = { Badge(kind = BadgeKind.Success) },
+          )
+        },
+        trailingContent = {
+          Icon(
+            image = MehTheme.icons.ChevronRight,
+            size = IconSize.Small,
+            tint = MehTheme.colors.iconSecondary,
+          )
+        },
+        onClick = { lastEvent = "Account row tapped" },
+      )
+      ListItem(
+        headline = "Offline mode",
+        supportingText = "Cache recent cluster metrics locally",
+        leadingContent = {
+          Icon(
+            image = MehTheme.icons.Download,
+            size = IconSize.Expressive,
+            tint = MehTheme.colors.iconPrimary,
+          )
+        },
+        trailingContent = {
+          Toggle(
+            toggled = offlineToggle,
+            onToggledChange = { offlineToggle = it },
+            size = ToggleSize.Small,
+          )
+        },
+        showDivider = false,
+      )
+    }
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun TimelineSection() {
+  ShowcaseSection(
+    title = "Timeline",
+    description = "Vertical chronological activity feed with sharp Carbon status nodes and hairline connectors.",
+  ) {
+    Timeline(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      entries =
+        listOf(
+          TimelineEntry(
+            title = "Build artifact signed",
+            timestamp = "14:02",
+            description = "Release v2.4.1 verified with SHA-256 checksum.",
+            status = TimelineStatus.Completed,
+          ),
+          TimelineEntry(
+            title = "Rolling out to us-east-1",
+            timestamp = "14:05",
+            description = "3 of 4 nodes updated and passing health probes.",
+            status = TimelineStatus.Current,
+          ),
+          TimelineEntry(
+            title = "High latency warning",
+            timestamp = "14:07",
+            description = "Edge cache warm-up exceeded 250ms p95 threshold.",
+            status = TimelineStatus.Warning,
+          ),
+          TimelineEntry(
+            title = "Promote to global traffic",
+            timestamp = "Pending",
+            description = "Waiting for regional health checks.",
+            status = TimelineStatus.Pending,
+          ),
+        ),
+    )
+  }
+}
+
+@Composable
+private fun ContextualActionBarSection() {
+  var selectedCount by remember { mutableIntStateOf(3) }
+  var lastEvent by remember { mutableStateOf("Interact with the selection bar actions") }
+
+  ShowcaseSection(
+    title = "Contextual Action Bar",
+    description = "Multi-select batch action bar replacing TopAppBar when items are selected.",
+  ) {
+    Row(horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
+      Button(
+        text = "Select +1",
+        size = ControlSize.Small,
+        onClick = { selectedCount++ },
+      )
+      Button(
+        text = "Reset",
+        kind = ButtonKind.Secondary,
+        size = ControlSize.Small,
+        onClick = { selectedCount = 3 },
+      )
+    }
+
+    Column(
+      modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
+      verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
+    ) {
+      ContextualActionBar(
+        selectedCount = selectedCount,
+        onClearSelection = {
+          selectedCount = 0
+          lastEvent = "Selection cleared"
+        },
+        surface = ContextualActionBarSurface.Brand,
+        actions = {
+          ContextualActionBarAction(
+            icon = MehTheme.icons.Copy,
+            contentDescription = "Copy",
+            onClick = { lastEvent = "Copied $selectedCount items" },
+          )
+          ContextualActionBarAction(
+            icon = MehTheme.icons.Download,
+            contentDescription = "Export",
+            onClick = { lastEvent = "Exported $selectedCount items" },
+          )
+          ContextualActionBarAction(
+            icon = MehTheme.icons.TrashCan,
+            contentDescription = "Delete",
+            onClick = { lastEvent = "Deleted $selectedCount items" },
+          )
+        },
+      )
+      ContextualActionBar(
+        selectedCount = selectedCount,
+        onClearSelection = {
+          selectedCount = 0
+          lastEvent = "Inverse selection cleared"
+        },
+        surface = ContextualActionBarSurface.Inverse,
+        actions = {
+          ContextualActionBarAction(
+            icon = MehTheme.icons.Download,
+            contentDescription = "Export",
+            onClick = { lastEvent = "Exported from inverse bar" },
+          )
+        },
+      )
+    }
+
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun WheelPickerSection() {
   val regions = listOf("us-east-1", "us-west-2", "eu-central-1", "ap-northeast-1", "ap-south-1")
   val times = listOf("08:00", "09:00", "10:00", "11:00", "12:00")
   var selectedRegionIndex by remember { mutableIntStateOf(2) }
   var selectedTimeIndex by remember { mutableIntStateOf(1) }
-  var selectedCount by remember { mutableIntStateOf(3) }
-  var lastEvent by remember { mutableStateOf("Interact with the selection bar, picker, or card") }
 
+  ShowcaseSection(
+    title = "Wheel Picker",
+    description = "Vertical snap-to-item drum picker with Carbon center selection band.",
+  ) {
+    Row(
+      modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
+      horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
+    ) {
+      WheelPicker(
+        items = regions,
+        selectedIndex = selectedRegionIndex,
+        onSelectedIndexChange = { selectedRegionIndex = it },
+        modifier = Modifier.weight(1.4f).border(1.dp, MehTheme.colors.borderSubtle01),
+      )
+      WheelPicker(
+        items = times,
+        selectedIndex = selectedTimeIndex,
+        onSelectedIndexChange = { selectedTimeIndex = it },
+        modifier = Modifier.weight(1f).border(1.dp, MehTheme.colors.borderSubtle01),
+      )
+    }
+    Text(
+      text = "Selected: ${regions[selectedRegionIndex]} at ${times[selectedTimeIndex]}",
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
+  }
+}
+
+@Composable
+private fun CardAndAvatarGroupSection() {
+  var lastEvent by remember { mutableStateOf("Tap card footer actions to test") }
   val team =
     listOf(
       AvatarGroupItem(initials = "JS", color = AvatarColor.Blue),
@@ -1480,160 +1661,61 @@ private fun MobileCardsPickersAndSelectionScreen() {
       AvatarGroupItem(initials = "TK", color = AvatarColor.Magenta),
     )
 
-  ShowcasePage(
-    title = SampleRoute.MobileCardsPickersAndSelection.title,
-    subtitle = SampleRoute.MobileCardsPickersAndSelection.subtitle,
+  ShowcaseSection(
+    title = "Card & Avatar Group",
+    description = "Structured mobile feed card with media header, tags, overlapping avatar stack, and action footer.",
   ) {
-    ShowcaseSection(
-      title = "Contextual Action Bar",
-      description = "Multi-select batch action bar replacing TopAppBar when items are selected.",
-    ) {
-      Row(horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03)) {
-        Button(
-          text = "Select +1",
-          size = ControlSize.Small,
-          onClick = { selectedCount++ },
-        )
-        Button(
-          text = "Reset",
+    Card(
+      overline = "PRODUCTION CLUSTER",
+      title = "us-east-1 primary",
+      subtitle = "Kubernetes 1.31 • 4 healthy nodes",
+      media = {
+        Box(
+          modifier =
+            Modifier
+              .fillMaxWidth()
+              .height(72.dp)
+              .background(MehTheme.colors.layerAccent01),
+          contentAlignment = Alignment.Center,
+        ) {
+          Text(
+            text = "99.98% uptime • 18ms p95",
+            style = MehTheme.typography.code02,
+            color = MehTheme.colors.textPrimary,
+          )
+        }
+      },
+      headerAction = { Tag(text = "Healthy", type = TagType.Green) },
+      footer = {
+        CardFooterAction(
+          text = "Logs",
           kind = ButtonKind.Secondary,
-          size = ControlSize.Small,
-          onClick = { selectedCount = 3 },
+          onClick = { lastEvent = "Card Logs tapped" },
         )
-      }
-
-      Column(
-        modifier = Modifier.widthIn(max = 460.dp).fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
-      ) {
-        ContextualActionBar(
-          selectedCount = selectedCount,
-          onClearSelection = {
-            selectedCount = 0
-            lastEvent = "Selection cleared"
-          },
-          surface = ContextualActionBarSurface.Brand,
-          actions = {
-            ContextualActionBarAction(
-              icon = MehTheme.icons.Copy,
-              contentDescription = "Copy",
-              onClick = { lastEvent = "Copied $selectedCount items" },
-            )
-            ContextualActionBarAction(
-              icon = MehTheme.icons.Download,
-              contentDescription = "Export",
-              onClick = { lastEvent = "Exported $selectedCount items" },
-            )
-            ContextualActionBarAction(
-              icon = MehTheme.icons.TrashCan,
-              contentDescription = "Delete",
-              onClick = { lastEvent = "Deleted $selectedCount items" },
-            )
-          },
+        CardFooterAction(
+          text = "Scale",
+          kind = ButtonKind.Primary,
+          onClick = { lastEvent = "Card Scale tapped" },
         )
-        ContextualActionBar(
-          selectedCount = selectedCount,
-          onClearSelection = {
-            selectedCount = 0
-            lastEvent = "Inverse selection cleared"
-          },
-          surface = ContextualActionBarSurface.Inverse,
-          actions = {
-            ContextualActionBarAction(
-              icon = MehTheme.icons.Download,
-              contentDescription = "Export",
-              onClick = { lastEvent = "Exported from inverse bar" },
-            )
-          },
-        )
-      }
-
+      },
+      modifier = Modifier.widthIn(max = 460.dp),
+    ) {
       Text(
-        text = lastEvent,
-        style = MehTheme.typography.label01,
+        text = "Auto-scaling active across 3 availability zones with zero failed probes in the last 24h.",
+        style = MehTheme.typography.body01,
         color = MehTheme.colors.textSecondary,
       )
-    }
-
-    ShowcaseSection(
-      title = "Wheel Picker",
-      description = "Vertical snap-to-item drum picker with Carbon center selection band.",
-    ) {
-      Row(
-        modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth(),
-        horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
-      ) {
-        WheelPicker(
-          items = regions,
-          selectedIndex = selectedRegionIndex,
-          onSelectedIndexChange = { selectedRegionIndex = it },
-          modifier = Modifier.weight(1.4f).border(1.dp, MehTheme.colors.borderSubtle01),
-        )
-        WheelPicker(
-          items = times,
-          selectedIndex = selectedTimeIndex,
-          onSelectedIndexChange = { selectedTimeIndex = it },
-          modifier = Modifier.weight(1f).border(1.dp, MehTheme.colors.borderSubtle01),
-        )
-      }
-      Text(
-        text = "Selected: ${regions[selectedRegionIndex]} at ${times[selectedTimeIndex]}",
-        style = MehTheme.typography.label01,
-        color = MehTheme.colors.textSecondary,
+      AvatarGroup(
+        items = team,
+        maxVisible = 3,
+        size = AvatarSize.Small,
+        ringColor = MehTheme.colors.layer01,
       )
     }
-
-    ShowcaseSection(
-      title = "Card & Avatar Group",
-      description = "Structured mobile feed card with media header, tags, overlapping avatar stack, and action footer.",
-    ) {
-      Card(
-        overline = "PRODUCTION CLUSTER",
-        title = "us-east-1 primary",
-        subtitle = "Kubernetes 1.31 • 4 healthy nodes",
-        media = {
-          Box(
-            modifier =
-              Modifier
-                .fillMaxWidth()
-                .height(72.dp)
-                .background(MehTheme.colors.layerAccent01),
-            contentAlignment = Alignment.Center,
-          ) {
-            Text(
-              text = "99.98% uptime • 18ms p95",
-              style = MehTheme.typography.code02,
-              color = MehTheme.colors.textPrimary,
-            )
-          }
-        },
-        headerAction = { Tag(text = "Healthy", type = TagType.Green) },
-        footer = {
-          CardFooterAction(
-            text = "Logs",
-            kind = ButtonKind.Secondary,
-            onClick = { lastEvent = "Card Logs tapped" },
-          )
-          CardFooterAction(
-            text = "Scale",
-            kind = ButtonKind.Primary,
-            onClick = { lastEvent = "Card Scale tapped" },
-          )
-        },
-        modifier = Modifier.widthIn(max = 460.dp),
-      ) {
-        Text(
-          text = "Auto-scaling active across 3 availability zones with zero failed probes in the last 24h.",
-          style = MehTheme.typography.body01,
-          color = MehTheme.colors.textSecondary,
-        )
-        AvatarGroup(
-          items = team,
-          maxVisible = 3,
-          size = AvatarSize.Small,
-          ringColor = MehTheme.colors.layer01,
-        )
-      }
-    }
+    Text(
+      text = lastEvent,
+      style = MehTheme.typography.label01,
+      color = MehTheme.colors.textSecondary,
+    )
   }
 }

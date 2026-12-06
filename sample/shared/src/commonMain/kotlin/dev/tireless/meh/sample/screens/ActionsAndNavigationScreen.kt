@@ -63,10 +63,13 @@ import dev.tireless.meh.theme.MehTheme
 @Composable
 fun ActionsAndNavigationContent(route: SampleRoute) {
   when (route) {
-    SampleRoute.Buttons -> ButtonsShowcase()
-    SampleRoute.Menus -> MenusShowcase()
-    SampleRoute.LinksAndBreadcrumbs -> LinksAndBreadcrumbsShowcase()
-    SampleRoute.TabsAndSwitchers -> TabsAndSwitchersShowcase()
+    SampleRoute.Button -> ButtonShowcase()
+    SampleRoute.IconButton -> IconButtonShowcase()
+    SampleRoute.Menu -> MenusShowcase()
+    SampleRoute.Link -> LinkShowcase()
+    SampleRoute.Breadcrumb -> BreadcrumbShowcase()
+    SampleRoute.Tabs -> TabsShowcase()
+    SampleRoute.ContentSwitcher -> ContentSwitcherShowcase()
     SampleRoute.Pagination -> PaginationShowcase()
     SampleRoute.UiShell -> UiShellShowcase()
     else -> Unit
@@ -75,13 +78,12 @@ fun ActionsAndNavigationContent(route: SampleRoute) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun ButtonsShowcase() {
+private fun ButtonShowcase() {
   var clickCount by remember { mutableIntStateOf(0) }
-  var selectedIconIndex by remember { mutableIntStateOf(0) }
 
   ShowcasePage(
-    title = SampleRoute.Buttons.title,
-    subtitle = SampleRoute.Buttons.subtitle,
+    title = SampleRoute.Button.title,
+    subtitle = SampleRoute.Button.subtitle,
   ) {
     ShowcaseSection(
       title = "Button Kinds",
@@ -120,7 +122,18 @@ private fun ButtonsShowcase() {
         )
       }
     }
+  }
+}
 
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun IconButtonShowcase() {
+  var selectedIconIndex by remember { mutableIntStateOf(0) }
+
+  ShowcasePage(
+    title = SampleRoute.IconButton.title,
+    subtitle = SampleRoute.IconButton.subtitle,
+  ) {
     ShowcaseSection(title = "Icon Buttons") {
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing03),
@@ -175,8 +188,8 @@ private fun MenusShowcase() {
   var lineWrap by remember { mutableStateOf(false) }
 
   ShowcasePage(
-    title = SampleRoute.Menus.title,
-    subtitle = SampleRoute.Menus.subtitle,
+    title = SampleRoute.Menu.title,
+    subtitle = SampleRoute.Menu.subtitle,
   ) {
     ShowcaseSection(
       title = "Menu Button, Combo Button & Overflow Menu",
@@ -296,13 +309,13 @@ private fun MenusShowcase() {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun LinksAndBreadcrumbsShowcase() {
-  var lastClicked by remember { mutableStateOf("Click a link or breadcrumb item") }
+private fun LinkShowcase() {
+  var lastClicked by remember { mutableStateOf("Click a link to test") }
   var visited by remember { mutableStateOf(false) }
 
   ShowcasePage(
-    title = SampleRoute.LinksAndBreadcrumbs.title,
-    subtitle = SampleRoute.LinksAndBreadcrumbs.subtitle,
+    title = SampleRoute.Link.title,
+    subtitle = SampleRoute.Link.subtitle,
   ) {
     ShowcaseSection(
       title = "Links",
@@ -348,8 +361,21 @@ private fun LinksAndBreadcrumbsShowcase() {
         )
       }
     }
+  }
+}
 
-    ShowcaseSection(title = "Breadcrumb") {
+@Composable
+private fun BreadcrumbShowcase() {
+  var lastClicked by remember { mutableStateOf("Click a breadcrumb item to test") }
+
+  ShowcasePage(
+    title = SampleRoute.Breadcrumb.title,
+    subtitle = SampleRoute.Breadcrumb.subtitle,
+  ) {
+    ShowcaseSection(
+      title = "Breadcrumb",
+      description = lastClicked,
+    ) {
       Breadcrumb(
         items = listOf("Home", "Components", "Navigation", "Breadcrumb"),
         onItemClick = { index -> lastClicked = "Breadcrumb index $index clicked" },
@@ -359,15 +385,13 @@ private fun LinksAndBreadcrumbsShowcase() {
 }
 
 @Composable
-private fun TabsAndSwitchersShowcase() {
+private fun TabsShowcase() {
   var lineTab by remember { mutableIntStateOf(0) }
   var containedTab by remember { mutableIntStateOf(1) }
-  var switcherIndex by remember { mutableIntStateOf(0) }
-  var iconSwitcherIndex by remember { mutableIntStateOf(0) }
 
   ShowcasePage(
-    title = SampleRoute.TabsAndSwitchers.title,
-    subtitle = SampleRoute.TabsAndSwitchers.subtitle,
+    title = SampleRoute.Tabs.title,
+    subtitle = SampleRoute.Tabs.subtitle,
   ) {
     ShowcaseSection(title = "Line Tabs") {
       val tabs = listOf("Overview", "Specifications", "Usage", "Accessibility")
@@ -398,7 +422,18 @@ private fun TabsAndSwitchersShowcase() {
         color = MehTheme.colors.textSecondary,
       )
     }
+  }
+}
 
+@Composable
+private fun ContentSwitcherShowcase() {
+  var switcherIndex by remember { mutableIntStateOf(0) }
+  var iconSwitcherIndex by remember { mutableIntStateOf(0) }
+
+  ShowcasePage(
+    title = SampleRoute.ContentSwitcher.title,
+    subtitle = SampleRoute.ContentSwitcher.subtitle,
+  ) {
     ShowcaseSection(title = "Content Switcher & Icon Content Switcher") {
       ContentSwitcher(
         selectedIndex = switcherIndex,

@@ -36,6 +36,7 @@ import dev.tireless.meh.component.Icon
 import dev.tireless.meh.component.Tag
 import dev.tireless.meh.component.TagType
 import dev.tireless.meh.component.Text
+import dev.tireless.meh.sample.SampleGroup
 import dev.tireless.meh.sample.SampleRoute
 import dev.tireless.meh.sample.ShowcasePage
 import dev.tireless.meh.sample.ShowcaseSection
@@ -132,47 +133,61 @@ private fun OverviewScreen(
     }
 
     ShowcaseSection(
-      title = "Explore the Libraries",
-      description = "Jump directly into interactive component demos or the full icon catalog.",
+      title = "Explore Components & Icons",
+      description =
+        "Browse all 5 component categories (Carbon v11 core + mobile extensions marked with the mobile icon) " +
+          "or search the standalone Carbon icon pack.",
     ) {
+      val categoryCount: (SampleGroup) -> String = { group ->
+        val routes = SampleRoute.entries.filter { it.group == group }
+        "${routes.size} items"
+      }
+
       FlowRow(
         horizontalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
         verticalArrangement = Arrangement.spacedBy(MehTheme.spacing.spacing04),
       ) {
         QuickLinkCard(
-          title = "meh UI Components",
-          description = "44 Carbon Design System v11 components and 43 mobile extensions built on Compose Foundation.",
-          badge = "dev.tireless:meh",
-          icon = CarbonIcons.Template,
-          onClick = { onNavigate(SampleRoute.Buttons) },
+          title = "Actions & Navigation",
+          description = "Buttons, menus, tabs, UI shell, plus mobile app bars, nav rail, drawer, scaffolds, FABs, and gestures.",
+          badge = categoryCount(SampleGroup.ActionsAndNavigation),
+          icon = SampleGroup.ActionsAndNavigation.icon,
+          onClick = { onNavigate(SampleRoute.Button) },
         )
         QuickLinkCard(
-          title = "Carbon Icons Browser",
-          description = "Search, filter by category, and inspect all 2,372 standalone vector icons.",
-          badge = "dev.tireless:carbon-icons",
-          icon = CarbonIcons.Grid,
-          onClick = { onNavigate(SampleRoute.CarbonIconsBrowser) },
+          title = "Inputs & Controls",
+          description = "Text, number, search, checkboxes, sliders, selects, date pickers, plus mobile chips, OTP, and pickers.",
+          badge = categoryCount(SampleGroup.InputsAndControls),
+          icon = SampleGroup.InputsAndControls.icon,
+          onClick = { onNavigate(SampleRoute.TextInput) },
         )
         QuickLinkCard(
-          title = "Data Table & Lists",
-          description = "Sortable tables, structured lists, tree views, and accordions.",
-          badge = "Data Display",
-          icon = CarbonIcons.TableSplit,
+          title = "Data Display",
+          description = "Data tables, lists, tree views, accordions, tiles, tags, plus mobile cards, metrics, carousels, and timelines.",
+          badge = categoryCount(SampleGroup.DataDisplay),
+          icon = SampleGroup.DataDisplay.icon,
           onClick = { onNavigate(SampleRoute.DataTable) },
         )
         QuickLinkCard(
-          title = "Forms & Inputs",
-          description = "Text, password, number, search, select, combobox, multiselect, date & file.",
-          badge = "Inputs",
-          icon = CarbonIcons.TextSelection,
-          onClick = { onNavigate(SampleRoute.TextInputs) },
+          title = "Feedback & Status",
+          description = "Notifications, loading, progress bars, plus mobile snackbars, banners, gauges, status, and skeletons.",
+          badge = categoryCount(SampleGroup.FeedbackAndStatus),
+          icon = SampleGroup.FeedbackAndStatus.icon,
+          onClick = { onNavigate(SampleRoute.Notification) },
         )
         QuickLinkCard(
-          title = "Mobile Extensions",
-          description = "43 Carbon-styled mobile components: adaptive scaffold, bars, sheets, gestures, pickers, gauges, and carousels.",
-          badge = "Mobile",
-          icon = CarbonIcons.ApplicationMobile,
-          onClick = { onNavigate(SampleRoute.MobileNavigation) },
+          title = "Overlays",
+          description = "Modals, popovers, tooltips, toggletips, plus mobile bottom sheets, action sheets, and coachmarks.",
+          badge = categoryCount(SampleGroup.Overlays),
+          icon = SampleGroup.Overlays.icon,
+          onClick = { onNavigate(SampleRoute.Modal) },
+        )
+        QuickLinkCard(
+          title = "Carbon Icons Browser",
+          description = "Search, filter by category, and inspect all 2,372 standalone vector icons in dev.tireless:carbon-icons.",
+          badge = "2,372 icons",
+          icon = CarbonIcons.Grid,
+          onClick = { onNavigate(SampleRoute.CarbonIconsBrowser) },
         )
       }
     }
@@ -198,7 +213,7 @@ private fun OverviewScreen(
         Button(
           text = "Browse Components",
           icon = CarbonIcons.ArrowRight,
-          onClick = { onNavigate(SampleRoute.Buttons) },
+          onClick = { onNavigate(SampleRoute.Button) },
         )
         Button(
           text = "Browse 2,372 Icons",
